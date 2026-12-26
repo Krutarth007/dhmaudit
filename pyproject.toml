@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dhmaudit"
+version = "0.1.6"
+description = "Data-derived digital health maturity audit: measure how mature a health organisation's digital data really are, directly from its electronic health record data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Krutarth Patel"}]
+keywords = [
+    "digital health maturity", "electronic health records", "data quality", "interoperability", "EHR audit",
+    "AI readiness", "fitness for purpose", "MIMIC-IV", "eICU", "OMOP", "FHIR", "DHIS2", "health informatics",
+    "federated benchmarking", "clinical data governance",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "pyarrow>=12",
+]
+
+[project.optional-dependencies]
+duckdb = ["duckdb>=0.9"]
+yaml = ["pyyaml>=6"]
+fast = ["orjson>=3.9"]
+all = ["duckdb>=0.9", "pyyaml>=6", "orjson>=3.9"]
+test = ["pytest>=7", "pyyaml>=6", "duckdb>=0.9"]
+docs = ["mkdocs>=1.5", "mkdocs-material>=9"]
+
+[project.scripts]
+dhmaudit = "dhmaudit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Krutarth007/dhmaudit"
+Documentation = "https://github.com/Krutarth007/dhmaudit/tree/main/docs"
+Source = "https://github.com/Krutarth007/dhmaudit"
+Issues = "https://github.com/Krutarth007/dhmaudit/issues"
+Changelog = "https://github.com/Krutarth007/dhmaudit/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dhmaudit = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

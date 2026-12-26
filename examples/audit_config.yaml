@@ -1,0 +1,21 @@
+# Example configuration: dhmaudit run eicu --root ... --out ... --config examples/audit_config.yaml
+audit:
+  window_hours: 24
+  lab_window_days: 3
+  group_by: [site_id]
+  bootstrap: 500
+  late_minutes: 60
+  min_group_n: 30
+
+indicators:
+  # local floors and targets agreed with clinical and informatics leads
+  TML02: {floor: 0.5, target: 0.1}
+  CNT01: {floor: 0.2, target: 0.9}
+
+profiles:
+  sepsis_bundle_monitoring:
+    title: Sepsis bundle monitoring
+    description: Timely lactate, cultures, antibiotics and observations in the first hours.
+    weights: {CMP02: 2, TML06: 2, CNT01: 2, CMP06: 1, AUT06: 1, CMP05: 1}
+    gates: {CMP02: 0.5}
+    ready_threshold: 0.75

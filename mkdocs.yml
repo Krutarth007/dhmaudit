@@ -1,0 +1,17 @@
+site_name: dhmaudit
+site_description: Data-derived digital health maturity audit
+repo_url: https://github.com/Krutarth007/dhmaudit
+theme:
+  name: material
+nav:
+  - Home: ../README.md
+  - Getting started: getting_started.md
+  - Concepts: concepts.md
+  - Indicators: indicators.md
+  - Scoring and profiles: scoring.md
+  - Adapters: adapters.md
+  - Validation: validation.md
+  - Federated benchmarking: federated.md
+  - Use cases: use_cases.md
+  - Extending: extending.md
+  - Privacy: privacy.md

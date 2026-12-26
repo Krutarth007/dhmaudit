@@ -1,0 +1,2 @@
+prune study
+global-exclude *.parquet *.pkl *.pyc
