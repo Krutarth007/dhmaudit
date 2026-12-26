@@ -1,0 +1,4 @@
+fail_type,ready,not ready
+Calibration: model over-predicts (O/E < 0.80),7,1
+Calibration: model under-predicts (O/E > 1.25),12,5
+No failure,78,5

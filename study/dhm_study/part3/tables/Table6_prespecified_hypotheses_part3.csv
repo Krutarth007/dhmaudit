@@ -1,0 +1,11 @@
+hypothesis,property,result,confirmed
+H13,Predictive validity (discrimination),slope 0.078 (-0.042 to 0.198) logit AUROC per 0.1 (+0.009 AUROC); adjusted 0.063 (-0.066 to 0.192); 108 hospitals,False
+H14,Predictive validity (calibration),Spearman 0.02 (-0.17 to 0.21),False
+H15,Pre-deployment screening,AUROC 0.48 (0.34 to 0.64); 25 of 108 hospitals failed; difference vs conventional checks 0.04 (-0.09 to 0.19),False
+H16,Site selection,τ² 0.0204 in 97 ready hospitals vs 0.0244 in all; centile among random selections 7.6%,False
+H17,Real-time readiness,pooled AUROC loss 0.0010 (0.0005 to 0.0015); Spearman with timeliness -0.19 (-0.41 to 0.01),False
+H18,Causal relevance (defect injection),"40 of 168 combinations harmful; detected by the audit 100%, conventional checks 95%, missingness 40%",True
+H19,Mechanism (within hospitals),pooled difference -0.016 (-0.036 to 0.004) across 45 hospitals,False
+H20,Equity (group-specific data gap),"MIMIC-IV: -1.3%, EQT02 responds; eICU-CRD: +2.5%, EQT02 does not respond",False
+H21,Clinical utility,difference in standardised net benefit 0.052 (-0.006 to 0.111),False
+H22,Falsification (negative control),Spearman -0.23 (-0.36 to -0.10),False

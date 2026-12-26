@@ -1,0 +1,6 @@
+step,MIMIC-IV,eICU-CRD,Zigong
+ICU encounters audited in Part 1,72582,188305,2681
+In the ICU at 24 h,57734,132652,2271
+Hospital outcome recorded,57734,131453,2271
+One stay per patient,42264,103502,2271
+Rule for one stay per patient,first ICU stay,first unit stay of the first hospital stay,one stay per patient

@@ -1,0 +1,265 @@
+{
+  "created_utc": "2026-11-29T05:51:44+00:00",
+  "dhmaudit": "0.1.6",
+  "catalogue": "2026.3",
+  "scikit-learn": "1.9.1",
+  "hypotheses_confirmed": 1,
+  "hypotheses": 10,
+  "files": [
+    {
+      "path": "part3\\figures\\Fig21_study_design.pdf",
+      "bytes": 38835,
+      "sha256": "948e70e07dc8c9917532b175f2bbeba8847df52c53d05b200d082e982f37349c"
+    },
+    {
+      "path": "part3\\figures\\Fig21_study_design.png",
+      "bytes": 417820,
+      "sha256": "4c0f7770a31bea7273dcef1afcc93c13cb594e94ad837755b99e92b3c2837859"
+    },
+    {
+      "path": "part3\\figures\\Fig22_hospital_heterogeneity.pdf",
+      "bytes": 55076,
+      "sha256": "25fd9dff8f99860fda8116c45bcea6720bb1d33aae72409c10a68162a2a263cd"
+    },
+    {
+      "path": "part3\\figures\\Fig22_hospital_heterogeneity.png",
+      "bytes": 525259,
+      "sha256": "6101d04ab554e0e99a78450ae895e4b93fef7b27959a50a330728c95e2cef16d"
+    },
+    {
+      "path": "part3\\figures\\Fig23_maturity_and_performance.pdf",
+      "bytes": 125833,
+      "sha256": "783d8af16a1bffeb750e88a93e62d01fa389edb32d4c09459be29c580e852b92"
+    },
+    {
+      "path": "part3\\figures\\Fig23_maturity_and_performance.png",
+      "bytes": 620032,
+      "sha256": "62fdf21db037f79a3e5cb38f0de4ed2d09ba141a7b5e28f3b0a3ef3d3d89517b"
+    },
+    {
+      "path": "part3\\figures\\Fig24_deployment_screen.pdf",
+      "bytes": 46131,
+      "sha256": "4759c88a6931d0632acca2a0c43d30a51cdc899188cf3258a864063fb0e75fac"
+    },
+    {
+      "path": "part3\\figures\\Fig24_deployment_screen.png",
+      "bytes": 494977,
+      "sha256": "58f0361373f0423291a74ae3276a1a97f72134ec53198ae8d38743a13bae7b50"
+    },
+    {
+      "path": "part3\\figures\\Fig25_realtime_gap.pdf",
+      "bytes": 52140,
+      "sha256": "953e5b83a4e0159d525d296614373a8f077394e0d9d42045d1ce7eb2a6c7167a"
+    },
+    {
+      "path": "part3\\figures\\Fig25_realtime_gap.png",
+      "bytes": 466850,
+      "sha256": "8032f2cc2d6f355950015a478c62d7c73456444aa555c9fc3d338d0fee6483f6"
+    },
+    {
+      "path": "part3\\figures\\Fig26_defects_harm_detection.pdf",
+      "bytes": 73127,
+      "sha256": "3a6c9bd8507df780306399af8b7b43dfca32b4ee83749b293766761b9cf7b6a2"
+    },
+    {
+      "path": "part3\\figures\\Fig26_defects_harm_detection.png",
+      "bytes": 633960,
+      "sha256": "d217056e0ca1c80e3a75d67e004b80d017a71eca320727360ea7d58c8628fccd"
+    },
+    {
+      "path": "part3\\figures\\Fig27_mechanism_input_completeness.pdf",
+      "bytes": 41802,
+      "sha256": "5c33b95310c3c3f8d6d680aea087bf194afb73aca03a1d74af7000a2a4265a1a"
+    },
+    {
+      "path": "part3\\figures\\Fig27_mechanism_input_completeness.png",
+      "bytes": 397805,
+      "sha256": "2ddf7b0143841f4fcd068bd9d14a446b491c4ef2d73b4665bfdc3a887a4a3513"
+    },
+    {
+      "path": "part3\\figures\\Fig28_subgroups.pdf",
+      "bytes": 42653,
+      "sha256": "b336ec89d8ec5c0c27b3c1192f981680aa1898ad941edae7a16d53490c5a19fe"
+    },
+    {
+      "path": "part3\\figures\\Fig28_subgroups.png",
+      "bytes": 223531,
+      "sha256": "ef23f41b147f4ed876a59724c3b6e6fa0a7eafde56fe166496f1465bbc84f460"
+    },
+    {
+      "path": "part3\\figures\\Fig29_transport.pdf",
+      "bytes": 43209,
+      "sha256": "6efb18749eeb72f4ad4f8119c8f707149ee3a2898a819138e6236ac48d90cb8e"
+    },
+    {
+      "path": "part3\\figures\\Fig29_transport.png",
+      "bytes": 476745,
+      "sha256": "e06ce75f089a5ec1e77d11a06ff4338e84e74b809618c33a618619ebe5311b1d"
+    },
+    {
+      "path": "part3\\figures\\Fig30_clinical_utility.pdf",
+      "bytes": 38215,
+      "sha256": "2e4cee4f6ab7c2aeffd5ac96e5a8b9a3c663ea8740a9b430b22985b1ac16855d"
+    },
+    {
+      "path": "part3\\figures\\Fig30_clinical_utility.png",
+      "bytes": 345715,
+      "sha256": "a48a0dc69069b3a8d0d93ad308fae2b1390f05556f8836b253083f6b248c313b"
+    },
+    {
+      "path": "part3\\figures\\Fig31_evidence_map.pdf",
+      "bytes": 34882,
+      "sha256": "cb6614a9d774ab88d73ace4cdbd23da3f444aed9d8d6cae2fd77f489ce5b769e"
+    },
+    {
+      "path": "part3\\figures\\Fig31_evidence_map.png",
+      "bytes": 369024,
+      "sha256": "3bedf6afb0549a5c1ca2a577d0478d74c5e325603f32b5f5f8ea07cd175c420d"
+    },
+    {
+      "path": "part3\\handoff\\audit_card_eicu.json",
+      "bytes": 1428,
+      "sha256": "d2cfbc633076a40204a3bbeea3da6892dc2dc77c1d45a9df59f3fa4a8ff6ee5e"
+    },
+    {
+      "path": "part3\\handoff\\audit_card_mimic-iv.json",
+      "bytes": 1267,
+      "sha256": "e685635818f76ddf9140a490c0ec2f5a7322b9f2671686913af7496f10cd86ee"
+    },
+    {
+      "path": "part3\\handoff\\audit_card_zigong.json",
+      "bytes": 1880,
+      "sha256": "98d2d4ad63c43c1cd56daaa883076dc476f08526d14b1eb9370848270f27575e"
+    },
+    {
+      "path": "part3\\key_findings.md",
+      "bytes": 3533,
+      "sha256": "4940cfc6ddd2d0aed5c514fe7960014d9f8d0539bb72dd10f720596c5498e490"
+    },
+    {
+      "path": "part3\\manifest.json",
+      "bytes": 8871,
+      "sha256": "d1b225fea6c60e6ef066bca6578c3ae54c8554d3bbd339c2e603b54672cbdc76"
+    },
+    {
+      "path": "part3\\methods_paragraph.txt",
+      "bytes": 2367,
+      "sha256": "097e73dec6a2f1cf9b9a219ccbb79b1620c37f8303a8362ee03847424ed3ee8e"
+    },
+    {
+      "path": "part3\\provenance\\config.json",
+      "bytes": 1634,
+      "sha256": "4a7d8dd04c06f8928f7fb5f3ff0e74fad62e4240e86782b2f2a91b956521c45a"
+    },
+    {
+      "path": "part3\\provenance\\environment.json",
+      "bytes": 284,
+      "sha256": "cff7c885ff07223001641ddeb422082c3c9b3f9a8a09d1c9d3783f86ba91d192"
+    },
+    {
+      "path": "part3\\tables\\S24_prediction_cohort_flow.csv",
+      "bytes": 316,
+      "sha256": "3a31d8510cdf479cb1b4fa81044ebef56beb628b11c9ee33bddce2313ca23018"
+    },
+    {
+      "path": "part3\\tables\\S25_model_input_availability.csv",
+      "bytes": 5784,
+      "sha256": "ad9c3a9c0c665720cb9fa0fb33f8398c1553ed3496af307162d032da17b72b2a"
+    },
+    {
+      "path": "part3\\tables\\S26_overall_performance_eicu.csv",
+      "bytes": 2723,
+      "sha256": "4253ecc75f5c904478453d8612478971b71b680b221c710c6647cff5ffb5ea04"
+    },
+    {
+      "path": "part3\\tables\\S27_hospital_performance.csv",
+      "bytes": 199155,
+      "sha256": "0e3c51181c1760f67be0b71610988b92cb3be83cc59a57c5e6cdbe8dd834c8b2"
+    },
+    {
+      "path": "part3\\tables\\S28_meta_analysis_of_hospital_performance.csv",
+      "bytes": 3570,
+      "sha256": "8add948fe47ffa3b3145652281416aba9a1d3f7523b6e160932a82516b7d9853"
+    },
+    {
+      "path": "part3\\tables\\S29_audit_scores_and_hospital_performance.csv",
+      "bytes": 4711,
+      "sha256": "7c8b0bd35eb8d03046c13465ea92011f8492f2e73c10b51d0f39a360b0d63a1b"
+    },
+    {
+      "path": "part3\\tables\\S29b_negative_control_and_case_mix_exploratory.csv",
+      "bytes": 1257,
+      "sha256": "48d0a36f2702deba510c8d7cd55b5a36ec676eb9e035d4667a85191e682599d8"
+    },
+    {
+      "path": "part3\\tables\\S30_audit_as_deployment_screen.csv",
+      "bytes": 489,
+      "sha256": "5873a8e7bf43b96a24c5e6b70a341e3916f1424abe681888f55934298fca702c"
+    },
+    {
+      "path": "part3\\tables\\S30b_failure_type_by_verdict_exploratory.csv",
+      "bytes": 148,
+      "sha256": "b6c28dfea5935970085b2dfb02cbb732fb3b77110e9b16b4eb220174a50ac8ea"
+    },
+    {
+      "path": "part3\\tables\\S31_site_selection_curve.csv",
+      "bytes": 2125,
+      "sha256": "f9149751ebbd316df4775b3b3a6527e6d05be84fa4ab7d46646834221b8df4f8"
+    },
+    {
+      "path": "part3\\tables\\S32_realtime_gap_by_hospital.csv",
+      "bytes": 17235,
+      "sha256": "3b1e2c627da170d0fc612a9e7606d88b33878571716504312dcb086ea27d24c2"
+    },
+    {
+      "path": "part3\\tables\\S33_defect_harm_and_detection.csv",
+      "bytes": 35355,
+      "sha256": "b4bfeb739d9f4baf2aeeb664f8b529f94fc3461e01277537f587f8eeb5a6b702"
+    },
+    {
+      "path": "part3\\tables\\S34_group_gap_and_predicted_risk.csv",
+      "bytes": 1150,
+      "sha256": "bdaa54feb7be873e5a1600e8245b3cbe8885abc71982e28d02d285dcb04e25b0"
+    },
+    {
+      "path": "part3\\tables\\S35_accuracy_by_input_completeness.csv",
+      "bytes": 768,
+      "sha256": "091f9e7649c88765d6239986dc440aa7e2f8502967cbbe7b253a43e9f65fb06b"
+    },
+    {
+      "path": "part3\\tables\\S36_subgroup_performance.csv",
+      "bytes": 2108,
+      "sha256": "ed70a2d8091a8e1cd5e56cb4f65884cdb6b4734cbf1775653043f32676afa2ef"
+    },
+    {
+      "path": "part3\\tables\\S37_mimic_performance_by_period.csv",
+      "bytes": 2812,
+      "sha256": "2cdd44cae4e3056b36bce693b722d41f8e3e641ebeeb6189c68e3ecb07c5be4b"
+    },
+    {
+      "path": "part3\\tables\\S38_net_benefit_by_hospital.csv",
+      "bytes": 14026,
+      "sha256": "d4d09a27ee9142ed6e80057351f2598d3236b6c885b939b3c5b3826b2df68b7b"
+    },
+    {
+      "path": "part3\\tables\\S39_transport_with_rebuilt_inputs_exploratory.csv",
+      "bytes": 3475,
+      "sha256": "481a435459b4337759259fa98c63c55f4310182fa901ee864f3c50cf1cecc3ad"
+    },
+    {
+      "path": "part3\\tables\\Table5_model_performance_across_databases.csv",
+      "bytes": 2790,
+      "sha256": "8b9b48a497f03575d004b78d2a2ef4adf67ec2bab864edc90aee6685e8ff5fc6"
+    },
+    {
+      "path": "part3\\tables\\Table6_prespecified_hypotheses_part3.csv",
+      "bytes": 1197,
+      "sha256": "76a56b673996b1c7a607b4a618547f1e242d4c97ae81a4fb251896d8e73d02ed"
+    },
+    {
+      "path": "part3\\tables\\Table7_tripod_ai_crosswalk.csv",
+      "bytes": 2018,
+      "sha256": "9619d105f9854426bfc8c394d99acdc45e80353c190101d1191f5d536a5b0167"
+    }
+  ]
+}

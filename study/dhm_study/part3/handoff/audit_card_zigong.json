@@ -1,0 +1,70 @@
+{
+  "database": "Zigong",
+  "dhmaudit": "0.1.6",
+  "catalogue": "2026.3",
+  "sites": 1,
+  "encounters_audited": 2681,
+  "stage_distribution": {
+    "3": 1
+  },
+  "general_score_median": 0.8154,
+  "ai_readiness_score_median": 0.873,
+  "ai_readiness_verdicts": {
+    "ready": 1
+  },
+  "ai_readiness_failed_gates": {
+    "CMP04": 0,
+    "AIR01": 0,
+    "PLS01": 0
+  },
+  "key_indicators_median": {
+    "AIR01": 0.7628,
+    "AIR02": 0.295,
+    "CMP01": 0.8276,
+    "CMP02": 0.9034,
+    "CMP04": 1.0,
+    "PLS01": 0.9972,
+    "CNT01": null,
+    "TML02": null,
+    "STD02": 0.0459,
+    "EQT02": null
+  },
+  "laboratory_values_not_entered_at_24h": 0.0,
+  "vital_values_not_entered_at_24h": 0.0,
+  "mortality_model_performance": [
+    {
+      "setting": "Zigong, external (in-hospital death)",
+      "model": "Gradient boosting (eICU-CRD)",
+      "auroc": 0.599,
+      "oe": 0.5564,
+      "slope": 0.3234,
+      "ici": 0.049
+    },
+    {
+      "setting": "Zigong, external (death in hospital or within 24 h of discharge)",
+      "model": "Gradient boosting (eICU-CRD)",
+      "auroc": 0.6497,
+      "oe": 2.8678,
+      "slope": 0.5098,
+      "ici": 0.1737
+    }
+  ],
+  "mortality_model_performance_rebuilt_inputs": [
+    {
+      "setting": "Zigong, external (in-hospital death)",
+      "inputs": "rebuilt: GCS total from its components (34% of stays); MAP from systolic and diastolic pressure (84% of stays)",
+      "auroc": 0.6857,
+      "oe": 0.386,
+      "slope": 0.5454,
+      "ici": 0.0819
+    },
+    {
+      "setting": "Zigong, external (death in hospital or within 24 h of discharge)",
+      "inputs": "rebuilt: GCS total from its components (34% of stays); MAP from systolic and diastolic pressure (84% of stays)",
+      "auroc": 0.6843,
+      "oe": 1.9895,
+      "slope": 0.5486,
+      "ici": 0.133
+    }
+  ]
+}

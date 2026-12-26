@@ -1,0 +1,54 @@
+{
+  "database": "MIMIC-IV",
+  "dhmaudit": "0.1.6",
+  "catalogue": "2026.3",
+  "sites": 1,
+  "encounters_audited": 72582,
+  "stage_distribution": {
+    "5": 1
+  },
+  "general_score_median": 0.8947,
+  "ai_readiness_score_median": 0.9721,
+  "ai_readiness_verdicts": {
+    "ready": 1
+  },
+  "ai_readiness_failed_gates": {
+    "CMP04": 0,
+    "AIR01": 0,
+    "PLS01": 0
+  },
+  "key_indicators_median": {
+    "AIR01": 0.9451,
+    "AIR02": 0.9989,
+    "CMP01": 0.9928,
+    "CMP02": 0.9565,
+    "CMP04": 1.0,
+    "PLS01": 0.9992,
+    "CNT01": 0.7862,
+    "TML02": 0.2506,
+    "STD02": 0.217,
+    "EQT02": 0.0048
+  },
+  "laboratory_values_not_entered_at_24h": 0.0171,
+  "vital_values_not_entered_at_24h": 0.0249,
+  "mortality_model_performance": [
+    {
+      "setting": "MIMIC-IV, external",
+      "model": "Gradient boosting (eICU-CRD)",
+      "auroc": 0.8383,
+      "oe": 1.1501,
+      "slope": 1.0126,
+      "ici": 0.0141
+    }
+  ],
+  "mortality_model_performance_rebuilt_inputs": [
+    {
+      "setting": "MIMIC-IV, external (in-hospital death)",
+      "inputs": "rebuilt: GCS total from its components (100% of stays)",
+      "auroc": 0.8858,
+      "oe": 1.1144,
+      "slope": 1.0334,
+      "ici": 0.0119
+    }
+  ]
+}

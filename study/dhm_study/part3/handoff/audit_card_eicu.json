@@ -1,0 +1,64 @@
+{
+  "database": "eICU-CRD",
+  "dhmaudit": "0.1.6",
+  "catalogue": "2026.3",
+  "sites": 188,
+  "encounters_audited": 188305,
+  "stage_distribution": {
+    "3": 1,
+    "4": 2,
+    "5": 185
+  },
+  "general_score_median": 0.8809,
+  "ai_readiness_score_median": 0.9141,
+  "ai_readiness_verdicts": {
+    "ready": 161,
+    "not ready": 26,
+    "conditional": 1
+  },
+  "ai_readiness_failed_gates": {
+    "CMP04": 22,
+    "AIR01": 13,
+    "PLS01": 1
+  },
+  "key_indicators_median": {
+    "AIR01": 0.775,
+    "AIR02": 1.0,
+    "CMP01": 0.9925,
+    "CMP02": 0.8503,
+    "CMP04": 0.998,
+    "PLS01": 0.9985,
+    "CNT01": 0.7861,
+    "TML02": 0.1666,
+    "STD02": 0.0293,
+    "EQT02": 0.0228
+  },
+  "laboratory_values_not_entered_at_24h": 0.0191,
+  "vital_values_not_entered_at_24h": 0.0019,
+  "mortality_model_performance": [
+    {
+      "setting": "eICU-CRD, internal-external",
+      "model": "Gradient boosting",
+      "auroc": 0.8747,
+      "oe": 1.0303,
+      "slope": 0.987,
+      "ici": 0.0059
+    },
+    {
+      "setting": "eICU-CRD, internal-external",
+      "model": "Logistic regression",
+      "auroc": 0.8395,
+      "oe": 1.0052,
+      "slope": 0.9845,
+      "ici": 0.0106
+    },
+    {
+      "setting": "eICU-CRD, stays with APACHE IVa",
+      "model": "APACHE IVa",
+      "auroc": 0.8369,
+      "oe": 0.7253,
+      "slope": 0.9117,
+      "ici": 0.0357
+    }
+  ]
+}
