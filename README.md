@@ -6,7 +6,6 @@ safety, data exchange or a registry) before you rely on them.**
 
 [![PyPI](https://img.shields.io/pypi/v/dhmaudit)](https://pypi.org/project/dhmaudit/)
 [![Python](https://img.shields.io/pypi/pyversions/dhmaudit)](https://pypi.org/project/dhmaudit/)
-[![tests](https://github.com/Krutarth007/dhmaudit/actions/workflows/ci.yml/badge.svg)](https://github.com/Krutarth007/dhmaudit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Indicator catalogue](https://img.shields.io/badge/indicator%20catalogue-2026.3-informational)](docs/indicators.md)
 <!-- After the first Zenodo release, uncomment and replace XXXXXXX with the concept DOI:
