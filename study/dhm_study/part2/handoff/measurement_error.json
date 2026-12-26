@@ -1,0 +1,790 @@
+{
+  "split_half": [
+    {
+      "indicator": "CMP01",
+      "reliability": 0.9893110836262449,
+      "low": 0.9789779632731213,
+      "high": 0.9929672642157555,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP02",
+      "reliability": 0.9804812432059831,
+      "low": 0.9747884450308357,
+      "high": 0.9861260763510923,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP03",
+      "reliability": 0.8606470818567311,
+      "low": 0.6498266525279326,
+      "high": 0.9579778093006873,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP04",
+      "reliability": 0.9714058417636767,
+      "low": 0.9504734670512814,
+      "high": 0.9840633314917715,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP05",
+      "reliability": 0.9930700207533024,
+      "low": 0.9902869274727643,
+      "high": 0.9949386097090643,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP06",
+      "reliability": 0.9990311408113026,
+      "low": 0.9984439447089253,
+      "high": 0.9994008549003792,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CMP07",
+      "reliability": 0.996944485213697,
+      "low": 0.9950303893315028,
+      "high": 0.9978229524180158,
+      "dimension": "completeness"
+    },
+    {
+      "indicator": "CNF01",
+      "reliability": 0.9820316839378781,
+      "low": 0.9626953220631056,
+      "high": 0.9915069765456292,
+      "dimension": "conformance"
+    },
+    {
+      "indicator": "CNF02",
+      "reliability": 0.9650455851760653,
+      "low": 0.9485737004320752,
+      "high": 0.9762459378754762,
+      "dimension": "conformance"
+    },
+    {
+      "indicator": "CNF03",
+      "reliability": NaN,
+      "low": NaN,
+      "high": NaN,
+      "dimension": "conformance"
+    },
+    {
+      "indicator": "CNF04",
+      "reliability": 0.9947030415146927,
+      "low": 0.9898772414182598,
+      "high": 0.9964867195303789,
+      "dimension": "conformance"
+    },
+    {
+      "indicator": "PLS01",
+      "reliability": 0.9920163244027749,
+      "low": 0.9875544631469129,
+      "high": 0.994262563244938,
+      "dimension": "plausibility"
+    },
+    {
+      "indicator": "PLS03",
+      "reliability": 0.9452891147434138,
+      "low": 0.840314547730057,
+      "high": 0.9826992299281121,
+      "dimension": "plausibility"
+    },
+    {
+      "indicator": "PLS02",
+      "reliability": 0.9497891101972262,
+      "low": 0.8902073072653506,
+      "high": 0.9784090310270077,
+      "dimension": "plausibility"
+    },
+    {
+      "indicator": "STD01",
+      "reliability": 0.9956918899563765,
+      "low": 0.9936467512771161,
+      "high": 0.9972002929173285,
+      "dimension": "standardisation"
+    },
+    {
+      "indicator": "STD02",
+      "reliability": 0.996192625450611,
+      "low": 0.9934471932530461,
+      "high": 0.9975044154181442,
+      "dimension": "standardisation"
+    },
+    {
+      "indicator": "STD03",
+      "reliability": 0.9871825179645812,
+      "low": 0.98287847403532,
+      "high": 0.9906606908742133,
+      "dimension": "standardisation"
+    },
+    {
+      "indicator": "STD04",
+      "reliability": 0.9951207962082894,
+      "low": 0.9882175458881205,
+      "high": 0.9974849024294576,
+      "dimension": "standardisation"
+    },
+    {
+      "indicator": "TML02",
+      "reliability": 0.9984404865660046,
+      "low": 0.9976206137736984,
+      "high": 0.9990329502878764,
+      "dimension": "timeliness"
+    },
+    {
+      "indicator": "TML03",
+      "reliability": 0.9756870200627195,
+      "low": 0.9325018180590486,
+      "high": 0.9914001898170797,
+      "dimension": "timeliness"
+    },
+    {
+      "indicator": "TML04",
+      "reliability": 0.9982924066209858,
+      "low": 0.9951829662150791,
+      "high": 0.9990651845198948,
+      "dimension": "timeliness"
+    },
+    {
+      "indicator": "TML06",
+      "reliability": 0.9900508476190538,
+      "low": 0.9762520227221716,
+      "high": 0.99506486341155,
+      "dimension": "timeliness"
+    },
+    {
+      "indicator": "CNT01",
+      "reliability": 0.9945107621171156,
+      "low": 0.9919701191752872,
+      "high": 0.9959845127959788,
+      "dimension": "continuity"
+    },
+    {
+      "indicator": "CNT02",
+      "reliability": 0.9951471468944579,
+      "low": 0.991961562812587,
+      "high": 0.9971914827458529,
+      "dimension": "continuity"
+    },
+    {
+      "indicator": "CNT04",
+      "reliability": 0.9835835908245985,
+      "low": 0.9764881241075951,
+      "high": 0.9886187593444056,
+      "dimension": "continuity"
+    },
+    {
+      "indicator": "AUT01",
+      "reliability": 0.9971649686458552,
+      "low": 0.9956720729137151,
+      "high": 0.9981461453986976,
+      "dimension": "automation"
+    },
+    {
+      "indicator": "AUT02",
+      "reliability": 0.9669682818854366,
+      "low": 0.9552849119889872,
+      "high": 0.9769443897177279,
+      "dimension": "automation"
+    },
+    {
+      "indicator": "AUT05",
+      "reliability": NaN,
+      "low": NaN,
+      "high": NaN,
+      "dimension": "automation"
+    },
+    {
+      "indicator": "AUT06",
+      "reliability": NaN,
+      "low": NaN,
+      "high": NaN,
+      "dimension": "automation"
+    },
+    {
+      "indicator": "AUT07",
+      "reliability": NaN,
+      "low": NaN,
+      "high": NaN,
+      "dimension": "automation"
+    },
+    {
+      "indicator": "AIR01",
+      "reliability": 0.9831139917997764,
+      "low": 0.9779214513084917,
+      "high": 0.9874779098261242,
+      "dimension": "ai_readiness"
+    },
+    {
+      "indicator": "AIR02",
+      "reliability": NaN,
+      "low": NaN,
+      "high": NaN,
+      "dimension": "ai_readiness"
+    },
+    {
+      "indicator": "general",
+      "reliability": 0.9926955850775994,
+      "low": 0.9895342775287873,
+      "high": 0.9948522680785257,
+      "dimension": "general"
+    }
+  ],
+  "precision_by_n": [
+    {
+      "n": 25,
+      "hospitals": 118,
+      "sd_general": 0.012095286466872617,
+      "sd_q90": 0.018383556127398542,
+      "stage_agreement": 1.0,
+      "stage_agreement_q10": 1.0,
+      "mdc95_general": 0.03352642359798846
+    },
+    {
+      "n": 50,
+      "hospitals": 118,
+      "sd_general": 0.008497814452817016,
+      "sd_q90": 0.013607411720527159,
+      "stage_agreement": 1.0,
+      "stage_agreement_q10": 1.0,
+      "mdc95_general": 0.023554739921419692
+    },
+    {
+      "n": 100,
+      "hospitals": 118,
+      "sd_general": 0.005768596446531495,
+      "sd_q90": 0.009512561223983305,
+      "stage_agreement": 1.0,
+      "stage_agreement_q10": 1.0,
+      "mdc95_general": 0.015989733567862482
+    },
+    {
+      "n": 200,
+      "hospitals": 118,
+      "sd_general": 0.0038411679459958276,
+      "sd_q90": 0.0061173512524281244,
+      "stage_agreement": 1.0,
+      "stage_agreement_q10": 1.0,
+      "mdc95_general": 0.010647174336977002
+    },
+    {
+      "n": 400,
+      "hospitals": 118,
+      "sd_general": 0.0022530861536653258,
+      "sd_q90": 0.0038946699113610026,
+      "stage_agreement": 1.0,
+      "stage_agreement_q10": 1.0,
+      "mdc95_general": 0.006245236191588729
+    }
+  ],
+  "sigma_per_encounter": [
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP01",
+      "sigma": 0.04432965651228587
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP02",
+      "sigma": 0.18060493990173734
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP03",
+      "sigma": 0.0
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP04",
+      "sigma": 0.0
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP05",
+      "sigma": 0.016625218623537538
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP06",
+      "sigma": 0.017068101770975154
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CMP07",
+      "sigma": 0.032605381227766524
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNF01",
+      "sigma": 0.0012398092979424371
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNF02",
+      "sigma": 0.003638812579114225
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNF03",
+      "sigma": 0.0
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNF04",
+      "sigma": 0.09664817846892165
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "PLS01",
+      "sigma": 0.004019694454187724
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "PLS03",
+      "sigma": 0.013017894254930298
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "PLS02",
+      "sigma": 2.8587520357506927e-05
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "STD01",
+      "sigma": 0.10232485589255537
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "STD02",
+      "sigma": 0.10685847136685503
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "STD03",
+      "sigma": 0.02680785409638446
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "STD04",
+      "sigma": 0.011564344183964482
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "TML02",
+      "sigma": 0.11277378873118876
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "TML03",
+      "sigma": 0.00307919101736929
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "TML04",
+      "sigma": 0.0567946122848584
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "TML06",
+      "sigma": 0.12814738647302285
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNT01",
+      "sigma": 0.09584333224844457
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNT02",
+      "sigma": 1.639200064612909
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNT04",
+      "sigma": 0.21191715413460468
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "CNT03",
+      "sigma": 1.6375921947136456
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AUT02",
+      "sigma": 0.04018867812808583
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AUT05",
+      "sigma": 0.11014586488671883
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AUT06",
+      "sigma": 0.0
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AUT07",
+      "sigma": 0.012667729367656366
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AUT03",
+      "sigma": 0.1348890391897824
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AIR01",
+      "sigma": 0.22174761735248905
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AIR02",
+      "sigma": 0.0019767307581087497
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "AIR03",
+      "sigma": 0.1037538701962389
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "EQT01",
+      "sigma": 0.20114579848293265
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "EQT02",
+      "sigma": 1.7882033162588438
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "WRK01",
+      "sigma": 408.1641224064081
+    },
+    {
+      "database": "MIMIC-IV",
+      "indicator": "WRK02",
+      "sigma": 4.392630818320835
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP01",
+      "sigma": 0.05316722266021007
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP02",
+      "sigma": 0.3028798388735357
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP03",
+      "sigma": 0.0
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP04",
+      "sigma": 0.03935130702521869
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP05",
+      "sigma": 0.31431992952705456
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP06",
+      "sigma": 0.09524729942914742
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CMP07",
+      "sigma": 0.07265414560931568
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNF01",
+      "sigma": 0.00045034424601783846
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNF02",
+      "sigma": 0.024960504710273237
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNF03",
+      "sigma": 0.0
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNF04",
+      "sigma": 0.014202197413180405
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "PLS01",
+      "sigma": 0.006662541323543603
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "PLS03",
+      "sigma": 0.0010792232219129084
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "PLS02",
+      "sigma": 0.00026181273672443514
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "STD01",
+      "sigma": 0.041003010304696
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "STD02",
+      "sigma": 0.03513284203890425
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "STD03",
+      "sigma": 0.03894134935196887
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "STD04",
+      "sigma": 0.004738772158153556
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "TML02",
+      "sigma": 0.10550878607314004
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "TML03",
+      "sigma": 0.0021641020535756402
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "TML04",
+      "sigma": 0.006652981880493111
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "TML06",
+      "sigma": 0.07463531772459017
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNT01",
+      "sigma": 0.10719701177479184
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNT02",
+      "sigma": 1.2500815845560842
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNT04",
+      "sigma": 0.22973132849981331
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "CNT03",
+      "sigma": 9.351242241689803
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AUT01",
+      "sigma": 0.09225349691193341
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AUT02",
+      "sigma": 0.06152090420836242
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AUT03",
+      "sigma": 0.17313181904394437
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AIR01",
+      "sigma": 0.40674193482615295
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AIR02",
+      "sigma": 0.0
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AIR03",
+      "sigma": 0.1866738326589953
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AIR04",
+      "sigma": 0.36620388787874597
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "EQT01",
+      "sigma": 0.19948992146978883
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "EQT02",
+      "sigma": 0.41562533872375085
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "AUT04",
+      "sigma": 0.1274740049715837
+    },
+    {
+      "database": "eICU-CRD",
+      "indicator": "WRK01",
+      "sigma": 193.61587966245702
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP01",
+      "sigma": 0.3832935135653303
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP02",
+      "sigma": 0.16429468594013746
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP03",
+      "sigma": 0.007587877374047146
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP04",
+      "sigma": 0.0
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP05",
+      "sigma": 0.0
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP06",
+      "sigma": 0.0
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CMP07",
+      "sigma": 0.1558954773260646
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNF01",
+      "sigma": 0.020054121567527252
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNF02",
+      "sigma": 0.0016023896900459506
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNF03",
+      "sigma": 0.0
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNF04",
+      "sigma": 0.08572043993741998
+    },
+    {
+      "database": "Zigong",
+      "indicator": "PLS01",
+      "sigma": 0.017712005866309263
+    },
+    {
+      "database": "Zigong",
+      "indicator": "PLS03",
+      "sigma": 0.003944118892041049
+    },
+    {
+      "database": "Zigong",
+      "indicator": "PLS02",
+      "sigma": 0.0
+    },
+    {
+      "database": "Zigong",
+      "indicator": "STD01",
+      "sigma": 0.10297824731299841
+    },
+    {
+      "database": "Zigong",
+      "indicator": "STD02",
+      "sigma": 0.04699978752413345
+    },
+    {
+      "database": "Zigong",
+      "indicator": "STD03",
+      "sigma": 0.006165509633367948
+    },
+    {
+      "database": "Zigong",
+      "indicator": "STD04",
+      "sigma": 0.023262015158519535
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNT04",
+      "sigma": 0.1666796336097279
+    },
+    {
+      "database": "Zigong",
+      "indicator": "CNT03",
+      "sigma": 5.849471688156095
+    },
+    {
+      "database": "Zigong",
+      "indicator": "AUT02",
+      "sigma": 0.08315223875337975
+    },
+    {
+      "database": "Zigong",
+      "indicator": "AIR01",
+      "sigma": 0.4367590162235984
+    },
+    {
+      "database": "Zigong",
+      "indicator": "AIR02",
+      "sigma": 0.2744138709324316
+    },
+    {
+      "database": "Zigong",
+      "indicator": "AIR03",
+      "sigma": 0.20564433955092637
+    },
+    {
+      "database": "Zigong",
+      "indicator": "EQT01",
+      "sigma": 0.22946053406334282
+    },
+    {
+      "database": "Zigong",
+      "indicator": "WRK01",
+      "sigma": 448.81504733042897
+    }
+  ],
+  "general_score_reliability": 0.9926955850775994
+}

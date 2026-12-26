@@ -1,0 +1,532 @@
+database,defect,rate,method,groups,share_flagging,detected
+MIMIC-IV,coarsen_time,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,coarsen_time,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,coarsen_time,0.1,Missingness only,9,0.0,False
+MIMIC-IV,coarsen_time,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,coarsen_time,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,coarsen_time,0.3,Missingness only,9,0.0,False
+MIMIC-IV,coarsen_time,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,coarsen_time,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,coarsen_time,0.6,Missingness only,9,0.0,False
+MIMIC-IV,corrupt_values,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,corrupt_values,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,corrupt_values,0.1,Missingness only,9,0.0,False
+MIMIC-IV,corrupt_values,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,corrupt_values,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,corrupt_values,0.3,Missingness only,9,0.0,False
+MIMIC-IV,corrupt_values,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,corrupt_values,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,corrupt_values,0.6,Missingness only,9,0.0,False
+MIMIC-IV,delay_entry,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,delay_entry,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,delay_entry,0.1,Missingness only,9,0.0,False
+MIMIC-IV,delay_entry,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,delay_entry,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,delay_entry,0.3,Missingness only,9,0.0,False
+MIMIC-IV,delay_entry,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,delay_entry,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,delay_entry,0.6,Missingness only,9,0.0,False
+MIMIC-IV,device_to_manual,0.1,Audit (47 indicators),9,0.0,False
+MIMIC-IV,device_to_manual,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,device_to_manual,0.1,Missingness only,9,0.0,False
+MIMIC-IV,device_to_manual,0.3,Audit (47 indicators),9,0.0,False
+MIMIC-IV,device_to_manual,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,device_to_manual,0.3,Missingness only,9,0.0,False
+MIMIC-IV,device_to_manual,0.6,Audit (47 indicators),9,0.0,False
+MIMIC-IV,device_to_manual,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,device_to_manual,0.6,Missingness only,9,0.0,False
+MIMIC-IV,drop_demographics,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_demographics,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,drop_demographics,0.1,Missingness only,9,0.0,False
+MIMIC-IV,drop_demographics,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_demographics,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,drop_demographics,0.3,Missingness only,9,0.0,False
+MIMIC-IV,drop_demographics,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_demographics,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,drop_demographics,0.6,Missingness only,9,0.0,False
+MIMIC-IV,drop_labs,0.1,Audit (47 indicators),9,0.6666666666666666,True
+MIMIC-IV,drop_labs,0.1,Conventional checks,9,0.6666666666666666,True
+MIMIC-IV,drop_labs,0.1,Missingness only,9,0.6666666666666666,True
+MIMIC-IV,drop_labs,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_labs,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,drop_labs,0.3,Missingness only,9,1.0,True
+MIMIC-IV,drop_labs,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_labs,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,drop_labs,0.6,Missingness only,9,1.0,True
+MIMIC-IV,drop_outcome,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_outcome,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,drop_outcome,0.1,Missingness only,9,0.0,False
+MIMIC-IV,drop_outcome,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_outcome,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,drop_outcome,0.3,Missingness only,9,0.0,False
+MIMIC-IV,drop_outcome,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_outcome,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,drop_outcome,0.6,Missingness only,9,0.0,False
+MIMIC-IV,drop_timestamps,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_timestamps,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,drop_timestamps,0.1,Missingness only,9,0.7777777777777778,True
+MIMIC-IV,drop_timestamps,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_timestamps,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,drop_timestamps,0.3,Missingness only,9,1.0,True
+MIMIC-IV,drop_timestamps,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_timestamps,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,drop_timestamps,0.6,Missingness only,9,1.0,True
+MIMIC-IV,drop_vitals,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_vitals,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,drop_vitals,0.1,Missingness only,9,0.0,False
+MIMIC-IV,drop_vitals,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_vitals,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,drop_vitals,0.3,Missingness only,9,0.0,False
+MIMIC-IV,drop_vitals,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,drop_vitals,0.6,Conventional checks,9,0.7777777777777778,True
+MIMIC-IV,drop_vitals,0.6,Missingness only,9,0.7777777777777778,True
+MIMIC-IV,duplicate,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,duplicate,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,duplicate,0.1,Missingness only,9,0.0,False
+MIMIC-IV,duplicate,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,duplicate,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,duplicate,0.3,Missingness only,9,0.0,False
+MIMIC-IV,duplicate,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,duplicate,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,duplicate,0.6,Missingness only,9,0.0,False
+MIMIC-IV,free_text_values,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,free_text_values,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,free_text_values,0.1,Missingness only,9,0.0,False
+MIMIC-IV,free_text_values,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,free_text_values,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,free_text_values,0.3,Missingness only,9,0.0,False
+MIMIC-IV,free_text_values,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,free_text_values,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,free_text_values,0.6,Missingness only,9,1.0,True
+MIMIC-IV,group_lab_gap,0.1,Audit (47 indicators),9,0.1111111111111111,False
+MIMIC-IV,group_lab_gap,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,group_lab_gap,0.1,Missingness only,9,0.0,False
+MIMIC-IV,group_lab_gap,0.3,Audit (47 indicators),9,0.3333333333333333,False
+MIMIC-IV,group_lab_gap,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,group_lab_gap,0.3,Missingness only,9,0.0,False
+MIMIC-IV,group_lab_gap,0.6,Audit (47 indicators),9,0.5555555555555556,True
+MIMIC-IV,group_lab_gap,0.6,Conventional checks,9,0.5555555555555556,True
+MIMIC-IV,group_lab_gap,0.6,Missingness only,9,0.5555555555555556,True
+MIMIC-IV,heap_values,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,heap_values,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,heap_values,0.1,Missingness only,9,0.0,False
+MIMIC-IV,heap_values,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,heap_values,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,heap_values,0.3,Missingness only,9,0.0,False
+MIMIC-IV,heap_values,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,heap_values,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,heap_values,0.6,Missingness only,9,0.0,False
+MIMIC-IV,local_codes,0.1,Audit (47 indicators),9,0.6666666666666666,True
+MIMIC-IV,local_codes,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,local_codes,0.1,Missingness only,9,0.0,False
+MIMIC-IV,local_codes,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,local_codes,0.3,Conventional checks,9,0.3333333333333333,False
+MIMIC-IV,local_codes,0.3,Missingness only,9,0.0,False
+MIMIC-IV,local_codes,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,local_codes,0.6,Conventional checks,9,0.8888888888888888,True
+MIMIC-IV,local_codes,0.6,Missingness only,9,0.0,False
+MIMIC-IV,shift_time,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,shift_time,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,shift_time,0.1,Missingness only,9,0.6666666666666666,True
+MIMIC-IV,shift_time,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,shift_time,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,shift_time,0.3,Missingness only,9,1.0,True
+MIMIC-IV,shift_time,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,shift_time,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,shift_time,0.6,Missingness only,9,1.0,True
+MIMIC-IV,strip_codes,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_codes,0.1,Conventional checks,9,0.1111111111111111,False
+MIMIC-IV,strip_codes,0.1,Missingness only,9,0.0,False
+MIMIC-IV,strip_codes,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_codes,0.3,Conventional checks,9,0.2222222222222222,False
+MIMIC-IV,strip_codes,0.3,Missingness only,9,0.0,False
+MIMIC-IV,strip_codes,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_codes,0.6,Conventional checks,9,0.8888888888888888,True
+MIMIC-IV,strip_codes,0.6,Missingness only,9,0.0,False
+MIMIC-IV,strip_units,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_units,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,strip_units,0.1,Missingness only,9,0.0,False
+MIMIC-IV,strip_units,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_units,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,strip_units,0.3,Missingness only,9,0.0,False
+MIMIC-IV,strip_units,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,strip_units,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,strip_units,0.6,Missingness only,9,0.0,False
+MIMIC-IV,unit_scaling,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unit_scaling,0.1,Conventional checks,9,1.0,True
+MIMIC-IV,unit_scaling,0.1,Missingness only,9,0.0,False
+MIMIC-IV,unit_scaling,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unit_scaling,0.3,Conventional checks,9,1.0,True
+MIMIC-IV,unit_scaling,0.3,Missingness only,9,0.0,False
+MIMIC-IV,unit_scaling,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unit_scaling,0.6,Conventional checks,9,1.0,True
+MIMIC-IV,unit_scaling,0.6,Missingness only,9,0.0,False
+MIMIC-IV,unlink_orders,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unlink_orders,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,unlink_orders,0.1,Missingness only,9,0.0,False
+MIMIC-IV,unlink_orders,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unlink_orders,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,unlink_orders,0.3,Missingness only,9,0.0,False
+MIMIC-IV,unlink_orders,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unlink_orders,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,unlink_orders,0.6,Missingness only,9,0.0,False
+MIMIC-IV,unverify,0.1,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unverify,0.1,Conventional checks,9,0.0,False
+MIMIC-IV,unverify,0.1,Missingness only,9,0.0,False
+MIMIC-IV,unverify,0.3,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unverify,0.3,Conventional checks,9,0.0,False
+MIMIC-IV,unverify,0.3,Missingness only,9,0.0,False
+MIMIC-IV,unverify,0.6,Audit (47 indicators),9,1.0,True
+MIMIC-IV,unverify,0.6,Conventional checks,9,0.0,False
+MIMIC-IV,unverify,0.6,Missingness only,9,0.0,False
+Zigong,coarsen_time,0.1,Audit (47 indicators),11,0.0,False
+Zigong,coarsen_time,0.1,Conventional checks,11,0.0,False
+Zigong,coarsen_time,0.1,Missingness only,11,0.0,False
+Zigong,coarsen_time,0.3,Audit (47 indicators),11,0.8181818181818182,True
+Zigong,coarsen_time,0.3,Conventional checks,11,0.0,False
+Zigong,coarsen_time,0.3,Missingness only,11,0.0,False
+Zigong,coarsen_time,0.6,Audit (47 indicators),11,1.0,True
+Zigong,coarsen_time,0.6,Conventional checks,11,0.0,False
+Zigong,coarsen_time,0.6,Missingness only,11,0.0,False
+Zigong,corrupt_values,0.1,Audit (47 indicators),11,1.0,True
+Zigong,corrupt_values,0.1,Conventional checks,11,1.0,True
+Zigong,corrupt_values,0.1,Missingness only,11,0.0,False
+Zigong,corrupt_values,0.3,Audit (47 indicators),11,1.0,True
+Zigong,corrupt_values,0.3,Conventional checks,11,1.0,True
+Zigong,corrupt_values,0.3,Missingness only,11,0.0,False
+Zigong,corrupt_values,0.6,Audit (47 indicators),11,1.0,True
+Zigong,corrupt_values,0.6,Conventional checks,11,1.0,True
+Zigong,corrupt_values,0.6,Missingness only,11,0.0,False
+Zigong,delay_entry,0.1,Audit (47 indicators),11,0.0,False
+Zigong,delay_entry,0.1,Conventional checks,11,0.0,False
+Zigong,delay_entry,0.1,Missingness only,11,0.0,False
+Zigong,delay_entry,0.3,Audit (47 indicators),11,0.0,False
+Zigong,delay_entry,0.3,Conventional checks,11,0.0,False
+Zigong,delay_entry,0.3,Missingness only,11,0.0,False
+Zigong,delay_entry,0.6,Audit (47 indicators),11,0.0,False
+Zigong,delay_entry,0.6,Conventional checks,11,0.0,False
+Zigong,delay_entry,0.6,Missingness only,11,0.0,False
+Zigong,device_to_manual,0.1,Audit (47 indicators),11,0.0,False
+Zigong,device_to_manual,0.1,Conventional checks,11,0.0,False
+Zigong,device_to_manual,0.1,Missingness only,11,0.0,False
+Zigong,device_to_manual,0.3,Audit (47 indicators),11,0.0,False
+Zigong,device_to_manual,0.3,Conventional checks,11,0.0,False
+Zigong,device_to_manual,0.3,Missingness only,11,0.0,False
+Zigong,device_to_manual,0.6,Audit (47 indicators),11,0.0,False
+Zigong,device_to_manual,0.6,Conventional checks,11,0.0,False
+Zigong,device_to_manual,0.6,Missingness only,11,0.0,False
+Zigong,drop_demographics,0.1,Audit (47 indicators),11,0.9090909090909091,True
+Zigong,drop_demographics,0.1,Conventional checks,11,0.9090909090909091,True
+Zigong,drop_demographics,0.1,Missingness only,11,0.0,False
+Zigong,drop_demographics,0.3,Audit (47 indicators),11,1.0,True
+Zigong,drop_demographics,0.3,Conventional checks,11,1.0,True
+Zigong,drop_demographics,0.3,Missingness only,11,0.0,False
+Zigong,drop_demographics,0.6,Audit (47 indicators),11,1.0,True
+Zigong,drop_demographics,0.6,Conventional checks,11,1.0,True
+Zigong,drop_demographics,0.6,Missingness only,11,0.0,False
+Zigong,drop_labs,0.1,Audit (47 indicators),11,0.09090909090909091,False
+Zigong,drop_labs,0.1,Conventional checks,11,0.09090909090909091,False
+Zigong,drop_labs,0.1,Missingness only,11,0.09090909090909091,False
+Zigong,drop_labs,0.3,Audit (47 indicators),11,1.0,True
+Zigong,drop_labs,0.3,Conventional checks,11,1.0,True
+Zigong,drop_labs,0.3,Missingness only,11,1.0,True
+Zigong,drop_labs,0.6,Audit (47 indicators),11,1.0,True
+Zigong,drop_labs,0.6,Conventional checks,11,1.0,True
+Zigong,drop_labs,0.6,Missingness only,11,1.0,True
+Zigong,drop_outcome,0.1,Audit (47 indicators),11,1.0,True
+Zigong,drop_outcome,0.1,Conventional checks,11,1.0,True
+Zigong,drop_outcome,0.1,Missingness only,11,0.0,False
+Zigong,drop_outcome,0.3,Audit (47 indicators),11,1.0,True
+Zigong,drop_outcome,0.3,Conventional checks,11,1.0,True
+Zigong,drop_outcome,0.3,Missingness only,11,0.0,False
+Zigong,drop_outcome,0.6,Audit (47 indicators),11,1.0,True
+Zigong,drop_outcome,0.6,Conventional checks,11,1.0,True
+Zigong,drop_outcome,0.6,Missingness only,11,0.0,False
+Zigong,drop_timestamps,0.1,Audit (47 indicators),11,1.0,True
+Zigong,drop_timestamps,0.1,Conventional checks,11,1.0,True
+Zigong,drop_timestamps,0.1,Missingness only,11,0.0,False
+Zigong,drop_timestamps,0.3,Audit (47 indicators),11,1.0,True
+Zigong,drop_timestamps,0.3,Conventional checks,11,1.0,True
+Zigong,drop_timestamps,0.3,Missingness only,11,1.0,True
+Zigong,drop_timestamps,0.6,Audit (47 indicators),11,1.0,True
+Zigong,drop_timestamps,0.6,Conventional checks,11,1.0,True
+Zigong,drop_timestamps,0.6,Missingness only,11,1.0,True
+Zigong,drop_vitals,0.1,Audit (47 indicators),11,0.0,False
+Zigong,drop_vitals,0.1,Conventional checks,11,0.0,False
+Zigong,drop_vitals,0.1,Missingness only,11,0.0,False
+Zigong,drop_vitals,0.3,Audit (47 indicators),11,0.6363636363636364,True
+Zigong,drop_vitals,0.3,Conventional checks,11,0.0,False
+Zigong,drop_vitals,0.3,Missingness only,11,0.0,False
+Zigong,drop_vitals,0.6,Audit (47 indicators),11,0.8181818181818182,True
+Zigong,drop_vitals,0.6,Conventional checks,11,0.0,False
+Zigong,drop_vitals,0.6,Missingness only,11,0.0,False
+Zigong,duplicate,0.1,Audit (47 indicators),11,1.0,True
+Zigong,duplicate,0.1,Conventional checks,11,1.0,True
+Zigong,duplicate,0.1,Missingness only,11,0.0,False
+Zigong,duplicate,0.3,Audit (47 indicators),11,1.0,True
+Zigong,duplicate,0.3,Conventional checks,11,1.0,True
+Zigong,duplicate,0.3,Missingness only,11,0.0,False
+Zigong,duplicate,0.6,Audit (47 indicators),11,1.0,True
+Zigong,duplicate,0.6,Conventional checks,11,1.0,True
+Zigong,duplicate,0.6,Missingness only,11,0.0,False
+Zigong,free_text_values,0.1,Audit (47 indicators),11,1.0,True
+Zigong,free_text_values,0.1,Conventional checks,11,0.0,False
+Zigong,free_text_values,0.1,Missingness only,11,0.0,False
+Zigong,free_text_values,0.3,Audit (47 indicators),11,1.0,True
+Zigong,free_text_values,0.3,Conventional checks,11,0.09090909090909091,False
+Zigong,free_text_values,0.3,Missingness only,11,0.0,False
+Zigong,free_text_values,0.6,Audit (47 indicators),11,1.0,True
+Zigong,free_text_values,0.6,Conventional checks,11,0.6363636363636364,True
+Zigong,free_text_values,0.6,Missingness only,11,0.0,False
+Zigong,heap_values,0.1,Audit (47 indicators),11,0.9090909090909091,True
+Zigong,heap_values,0.1,Conventional checks,11,0.0,False
+Zigong,heap_values,0.1,Missingness only,11,0.0,False
+Zigong,heap_values,0.3,Audit (47 indicators),11,0.9090909090909091,True
+Zigong,heap_values,0.3,Conventional checks,11,0.0,False
+Zigong,heap_values,0.3,Missingness only,11,0.0,False
+Zigong,heap_values,0.6,Audit (47 indicators),11,0.9090909090909091,True
+Zigong,heap_values,0.6,Conventional checks,11,0.0,False
+Zigong,heap_values,0.6,Missingness only,11,0.0,False
+Zigong,local_codes,0.1,Audit (47 indicators),11,0.0,False
+Zigong,local_codes,0.1,Conventional checks,11,0.0,False
+Zigong,local_codes,0.1,Missingness only,11,0.0,False
+Zigong,local_codes,0.3,Audit (47 indicators),11,0.6363636363636364,True
+Zigong,local_codes,0.3,Conventional checks,11,0.18181818181818182,False
+Zigong,local_codes,0.3,Missingness only,11,0.0,False
+Zigong,local_codes,0.6,Audit (47 indicators),11,1.0,True
+Zigong,local_codes,0.6,Conventional checks,11,0.6363636363636364,True
+Zigong,local_codes,0.6,Missingness only,11,0.0,False
+Zigong,shift_time,0.1,Audit (47 indicators),11,1.0,True
+Zigong,shift_time,0.1,Conventional checks,11,1.0,True
+Zigong,shift_time,0.1,Missingness only,11,0.09090909090909091,False
+Zigong,shift_time,0.3,Audit (47 indicators),11,1.0,True
+Zigong,shift_time,0.3,Conventional checks,11,1.0,True
+Zigong,shift_time,0.3,Missingness only,11,0.9090909090909091,True
+Zigong,shift_time,0.6,Audit (47 indicators),11,1.0,True
+Zigong,shift_time,0.6,Conventional checks,11,1.0,True
+Zigong,shift_time,0.6,Missingness only,11,1.0,True
+Zigong,strip_codes,0.1,Audit (47 indicators),11,1.0,True
+Zigong,strip_codes,0.1,Conventional checks,11,0.0,False
+Zigong,strip_codes,0.1,Missingness only,11,0.0,False
+Zigong,strip_codes,0.3,Audit (47 indicators),11,1.0,True
+Zigong,strip_codes,0.3,Conventional checks,11,0.36363636363636365,False
+Zigong,strip_codes,0.3,Missingness only,11,0.0,False
+Zigong,strip_codes,0.6,Audit (47 indicators),11,1.0,True
+Zigong,strip_codes,0.6,Conventional checks,11,0.36363636363636365,False
+Zigong,strip_codes,0.6,Missingness only,11,0.0,False
+Zigong,strip_units,0.1,Audit (47 indicators),11,1.0,True
+Zigong,strip_units,0.1,Conventional checks,11,1.0,True
+Zigong,strip_units,0.1,Missingness only,11,0.0,False
+Zigong,strip_units,0.3,Audit (47 indicators),11,1.0,True
+Zigong,strip_units,0.3,Conventional checks,11,1.0,True
+Zigong,strip_units,0.3,Missingness only,11,0.0,False
+Zigong,strip_units,0.6,Audit (47 indicators),11,1.0,True
+Zigong,strip_units,0.6,Conventional checks,11,1.0,True
+Zigong,strip_units,0.6,Missingness only,11,0.0,False
+Zigong,unit_scaling,0.1,Audit (47 indicators),11,1.0,True
+Zigong,unit_scaling,0.1,Conventional checks,11,1.0,True
+Zigong,unit_scaling,0.1,Missingness only,11,0.0,False
+Zigong,unit_scaling,0.3,Audit (47 indicators),11,1.0,True
+Zigong,unit_scaling,0.3,Conventional checks,11,1.0,True
+Zigong,unit_scaling,0.3,Missingness only,11,0.0,False
+Zigong,unit_scaling,0.6,Audit (47 indicators),11,1.0,True
+Zigong,unit_scaling,0.6,Conventional checks,11,1.0,True
+Zigong,unit_scaling,0.6,Missingness only,11,0.0,False
+Zigong,unlink_orders,0.1,Audit (47 indicators),11,0.0,False
+Zigong,unlink_orders,0.1,Conventional checks,11,0.0,False
+Zigong,unlink_orders,0.1,Missingness only,11,0.0,False
+Zigong,unlink_orders,0.3,Audit (47 indicators),11,0.0,False
+Zigong,unlink_orders,0.3,Conventional checks,11,0.0,False
+Zigong,unlink_orders,0.3,Missingness only,11,0.0,False
+Zigong,unlink_orders,0.6,Audit (47 indicators),11,0.0,False
+Zigong,unlink_orders,0.6,Conventional checks,11,0.0,False
+Zigong,unlink_orders,0.6,Missingness only,11,0.0,False
+Zigong,unverify,0.1,Audit (47 indicators),11,0.0,False
+Zigong,unverify,0.1,Conventional checks,11,0.0,False
+Zigong,unverify,0.1,Missingness only,11,0.0,False
+Zigong,unverify,0.3,Audit (47 indicators),11,0.0,False
+Zigong,unverify,0.3,Conventional checks,11,0.0,False
+Zigong,unverify,0.3,Missingness only,11,0.0,False
+Zigong,unverify,0.6,Audit (47 indicators),11,0.0,False
+Zigong,unverify,0.6,Conventional checks,11,0.0,False
+Zigong,unverify,0.6,Missingness only,11,0.0,False
+eICU-CRD,coarsen_time,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,coarsen_time,0.1,Conventional checks,40,0.0,False
+eICU-CRD,coarsen_time,0.1,Missingness only,40,0.0,False
+eICU-CRD,coarsen_time,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,coarsen_time,0.3,Conventional checks,40,0.0,False
+eICU-CRD,coarsen_time,0.3,Missingness only,40,0.0,False
+eICU-CRD,coarsen_time,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,coarsen_time,0.6,Conventional checks,40,0.0,False
+eICU-CRD,coarsen_time,0.6,Missingness only,40,0.0,False
+eICU-CRD,corrupt_values,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,corrupt_values,0.1,Conventional checks,40,1.0,True
+eICU-CRD,corrupt_values,0.1,Missingness only,40,0.0,False
+eICU-CRD,corrupt_values,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,corrupt_values,0.3,Conventional checks,40,1.0,True
+eICU-CRD,corrupt_values,0.3,Missingness only,40,0.0,False
+eICU-CRD,corrupt_values,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,corrupt_values,0.6,Conventional checks,40,1.0,True
+eICU-CRD,corrupt_values,0.6,Missingness only,40,0.0,False
+eICU-CRD,delay_entry,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,delay_entry,0.1,Conventional checks,40,0.0,False
+eICU-CRD,delay_entry,0.1,Missingness only,40,0.0,False
+eICU-CRD,delay_entry,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,delay_entry,0.3,Conventional checks,40,0.0,False
+eICU-CRD,delay_entry,0.3,Missingness only,40,0.0,False
+eICU-CRD,delay_entry,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,delay_entry,0.6,Conventional checks,40,0.0,False
+eICU-CRD,delay_entry,0.6,Missingness only,40,0.0,False
+eICU-CRD,device_to_manual,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,device_to_manual,0.1,Conventional checks,40,0.0,False
+eICU-CRD,device_to_manual,0.1,Missingness only,40,0.0,False
+eICU-CRD,device_to_manual,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,device_to_manual,0.3,Conventional checks,40,0.0,False
+eICU-CRD,device_to_manual,0.3,Missingness only,40,0.0,False
+eICU-CRD,device_to_manual,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,device_to_manual,0.6,Conventional checks,40,0.0,False
+eICU-CRD,device_to_manual,0.6,Missingness only,40,0.0,False
+eICU-CRD,drop_demographics,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_demographics,0.1,Conventional checks,40,1.0,True
+eICU-CRD,drop_demographics,0.1,Missingness only,40,0.0,False
+eICU-CRD,drop_demographics,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_demographics,0.3,Conventional checks,40,1.0,True
+eICU-CRD,drop_demographics,0.3,Missingness only,40,0.0,False
+eICU-CRD,drop_demographics,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_demographics,0.6,Conventional checks,40,1.0,True
+eICU-CRD,drop_demographics,0.6,Missingness only,40,0.0,False
+eICU-CRD,drop_labs,0.1,Audit (47 indicators),40,0.025,False
+eICU-CRD,drop_labs,0.1,Conventional checks,40,0.0,False
+eICU-CRD,drop_labs,0.1,Missingness only,40,0.0,False
+eICU-CRD,drop_labs,0.3,Audit (47 indicators),40,0.975,True
+eICU-CRD,drop_labs,0.3,Conventional checks,40,0.975,True
+eICU-CRD,drop_labs,0.3,Missingness only,40,0.975,True
+eICU-CRD,drop_labs,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_labs,0.6,Conventional checks,40,1.0,True
+eICU-CRD,drop_labs,0.6,Missingness only,40,1.0,True
+eICU-CRD,drop_outcome,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_outcome,0.1,Conventional checks,40,1.0,True
+eICU-CRD,drop_outcome,0.1,Missingness only,40,0.0,False
+eICU-CRD,drop_outcome,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_outcome,0.3,Conventional checks,40,1.0,True
+eICU-CRD,drop_outcome,0.3,Missingness only,40,0.0,False
+eICU-CRD,drop_outcome,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_outcome,0.6,Conventional checks,40,1.0,True
+eICU-CRD,drop_outcome,0.6,Missingness only,40,0.0,False
+eICU-CRD,drop_timestamps,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_timestamps,0.1,Conventional checks,40,1.0,True
+eICU-CRD,drop_timestamps,0.1,Missingness only,40,0.0,False
+eICU-CRD,drop_timestamps,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_timestamps,0.3,Conventional checks,40,1.0,True
+eICU-CRD,drop_timestamps,0.3,Missingness only,40,1.0,True
+eICU-CRD,drop_timestamps,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_timestamps,0.6,Conventional checks,40,1.0,True
+eICU-CRD,drop_timestamps,0.6,Missingness only,40,1.0,True
+eICU-CRD,drop_vitals,0.1,Audit (47 indicators),40,0.95,True
+eICU-CRD,drop_vitals,0.1,Conventional checks,40,0.0,False
+eICU-CRD,drop_vitals,0.1,Missingness only,40,0.0,False
+eICU-CRD,drop_vitals,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_vitals,0.3,Conventional checks,40,0.175,False
+eICU-CRD,drop_vitals,0.3,Missingness only,40,0.075,False
+eICU-CRD,drop_vitals,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,drop_vitals,0.6,Conventional checks,40,0.725,True
+eICU-CRD,drop_vitals,0.6,Missingness only,40,0.375,False
+eICU-CRD,duplicate,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,duplicate,0.1,Conventional checks,40,1.0,True
+eICU-CRD,duplicate,0.1,Missingness only,40,0.0,False
+eICU-CRD,duplicate,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,duplicate,0.3,Conventional checks,40,1.0,True
+eICU-CRD,duplicate,0.3,Missingness only,40,0.0,False
+eICU-CRD,duplicate,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,duplicate,0.6,Conventional checks,40,1.0,True
+eICU-CRD,duplicate,0.6,Missingness only,40,0.0,False
+eICU-CRD,free_text_values,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,free_text_values,0.1,Conventional checks,40,0.05,False
+eICU-CRD,free_text_values,0.1,Missingness only,40,0.0,False
+eICU-CRD,free_text_values,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,free_text_values,0.3,Conventional checks,40,0.175,False
+eICU-CRD,free_text_values,0.3,Missingness only,40,0.025,False
+eICU-CRD,free_text_values,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,free_text_values,0.6,Conventional checks,40,0.6,True
+eICU-CRD,free_text_values,0.6,Missingness only,40,0.35,False
+eICU-CRD,group_lab_gap,0.1,Audit (47 indicators),40,0.0,False
+eICU-CRD,group_lab_gap,0.1,Conventional checks,40,0.0,False
+eICU-CRD,group_lab_gap,0.1,Missingness only,40,0.0,False
+eICU-CRD,group_lab_gap,0.3,Audit (47 indicators),40,0.0,False
+eICU-CRD,group_lab_gap,0.3,Conventional checks,40,0.0,False
+eICU-CRD,group_lab_gap,0.3,Missingness only,40,0.0,False
+eICU-CRD,group_lab_gap,0.6,Audit (47 indicators),40,0.125,False
+eICU-CRD,group_lab_gap,0.6,Conventional checks,40,0.125,False
+eICU-CRD,group_lab_gap,0.6,Missingness only,40,0.125,False
+eICU-CRD,heap_values,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,heap_values,0.1,Conventional checks,40,0.0,False
+eICU-CRD,heap_values,0.1,Missingness only,40,0.0,False
+eICU-CRD,heap_values,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,heap_values,0.3,Conventional checks,40,0.0,False
+eICU-CRD,heap_values,0.3,Missingness only,40,0.0,False
+eICU-CRD,heap_values,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,heap_values,0.6,Conventional checks,40,0.0,False
+eICU-CRD,heap_values,0.6,Missingness only,40,0.0,False
+eICU-CRD,local_codes,0.1,Audit (47 indicators),40,0.025,False
+eICU-CRD,local_codes,0.1,Conventional checks,40,0.0,False
+eICU-CRD,local_codes,0.1,Missingness only,40,0.0,False
+eICU-CRD,local_codes,0.3,Audit (47 indicators),40,0.675,True
+eICU-CRD,local_codes,0.3,Conventional checks,40,0.225,False
+eICU-CRD,local_codes,0.3,Missingness only,40,0.0,False
+eICU-CRD,local_codes,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,local_codes,0.6,Conventional checks,40,0.75,True
+eICU-CRD,local_codes,0.6,Missingness only,40,0.0,False
+eICU-CRD,shift_time,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,shift_time,0.1,Conventional checks,40,1.0,True
+eICU-CRD,shift_time,0.1,Missingness only,40,0.0,False
+eICU-CRD,shift_time,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,shift_time,0.3,Conventional checks,40,1.0,True
+eICU-CRD,shift_time,0.3,Missingness only,40,0.975,True
+eICU-CRD,shift_time,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,shift_time,0.6,Conventional checks,40,1.0,True
+eICU-CRD,shift_time,0.6,Missingness only,40,1.0,True
+eICU-CRD,strip_codes,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_codes,0.1,Conventional checks,40,0.0,False
+eICU-CRD,strip_codes,0.1,Missingness only,40,0.0,False
+eICU-CRD,strip_codes,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_codes,0.3,Conventional checks,40,0.2,False
+eICU-CRD,strip_codes,0.3,Missingness only,40,0.0,False
+eICU-CRD,strip_codes,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_codes,0.6,Conventional checks,40,0.75,True
+eICU-CRD,strip_codes,0.6,Missingness only,40,0.0,False
+eICU-CRD,strip_units,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_units,0.1,Conventional checks,40,1.0,True
+eICU-CRD,strip_units,0.1,Missingness only,40,0.0,False
+eICU-CRD,strip_units,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_units,0.3,Conventional checks,40,1.0,True
+eICU-CRD,strip_units,0.3,Missingness only,40,0.0,False
+eICU-CRD,strip_units,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,strip_units,0.6,Conventional checks,40,1.0,True
+eICU-CRD,strip_units,0.6,Missingness only,40,0.0,False
+eICU-CRD,unit_scaling,0.1,Audit (47 indicators),40,1.0,True
+eICU-CRD,unit_scaling,0.1,Conventional checks,40,1.0,True
+eICU-CRD,unit_scaling,0.1,Missingness only,40,0.0,False
+eICU-CRD,unit_scaling,0.3,Audit (47 indicators),40,1.0,True
+eICU-CRD,unit_scaling,0.3,Conventional checks,40,1.0,True
+eICU-CRD,unit_scaling,0.3,Missingness only,40,0.0,False
+eICU-CRD,unit_scaling,0.6,Audit (47 indicators),40,1.0,True
+eICU-CRD,unit_scaling,0.6,Conventional checks,40,1.0,True
+eICU-CRD,unit_scaling,0.6,Missingness only,40,0.0,False
+eICU-CRD,unlink_orders,0.1,Audit (47 indicators),40,0.0,False
+eICU-CRD,unlink_orders,0.1,Conventional checks,40,0.0,False
+eICU-CRD,unlink_orders,0.1,Missingness only,40,0.0,False
+eICU-CRD,unlink_orders,0.3,Audit (47 indicators),40,0.0,False
+eICU-CRD,unlink_orders,0.3,Conventional checks,40,0.0,False
+eICU-CRD,unlink_orders,0.3,Missingness only,40,0.0,False
+eICU-CRD,unlink_orders,0.6,Audit (47 indicators),40,0.0,False
+eICU-CRD,unlink_orders,0.6,Conventional checks,40,0.0,False
+eICU-CRD,unlink_orders,0.6,Missingness only,40,0.0,False
+eICU-CRD,unverify,0.1,Audit (47 indicators),40,0.0,False
+eICU-CRD,unverify,0.1,Conventional checks,40,0.0,False
+eICU-CRD,unverify,0.1,Missingness only,40,0.0,False
+eICU-CRD,unverify,0.3,Audit (47 indicators),40,0.0,False
+eICU-CRD,unverify,0.3,Conventional checks,40,0.0,False
+eICU-CRD,unverify,0.3,Missingness only,40,0.0,False
+eICU-CRD,unverify,0.6,Audit (47 indicators),40,0.0,False
+eICU-CRD,unverify,0.6,Conventional checks,40,0.0,False
+eICU-CRD,unverify,0.6,Missingness only,40,0.0,False

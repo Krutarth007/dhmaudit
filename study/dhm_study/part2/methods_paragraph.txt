@@ -1,0 +1,22 @@
+Measurement properties were assessed with the COSMIN taxonomy and twelve hypotheses with
+quantitative success criteria fixed before analysis. Responsiveness was tested by injecting 20 defects
+(dhmaudit.DEFECTS) at 10%, 30%, 60% of eligible records into a random
+validation panel of each database (3,000 MIMIC-IV stays, 75 stays from each of 40 eICU-CRD hospitals,
+1,200 Zigong ICU episodes) whose canonical events were saved during the main audit; all 61 versions of
+each panel were audited in a single pass and the unmodified panel reproduced the main audit exactly. A
+target responded when it moved in the declared direction by more than 0.005 in at least half of
+the groups. Detection by the audit, by its completeness, conformance and plausibility indicators
+(conventional checks) and by core-variable presence alone was judged against the minimal detectable
+change (MDC95) of each indicator at the group size, from per-encounter standard deviations derived from
+the bootstrap intervals of the main audit. The MIMIC-IV eMAR roll-out (2011 to 2013) served as a natural
+experiment with five negative-control indicators and a patient-cluster bootstrap. Reliability was
+estimated by 200 random split-halves (Spearman-Brown) in eICU-CRD hospitals with at least
+100 encounters, by one-way ICCs at hospital and unit level, by repeated subsampling
+(25, 50, 100, 200, 400 encounters, 200 draws) and by two-way random-effects ICC
+for absolute agreement and quadratic-weighted kappa between 2014 and 2015. Structural validity was
+examined with Spearman correlations within and between dimensions (permutation test) and parallel
+analysis. Known-groups contrasts used Hedges g with bootstrap intervals; convergent validity used the
+share of stays with an APACHE IVa score. Robustness was assessed across 72 scoring specifications
+(stage threshold, assessable share, treatment of non-assessable indicators, floors and weighting),
+1000 Dirichlet-distributed weight vectors and 12, 24 and 48 h windows. Analyses that
+re-aggregate encounters used the 32 encounter-level scored indicators.

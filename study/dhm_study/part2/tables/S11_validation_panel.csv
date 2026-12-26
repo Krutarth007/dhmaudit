@@ -1,0 +1,4 @@
+database,panel encounters,events,events per encounter,grouping,groups,groups with >= 10 encounters,share of cohort
+MIMIC-IV,3000,8407045,2802,site_id x unit_id,9,9,4.1%
+eICU-CRD,3000,9554636,3185,site_id,40,40,1.6%
+Zigong,1200,2574171,2145,site_id x unit_id,13,11,44.8%

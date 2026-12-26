@@ -1,0 +1,204 @@
+{
+  "created_utc": "2026-11-28T09:07:59+00:00",
+  "dhmaudit": "0.1.6",
+  "catalogue": "2026.3",
+  "hypotheses_confirmed": 10,
+  "hypotheses": 12,
+  "files": [
+    {
+      "path": "part2\\figures\\Fig12_responsiveness_matrix.pdf",
+      "bytes": 73309,
+      "sha256": "05ca32416b2ff6e9d62506b938ca3deea1fb3be9785d2c8c30eab1ec55eab391"
+    },
+    {
+      "path": "part2\\figures\\Fig12_responsiveness_matrix.png",
+      "bytes": 331299,
+      "sha256": "419546f25bbdf900ee951274ca0abd8dbfcb05a1fdd6289566419d93405d00a9"
+    },
+    {
+      "path": "part2\\figures\\Fig13_dose_response.pdf",
+      "bytes": 63980,
+      "sha256": "a4c0b1c581cd21264ed6efcfd7dd3d1d362ce2b0f4cd485991e8e6f09a67cebd"
+    },
+    {
+      "path": "part2\\figures\\Fig13_dose_response.png",
+      "bytes": 1068891,
+      "sha256": "e800660f3db638a71a50a5f6ed76e8842bd9bec3e1d83d30062134dbee1225f1"
+    },
+    {
+      "path": "part2\\figures\\Fig14_comparison_conventional_checks.pdf",
+      "bytes": 74322,
+      "sha256": "26a38611a54a883fdc92ca9389d3f02097b0f16438044849e0c2ce6d6c686df4"
+    },
+    {
+      "path": "part2\\figures\\Fig14_comparison_conventional_checks.png",
+      "bytes": 577596,
+      "sha256": "863789c57ca8be2f0c27755fff734e3a9119e4b31d3dd14a45770f896fdd922e"
+    },
+    {
+      "path": "part2\\figures\\Fig15_mimic_emar_natural_experiment.pdf",
+      "bytes": 51115,
+      "sha256": "a781c909e7d3d319d4b2390564f8fbf65ae1ecf769917892d04e116d1ea60171"
+    },
+    {
+      "path": "part2\\figures\\Fig15_mimic_emar_natural_experiment.png",
+      "bytes": 410809,
+      "sha256": "0f31ffdfdd9f84ad2e8c8b2e9bf19ac635edd2c83890fce513798e2877eb8567"
+    },
+    {
+      "path": "part2\\figures\\Fig16_reliability_precision.pdf",
+      "bytes": 51100,
+      "sha256": "65b47bef3095aea888fcaa2e7bd7528637a2f80b3024e335aed0f826e1d03790"
+    },
+    {
+      "path": "part2\\figures\\Fig16_reliability_precision.png",
+      "bytes": 515202,
+      "sha256": "0ca3dd95f2b58aed6e7f0c2b96f21ac1bb67eca8cf7f439376472cee409427a5"
+    },
+    {
+      "path": "part2\\figures\\Fig17_year_to_year_stability.pdf",
+      "bytes": 47095,
+      "sha256": "ff24ee2eb6f8f4e30572164421d282bca4d282d644589e40eecc68bb311210e1"
+    },
+    {
+      "path": "part2\\figures\\Fig17_year_to_year_stability.png",
+      "bytes": 353682,
+      "sha256": "c4a7a4b9448d919238e153a342d69f7cbb88ba47bfff365772acf80d8ee4c2a4"
+    },
+    {
+      "path": "part2\\figures\\Fig18_structural_validity.pdf",
+      "bytes": 64574,
+      "sha256": "331cbad804e4c1306cd0b946987c4c4d26bb3a811253aa527897c175047ff9e2"
+    },
+    {
+      "path": "part2\\figures\\Fig18_structural_validity.png",
+      "bytes": 355095,
+      "sha256": "513762c0894e36d394b26f55d6125f5fbf4d43fed9adf64b84ef6d1bb505cd20"
+    },
+    {
+      "path": "part2\\figures\\Fig19_known_groups_convergent.pdf",
+      "bytes": 47482,
+      "sha256": "6afd0909ac7100dcc874d6c93c2fbfbb03d47368150fc756e0693900e5f79790"
+    },
+    {
+      "path": "part2\\figures\\Fig19_known_groups_convergent.png",
+      "bytes": 339185,
+      "sha256": "3a1525ba681d5e6e2cbd06bde15eaf0bc795663b5f54c46e9f43a27b18bdd749"
+    },
+    {
+      "path": "part2\\figures\\Fig20_robustness_multiverse.pdf",
+      "bytes": 82153,
+      "sha256": "34747bcaff76e683b83780c68edd410ee697a3c0593b5e97a42832720e5dd665"
+    },
+    {
+      "path": "part2\\figures\\Fig20_robustness_multiverse.png",
+      "bytes": 466562,
+      "sha256": "5d19db524513914f4c39eec04d4992dc6061ab3d031458bd5de4bb101022e1d7"
+    },
+    {
+      "path": "part2\\handoff\\measurement_error.json",
+      "bytes": 18385,
+      "sha256": "17bf4e9cc069732c752451a1c247694e837757fb2ff8ac2cc712c418c0fe6c87"
+    },
+    {
+      "path": "part2\\key_findings.md",
+      "bytes": 1855,
+      "sha256": "df89dfc8bfdaa9d7d7c0c3c9a91d0775157bde00af519060c486055ea6acb3ab"
+    },
+    {
+      "path": "part2\\methods_paragraph.txt",
+      "bytes": 2096,
+      "sha256": "827d5bcf939a088e20b6a0ffe251b76850bed0d2d27a0db812d6157963e4b450"
+    },
+    {
+      "path": "part2\\provenance\\config.json",
+      "bytes": 856,
+      "sha256": "d66bed34544a99e8df43bcd053a777ecc186546b77d8a3b612cba08458d4c4bb"
+    },
+    {
+      "path": "part2\\provenance\\environment.json",
+      "bytes": 256,
+      "sha256": "22005dcefa62a6bc0586e07fd17401bc7a257dcc6b3a0224a33df5031878ff6b"
+    },
+    {
+      "path": "part2\\tables\\S11_validation_panel.csv",
+      "bytes": 274,
+      "sha256": "c9bc59f725cc2fd4321aadb867a152981389f22e53e69f30353a080b4d588a67"
+    },
+    {
+      "path": "part2\\tables\\S11b_plausibility_by_concept.csv",
+      "bytes": 3634,
+      "sha256": "8c33909f95f0da49fbcdf171fde7dd794c622c4a2d5b15897e08df0dd612bb9d"
+    },
+    {
+      "path": "part2\\tables\\S12_responsiveness_on_target.csv",
+      "bytes": 23307,
+      "sha256": "2c86e60815b9cca34774885bdf46bf4bd1a5070dae51d57ffc8a1dc31390a1d3"
+    },
+    {
+      "path": "part2\\tables\\S13_detection_by_instrument.csv",
+      "bytes": 31624,
+      "sha256": "6724238882d266997d26a27dbf66d15776a756e12ffa65dfc7fdff2de4f8db9c"
+    },
+    {
+      "path": "part2\\tables\\S14_minimal_detectable_defect_rate.csv",
+      "bytes": 7557,
+      "sha256": "f8faa172c58a8e194bfc916dfd6d5b812f6b54252e107bcde8a69af532cd5551"
+    },
+    {
+      "path": "part2\\tables\\S15_mimic_emar_trajectories.csv",
+      "bytes": 11915,
+      "sha256": "980836b2960d1fe378f81820ae69650abe1418405de9c635fc8ceffad0d5e9fd"
+    },
+    {
+      "path": "part2\\tables\\S16_mimic_emar_differences.csv",
+      "bytes": 3272,
+      "sha256": "4d24329eaddb101c9114d249cfbfadf024ad62e619aaa73322f6900f5aa4761e"
+    },
+    {
+      "path": "part2\\tables\\S17_split_half_reliability.csv",
+      "bytes": 2285,
+      "sha256": "511156bb124a35fa39d847ce62314fa19e82083a90bce68407b9ce4e60675c35"
+    },
+    {
+      "path": "part2\\tables\\S18_variance_partition.csv",
+      "bytes": 2068,
+      "sha256": "bf312d3450962e4a47b8efb9df6682d497e720b917075f768d158366c2cf2d1c"
+    },
+    {
+      "path": "part2\\tables\\S19_precision_by_sample_size.csv",
+      "bytes": 482,
+      "sha256": "a8a829fae743a285611bdfd62254a9102ad72b78fdcd2e8213874a5ff88ef4db"
+    },
+    {
+      "path": "part2\\tables\\S20_year_to_year_icc.csv",
+      "bytes": 759,
+      "sha256": "8dc5ed38d8789450782225bdc190d6079bc2267c5ed3605cf2c65c1f0151fec0"
+    },
+    {
+      "path": "part2\\tables\\S21_known_groups.csv",
+      "bytes": 2177,
+      "sha256": "a1d3227f177bb52207da622469c19b6272c6da09ff96ac6f6e42def857a1787d"
+    },
+    {
+      "path": "part2\\tables\\S22_specification_multiverse.csv",
+      "bytes": 6078,
+      "sha256": "7d29856fc6d66ead847ae679836f58536aa07b4507abf7440f1ab0ba88c3c2e1"
+    },
+    {
+      "path": "part2\\tables\\S23_window_sensitivity.csv",
+      "bytes": 194,
+      "sha256": "8720ff14d59ce731f6ded6c04314d6222d9c2296fda2c6df51131f983109c0f7"
+    },
+    {
+      "path": "part2\\tables\\Table3_prespecified_hypotheses.csv",
+      "bytes": 1052,
+      "sha256": "d6149d09b4f9ebd59bcd3efeb2891ef5ade624fe591effba5357860fe6a9d453"
+    },
+    {
+      "path": "part2\\tables\\Table4_measurement_properties.csv",
+      "bytes": 1141,
+      "sha256": "e617cc921ed5d2589c83c3ebce1d37fbc289e008620fa272293c8182a8795cf7"
+    }
+  ]
+}

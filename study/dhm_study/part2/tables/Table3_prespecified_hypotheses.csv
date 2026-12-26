@@ -1,0 +1,13 @@
+hypothesis,property,result,confirmed
+H1,Responsiveness,54/60 testable combinations responded (90%),True
+H2,Responsiveness (dose-response),59/60 monotone (98%),True
+H3,Discriminant (specificity),94% of 1721 off-target cells changed < 0.01,True
+H4,Comparison with conventional checks,"MIMIC-IV: audit 18, conventional 9, missingness 3; eICU-CRD: audit 17, conventional 9, missingness 3; Zigong: audit 15, conventional 9, missingness 3; 10 defect types seen only by the audit",True
+H5,Natural experiment (eMAR),change 0.66 (0.65 to 0.67),True
+H6,Natural experiment (negative controls),largest absolute change 0.007,True
+H7,Reliability (split half),general 0.993; 27/27 indicators >= 0.70,True
+H8,Reliability over time,ICC 0.78 (0.66 to 0.86); same stage 99%,True
+H9,Structural validity,"median |r| within 0.16 vs between 0.12, p = 0.0895",False
+H10,Convergent validity,Spearman 0.42 (0.29 to 0.54),True
+H11,Known groups,1/4 contrasts positive with CI above 0,False
+H12,Robustness,median ρ 0.947 (minimum 0.787); order preserved in 100%,True

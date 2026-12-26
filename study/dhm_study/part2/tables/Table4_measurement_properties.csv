@@ -1,0 +1,11 @@
+property,analysis,result
+Responsiveness,"Defect injection, 20 defects x 3 severities x 3 databases",90% of testable defect-target combinations respond; 98% monotone
+Hypotheses testing (other instruments),Detection vs conventional and missingness-only checks,MIMIC-IV 18 vs 9 vs 3; eICU-CRD 17 vs 9 vs 3; Zigong 15 vs 9 vs 3
+Hypotheses testing (natural experiment),MIMIC-IV eMAR roll-out with negative controls,verification evidence +0.66; controls within ±0.007
+Reliability,"Split-half (Spearman-Brown), eICU-CRD",general score 0.993
+Reliability over time,eICU-CRD 2014 vs 2015,"ICC(A,1) 0.78; weighted κ 0.61"
+Measurement error,Subsampling,SD of the general score 0.002 and MDC95 0.006 at 400 encounters
+Structural validity,Within vs between dimension correlation; parallel analysis,0.16 vs 0.12; 6 components
+Hypotheses testing (convergent),APACHE IVa availability vs completeness,ρ 0.42
+Hypotheses testing (known groups),Teaching status and bed size,1/4 pre-specified contrasts confirmed
+Robustness,"72-specification multiverse, 1,000 random weightings, 12/24/48 h windows","median ρ 0.95 (specifications), 0.97 (weights)"
