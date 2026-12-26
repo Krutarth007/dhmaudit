@@ -1,0 +1,8 @@
+site_id,profile,profile_title,score,score_equal_weights,assessable_weight,verdict,failed_gates
+zigong,general,General digital data maturity,0.8153530381817653,0.8153530381817653,0.6857142857142857,ready,
+zigong,ai_risk_prediction,Clinical risk prediction models,0.8730421499855616,0.8603019129286688,0.9047619047619048,ready,
+zigong,early_warning,Continuous deterioration monitoring,0.7031099823513908,0.7011980984287807,0.35294117647058826,insufficient evidence,
+zigong,medication_safety,Medication safety and pharmacovigilance,0.6699700999003675,0.5874626248754594,0.35714285714285715,insufficient evidence,
+zigong,interoperability_exchange,Data exchange and interoperability,0.5587589090263101,0.6438001864525769,1.0,not ready,STD02<0.3
+zigong,quality_registry,Quality reporting and research registries,0.8754249943420889,0.8353388837820863,1.0,ready,
+zigong,essential_foundations,Essential digital foundations,0.9372535012375365,0.9506388454457253,0.9166666666666666,ready,

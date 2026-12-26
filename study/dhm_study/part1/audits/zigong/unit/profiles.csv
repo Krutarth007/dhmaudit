@@ -1,0 +1,99 @@
+site_id,unit_id,profile,profile_title,score,score_equal_weights,assessable_weight,verdict,failed_gates
+zigong,Department of Neurology critical NICU,general,General digital data maturity,0.756766925244832,0.756766925244832,0.6857142857142857,ready,
+zigong,Department of Neurology critical NICU,ai_risk_prediction,Clinical risk prediction models,0.7764702207168912,0.7575566649815668,0.9047619047619048,ready,
+zigong,Department of Neurology critical NICU,early_warning,Continuous deterioration monitoring,0.6148211015359988,0.6360759201337969,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,Department of Neurology critical NICU,medication_safety,Medication safety and pharmacovigilance,0.6620771746129478,0.5775964682661847,0.35714285714285715,insufficient evidence,
+zigong,Department of Neurology critical NICU,interoperability_exchange,Data exchange and interoperability,0.5535650927995701,0.6339707288932314,1.0,not ready,STD02<0.3
+zigong,Department of Neurology critical NICU,quality_registry,Quality reporting and research registries,0.8618060810780737,0.8180360993665384,1.0,ready,
+zigong,Department of Neurology critical NICU,essential_foundations,Essential digital foundations,0.8976802057611258,0.9196058759551703,0.9166666666666666,ready,
+zigong,Department of respiratory and critical care medicine,general,General digital data maturity,0.8496865000770386,0.8496865000770386,0.6571428571428571,ready,
+zigong,Department of respiratory and critical care medicine,ai_risk_prediction,Clinical risk prediction models,0.9444444444444444,0.9090909090909091,0.8571428571428571,ready,
+zigong,Department of respiratory and critical care medicine,early_warning,Continuous deterioration monitoring,0.8272569444444443,0.7927083333333333,0.35294117647058826,insufficient evidence,
+zigong,Department of respiratory and critical care medicine,medication_safety,Medication safety and pharmacovigilance,0.6873118279569892,0.6091397849462366,0.35714285714285715,insufficient evidence,
+zigong,Department of respiratory and critical care medicine,interoperability_exchange,Data exchange and interoperability,0.572771476464176,0.6579247835105221,1.0,not ready,STD02<0.3
+zigong,Department of respiratory and critical care medicine,quality_registry,Quality reporting and research registries,0.8957706093189964,0.8578690127077224,1.0,ready,
+zigong,Department of respiratory and critical care medicine,essential_foundations,Essential digital foundations,1.0,1.0,0.9166666666666666,ready,
+zigong,EICU,general,General digital data maturity,0.7848544501615781,0.7848544501615781,0.6857142857142857,ready,
+zigong,EICU,ai_risk_prediction,Clinical risk prediction models,0.7686312428888676,0.7895686009237685,0.9047619047619048,ready,
+zigong,EICU,early_warning,Continuous deterioration monitoring,0.6496642847996604,0.6785732509746095,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,EICU,medication_safety,Medication safety and pharmacovigilance,0.6767200580896258,0.5959000726120323,0.35714285714285715,insufficient evidence,
+zigong,EICU,interoperability_exchange,Data exchange and interoperability,0.5718049682206947,0.6571302078459588,1.0,not ready,STD02<0.3
+zigong,EICU,quality_registry,Quality reporting and research registries,0.8819586427694085,0.8429445504961314,1.0,ready,
+zigong,EICU,essential_foundations,Essential digital foundations,0.9014990125376044,0.9220542997007214,0.9166666666666666,ready,
+zigong,EICU Huidong,general,General digital data maturity,0.7320894749314357,0.7320894749314357,0.6857142857142857,conditional,
+zigong,EICU Huidong,ai_risk_prediction,Clinical risk prediction models,0.6732775400553296,0.7304145024725334,0.9047619047619048,not ready,AIR01<0.3
+zigong,EICU Huidong,early_warning,Continuous deterioration monitoring,0.5672422069602953,0.6806906483523543,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,EICU Huidong,medication_safety,Medication safety and pharmacovigilance,0.6634092227594851,0.5792615284493564,0.35714285714285715,insufficient evidence,
+zigong,EICU Huidong,interoperability_exchange,Data exchange and interoperability,0.5960752346617302,0.6992522815162856,1.0,not ready,STD02<0.3
+zigong,EICU Huidong,quality_registry,Quality reporting and research registries,0.8543471894878586,0.8013825311198072,1.0,ready,
+zigong,EICU Huidong,essential_foundations,Essential digital foundations,0.8181818181818182,0.8571428571428571,0.9166666666666666,ready,
+zigong,EICU headquarters,general,General digital data maturity,0.8005825780299743,0.8005825780299743,0.6857142857142857,ready,
+zigong,EICU headquarters,ai_risk_prediction,Clinical risk prediction models,0.8228320584824306,0.8247207087017162,0.9047619047619048,ready,
+zigong,EICU headquarters,early_warning,Continuous deterioration monitoring,0.7846934823477826,0.7643594515446119,0.35294117647058826,insufficient evidence,
+zigong,EICU headquarters,medication_safety,Medication safety and pharmacovigilance,0.6730709168565957,0.5913386460707446,0.35714285714285715,insufficient evidence,
+zigong,EICU headquarters,interoperability_exchange,Data exchange and interoperability,0.5518463717704017,0.6414574260696979,1.0,not ready,STD02<0.3
+zigong,EICU headquarters,quality_registry,Quality reporting and research registries,0.8904331974116549,0.8506616350206374,1.0,ready,
+zigong,EICU headquarters,essential_foundations,Essential digital foundations,0.9791970204202635,0.9836548017587784,0.9166666666666666,ready,
+zigong,Emergency department ward (EICU),general,General digital data maturity,0.8431176143221388,0.8431176143221388,0.6857142857142857,ready,
+zigong,Emergency department ward (EICU),ai_risk_prediction,Clinical risk prediction models,0.9225332383284087,0.8929271220956414,0.9047619047619048,ready,
+zigong,Emergency department ward (EICU),early_warning,Continuous deterioration monitoring,0.7644819534599687,0.7479547852547194,0.35294117647058826,insufficient evidence,
+zigong,Emergency department ward (EICU),medication_safety,Medication safety and pharmacovigilance,0.7005743483965544,0.625717935495693,0.35714285714285715,insufficient evidence,
+zigong,Emergency department ward (EICU),interoperability_exchange,Data exchange and interoperability,0.5824315261320934,0.6659141251667104,1.0,not ready,STD02<0.3
+zigong,Emergency department ward (EICU),quality_registry,Quality reporting and research registries,0.8949344703122463,0.8598298896434396,1.0,ready,
+zigong,Emergency department ward (EICU),essential_foundations,Essential digital foundations,0.9660011023803766,0.9732865804417246,0.9166666666666666,ready,
+zigong,Intensive care unit (ICU),general,General digital data maturity,0.7688286311134008,0.7688286311134008,0.6857142857142857,ready,
+zigong,Intensive care unit (ICU),ai_risk_prediction,Clinical risk prediction models,0.7920413258885978,0.7838216420239951,0.9047619047619048,ready,
+zigong,Intensive care unit (ICU),early_warning,Continuous deterioration monitoring,0.5800163411522098,0.595675966770968,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,Intensive care unit (ICU),medication_safety,Medication safety and pharmacovigilance,0.669316075626045,0.5866450945325563,0.35714285714285715,insufficient evidence,
+zigong,Intensive care unit (ICU),interoperability_exchange,Data exchange and interoperability,0.5594369419034562,0.6420559355123612,1.0,not ready,STD02<0.3
+zigong,Intensive care unit (ICU),quality_registry,Quality reporting and research registries,0.8410509695376797,0.8096431095636158,1.0,ready,
+zigong,Intensive care unit (ICU),essential_foundations,Essential digital foundations,0.8566197365316075,0.8873440787034059,0.9166666666666666,ready,
+zigong,Intensive care unit (ICU) ward B,general,General digital data maturity,0.8285629868662748,0.8285629868662748,0.6857142857142857,ready,
+zigong,Intensive care unit (ICU) ward B,ai_risk_prediction,Clinical risk prediction models,0.9281661913954917,0.8946595977038205,0.9047619047619048,ready,
+zigong,Intensive care unit (ICU) ward B,early_warning,Continuous deterioration monitoring,0.7690407856610427,0.7425728086709633,0.35294117647058826,insufficient evidence,
+zigong,Intensive care unit (ICU) ward B,medication_safety,Medication safety and pharmacovigilance,0.6556438667554769,0.5695548334443462,0.35714285714285715,insufficient evidence,
+zigong,Intensive care unit (ICU) ward B,interoperability_exchange,Data exchange and interoperability,0.5455195935228996,0.634042432079439,1.0,not ready,STD02<0.3
+zigong,Intensive care unit (ICU) ward B,quality_registry,Quality reporting and research registries,0.8795505123128472,0.835945081021423,1.0,ready,
+zigong,Intensive care unit (ICU) ward B,essential_foundations,Essential digital foundations,0.9816804480124542,0.9856060662954997,0.9166666666666666,ready,
+zigong,Intensive care unit (ICU) ward a,general,General digital data maturity,0.8227629421685739,0.8227629421685739,0.6857142857142857,ready,
+zigong,Intensive care unit (ICU) ward a,ai_risk_prediction,Clinical risk prediction models,0.9197567888448676,0.8814797289338726,0.9047619047619048,ready,
+zigong,Intensive care unit (ICU) ward a,early_warning,Continuous deterioration monitoring,0.7697514575727018,0.7428915145456644,0.35294117647058826,insufficient evidence,
+zigong,Intensive care unit (ICU) ward a,medication_safety,Medication safety and pharmacovigilance,0.6530153638117866,0.5662692047647333,0.35714285714285715,insufficient evidence,
+zigong,Intensive care unit (ICU) ward a,interoperability_exchange,Data exchange and interoperability,0.5442159953367403,0.6306999862605875,1.0,not ready,STD02<0.3
+zigong,Intensive care unit (ICU) ward a,quality_registry,Quality reporting and research registries,0.8740320577854015,0.8292945717316379,1.0,ready,
+zigong,Intensive care unit (ICU) ward a,essential_foundations,Essential digital foundations,0.9804166818983446,0.9846131072058422,0.9166666666666666,ready,
+zigong,Neurosurgery severe NICU,general,General digital data maturity,0.7760164087031556,0.7760164087031556,0.6857142857142857,ready,
+zigong,Neurosurgery severe NICU,ai_risk_prediction,Clinical risk prediction models,0.825489592432698,0.799590239641562,0.9047619047619048,ready,
+zigong,Neurosurgery severe NICU,early_warning,Continuous deterioration monitoring,0.6460424379518335,0.6531809103215,0.35294117647058826,insufficient evidence,
+zigong,Neurosurgery severe NICU,medication_safety,Medication safety and pharmacovigilance,0.6561320153244299,0.5701650191555374,0.35714285714285715,insufficient evidence,
+zigong,Neurosurgery severe NICU,interoperability_exchange,Data exchange and interoperability,0.5392461770211627,0.6173282320310339,1.0,not ready,STD02<0.3
+zigong,Neurosurgery severe NICU,quality_registry,Quality reporting and research registries,0.8491669208199072,0.8024365000640103,1.0,ready,
+zigong,Neurosurgery severe NICU,essential_foundations,Essential digital foundations,0.9129186159450898,0.9315789125282848,0.9166666666666666,ready,
+zigong,Respiratory intensive care unit RICU,general,General digital data maturity,0.7891728662756926,0.7891728662756926,0.6857142857142857,ready,
+zigong,Respiratory intensive care unit RICU,ai_risk_prediction,Clinical risk prediction models,0.8146727280720064,0.8191046309930333,0.9047619047619048,ready,
+zigong,Respiratory intensive care unit RICU,early_warning,Continuous deterioration monitoring,0.600470226993214,0.6250781612807457,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,Respiratory intensive care unit RICU,medication_safety,Medication safety and pharmacovigilance,0.6642606054925503,0.5803257568656879,0.35714285714285715,insufficient evidence,
+zigong,Respiratory intensive care unit RICU,interoperability_exchange,Data exchange and interoperability,0.5584281637990011,0.6427135580822653,1.0,not ready,STD02<0.3
+zigong,Respiratory intensive care unit RICU,quality_registry,Quality reporting and research registries,0.858101153162792,0.8211015608888189,1.0,ready,
+zigong,Respiratory intensive care unit RICU,essential_foundations,Essential digital foundations,0.8757873969491686,0.9024043833172041,0.9166666666666666,ready,
+zigong,SICU,general,General digital data maturity,0.761889000964183,0.761889000964183,0.6857142857142857,ready,
+zigong,SICU,ai_risk_prediction,Clinical risk prediction models,0.7672698056874233,0.7723493071145175,0.9047619047619048,ready,
+zigong,SICU,early_warning,Continuous deterioration monitoring,0.6011859684730528,0.62558982883433,0.35294117647058826,insufficient evidence,CMP01<0.6
+zigong,SICU,medication_safety,Medication safety and pharmacovigilance,0.661002388335007,0.5762529854187588,0.35714285714285715,insufficient evidence,
+zigong,SICU,interoperability_exchange,Data exchange and interoperability,0.5635123330376652,0.6480432024792939,1.0,not ready,STD02<0.3
+zigong,SICU,quality_registry,Quality reporting and research registries,0.8647466482883941,0.8222516820908751,1.0,ready,
+zigong,SICU,essential_foundations,Essential digital foundations,0.8919268887259914,0.9150854125704219,0.9166666666666666,ready,
+zigong,Vascular Surgery ICU,general,General digital data maturity,0.8034692147289308,0.8034692147289308,0.6571428571428571,ready,
+zigong,Vascular Surgery ICU,ai_risk_prediction,Clinical risk prediction models,0.9033078162500954,0.8669646837120951,0.8571428571428571,ready,
+zigong,Vascular Surgery ICU,early_warning,Continuous deterioration monitoring,0.8102254006310998,0.7722704807573196,0.35294117647058826,insufficient evidence,
+zigong,Vascular Surgery ICU,medication_safety,Medication safety and pharmacovigilance,0.6280843332544903,0.5351054165681128,0.35714285714285715,insufficient evidence,
+zigong,Vascular Surgery ICU,interoperability_exchange,Data exchange and interoperability,0.5043104489198766,0.5962110807363807,1.0,not ready,STD02<0.3
+zigong,Vascular Surgery ICU,quality_registry,Quality reporting and research registries,0.8620383069114749,0.8129399372322254,1.0,ready,
+zigong,Vascular Surgery ICU,essential_foundations,Essential digital foundations,0.997860962566845,0.9983193277310924,0.9166666666666666,ready,
+zigong,general medicine ward(9th floor),general,General digital data maturity,0.8236321151018694,0.8236321151018694,0.6571428571428571,ready,
+zigong,general medicine ward(9th floor),ai_risk_prediction,Clinical risk prediction models,0.9444444444444444,0.9090909090909091,0.8571428571428571,ready,
+zigong,general medicine ward(9th floor),early_warning,Continuous deterioration monitoring,0.8297101449275361,0.7956521739130434,0.35294117647058826,insufficient evidence,
+zigong,general medicine ward(9th floor),medication_safety,Medication safety and pharmacovigilance,0.6,0.5,0.35714285714285715,insufficient evidence,
+zigong,general medicine ward(9th floor),interoperability_exchange,Data exchange and interoperability,0.4956597222222222,0.5965277777777778,1.0,not ready,STD02<0.3
+zigong,general medicine ward(9th floor),quality_registry,Quality reporting and research registries,0.8666666666666667,0.8181818181818182,1.0,ready,
+zigong,general medicine ward(9th floor),essential_foundations,Essential digital foundations,1.0,1.0,0.9166666666666666,ready,

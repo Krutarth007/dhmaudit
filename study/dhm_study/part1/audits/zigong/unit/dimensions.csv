@@ -1,0 +1,127 @@
+site_id,unit_id,dimension,score,n_indicators,n_assessable
+zigong,Department of Neurology critical NICU,completeness,0.9195509705713788,7,7
+zigong,Department of Neurology critical NICU,conformance,0.8129748723960575,5,5
+zigong,Department of Neurology critical NICU,plausibility,0.9552127089652261,3,3
+zigong,Department of Neurology critical NICU,standardisation,0.5687082317380068,4,4
+zigong,Department of Neurology critical NICU,timeliness,,4,0
+zigong,Department of Neurology critical NICU,continuity,0.811253561253561,3,1
+zigong,Department of Neurology critical NICU,automation,0.7431384689827919,5,1
+zigong,Department of Neurology critical NICU,ai_readiness,0.3241758241758242,2,2
+zigong,Department of Neurology critical NICU,equity,0.31746031746031883,2,1
+zigong,Department of respiratory and critical care medicine,completeness,1.0,7,7
+zigong,Department of respiratory and critical care medicine,conformance,0.8347578347578348,5,5
+zigong,Department of respiratory and critical care medicine,plausibility,1.0,3,3
+zigong,Department of respiratory and critical care medicine,standardisation,0.6013646653290117,4,4
+zigong,Department of respiratory and critical care medicine,timeliness,,4,0
+zigong,Department of respiratory and critical care medicine,continuity,1.0,3,1
+zigong,Department of respiratory and critical care medicine,automation,0.9635416666666666,5,1
+zigong,Department of respiratory and critical care medicine,ai_readiness,0.5,2,2
+zigong,Department of respiratory and critical care medicine,equity,,2,0
+zigong,EICU,completeness,0.9056912672431235,7,7
+zigong,EICU,conformance,0.84412455877275,5,5
+zigong,EICU,plausibility,0.970707608144142,3,3
+zigong,EICU,standardisation,0.5857375856230721,4,4
+zigong,EICU,timeliness,,4,0
+zigong,EICU,continuity,0.8549488054607506,3,1
+zigong,EICU,automation,0.9384861569679974,5,1
+zigong,EICU,ai_readiness,0.20575329107752316,2,2
+zigong,EICU,equity,0.8160304278037513,2,1
+zigong,EICU Huidong,completeness,0.7528529779258643,7,7
+zigong,EICU Huidong,conformance,0.8537559217736304,5,5
+zigong,EICU Huidong,plausibility,0.9934793174807517,3,3
+zigong,EICU Huidong,standardisation,0.5672374454898874,4,4
+zigong,EICU Huidong,timeliness,,4,0
+zigong,EICU Huidong,continuity,0.7871572871572868,3,1
+zigong,EICU Huidong,automation,0.9486598174266183,5,1
+zigong,EICU Huidong,ai_readiness,0.2978976398113613,2,2
+zigong,EICU Huidong,equity,0.4503968253968241,2,1
+zigong,EICU headquarters,completeness,0.9644182348263983,7,7
+zigong,EICU headquarters,conformance,0.8185788147582922,5,5
+zigong,EICU headquarters,plausibility,0.9974389426255005,3,3
+zigong,EICU headquarters,standardisation,0.5804200467263798,4,4
+zigong,EICU headquarters,timeliness,,4,0
+zigong,EICU headquarters,continuity,0.9646464646464644,3,1
+zigong,EICU headquarters,automation,0.9362136454116109,5,1
+zigong,EICU headquarters,ai_readiness,0.24675324675324672,2,2
+zigong,EICU headquarters,equity,0.6617965367965408,2,1
+zigong,Emergency department ward (EICU),completeness,0.9781596849266023,7,7
+zigong,Emergency department ward (EICU),conformance,0.8388264354988728,5,5
+zigong,Emergency department ward (EICU),plausibility,0.9852929862914497,3,3
+zigong,Emergency department ward (EICU),standardisation,0.6162522685431852,4,4
+zigong,Emergency department ward (EICU),timeliness,,4,0
+zigong,Emergency department ward (EICU),continuity,0.9331662489557229,3,1
+zigong,Emergency department ward (EICU),automation,0.9267678631815255,5,1
+zigong,Emergency department ward (EICU),ai_readiness,0.5,2,2
+zigong,Emergency department ward (EICU),equity,0.9127506265664167,2,1
+zigong,Intensive care unit (ICU),completeness,0.9286696121747668,7,7
+zigong,Intensive care unit (ICU),conformance,0.8207404032438905,5,5
+zigong,Intensive care unit (ICU),plausibility,0.888299282647821,3,3
+zigong,Intensive care unit (ICU),standardisation,0.5792143347260396,4,4
+zigong,Intensive care unit (ICU),timeliness,,4,0
+zigong,Intensive care unit (ICU),continuity,0.755154639175258,3,1
+zigong,Intensive care unit (ICU),automation,0.7669712829309988,5,1
+zigong,Intensive care unit (ICU),ai_readiness,0.35787923416789397,2,2
+zigong,Intensive care unit (ICU),equity,0.6278582679891345,2,1
+zigong,Intensive care unit (ICU) ward B,completeness,0.9859115243730628,7,7
+zigong,Intensive care unit (ICU) ward B,conformance,0.819126450139714,5,5
+zigong,Intensive care unit (ICU) ward B,plausibility,0.9857019559823877,3,3
+zigong,Intensive care unit (ICU) ward B,standardisation,0.5611980175239553,4,4
+zigong,Intensive care unit (ICU) ward B,timeliness,,4,0
+zigong,Intensive care unit (ICU) ward B,continuity,0.9556213017751479,3,1
+zigong,Intensive care unit (ICU) ward B,automation,0.8136215792863173,5,1
+zigong,Intensive care unit (ICU) ward B,ai_readiness,0.5,2,2
+zigong,Intensive care unit (ICU) ward B,equity,0.9173579443761384,2,1
+zigong,Intensive care unit (ICU) ward a,completeness,0.9855315260432531,7,7
+zigong,Intensive care unit (ICU) ward a,conformance,0.8140251642919086,5,5
+zigong,Intensive care unit (ICU) ward a,plausibility,0.9840752202776585,3,3
+zigong,Intensive care unit (ICU) ward a,standardisation,0.5592185102865829,4,4
+zigong,Intensive care unit (ICU) ward a,timeliness,,4,0
+zigong,Intensive care unit (ICU) ward a,continuity,0.9603174603174608,3,1
+zigong,Intensive care unit (ICU) ward a,automation,0.8168353318823097,5,1
+zigong,Intensive care unit (ICU) ward a,ai_readiness,0.5,2,2
+zigong,Intensive care unit (ICU) ward a,equity,0.8112116141043793,2,1
+zigong,Neurosurgery severe NICU,completeness,0.944335725157643,7,7
+zigong,Neurosurgery severe NICU,conformance,0.7858415015228888,5,5
+zigong,Neurosurgery severe NICU,plausibility,0.9403134665584437,3,3
+zigong,Neurosurgery severe NICU,standardisation,0.5610187031739737,4,4
+zigong,Neurosurgery severe NICU,timeliness,,4,0
+zigong,Neurosurgery severe NICU,continuity,0.8363774733637749,3,1
+zigong,Neurosurgery severe NICU,automation,0.7448521639095065,5,1
+zigong,Neurosurgery severe NICU,ai_readiness,0.3920417482061318,2,2
+zigong,Neurosurgery severe NICU,equity,0.6545078791010142,2,1
+zigong,Respiratory intensive care unit RICU,completeness,0.9250577016520892,7,7
+zigong,Respiratory intensive care unit RICU,conformance,0.8275167760543282,5,5
+zigong,Respiratory intensive care unit RICU,plausibility,0.9309274967806193,3,3
+zigong,Respiratory intensive care unit RICU,standardisation,0.572387925137753,4,4
+zigong,Respiratory intensive care unit RICU,timeliness,,4,0
+zigong,Respiratory intensive care unit RICU,continuity,0.7960069444444444,3,1
+zigong,Respiratory intensive care unit RICU,automation,0.8085601231833,5,1
+zigong,Respiratory intensive care unit RICU,ai_readiness,0.3333333333333333,2,2
+zigong,Respiratory intensive care unit RICU,equity,0.9735930735930733,2,1
+zigong,SICU,completeness,0.8906492954324587,7,7
+zigong,SICU,conformance,0.8419198861187237,5,5
+zigong,SICU,plausibility,0.9396827245582305,3,3
+zigong,SICU,standardisation,0.5677081485498299,4,4
+zigong,SICU,timeliness,,4,0
+zigong,SICU,continuity,0.782986111111111,3,1
+zigong,SICU,automation,0.7223512561786973,5,1
+zigong,SICU,ai_readiness,0.28125,2,2
+zigong,SICU,equity,0.6834733893557412,2,1
+zigong,Vascular Surgery ICU,completeness,0.9620991253644314,7,7
+zigong,Vascular Surgery ICU,conformance,0.7784094998200789,5,5
+zigong,Vascular Surgery ICU,plausibility,0.9699567147272106,3,3
+zigong,Vascular Surgery ICU,standardisation,0.5175158270658531,4,4
+zigong,Vascular Surgery ICU,timeliness,,4,0
+zigong,Vascular Surgery ICU,continuity,1.0,3,1
+zigong,Vascular Surgery ICU,automation,0.8731171096689516,5,1
+zigong,Vascular Surgery ICU,ai_readiness,0.5,2,2
+zigong,Vascular Surgery ICU,equity,,2,0
+zigong,general medicine ward(9th floor),completeness,1.0,7,7
+zigong,general medicine ward(9th floor),conformance,0.8,5,5
+zigong,general medicine ward(9th floor),plausibility,1.0,3,3
+zigong,general medicine ward(9th floor),standardisation,0.4913194444444445,4,4
+zigong,general medicine ward(9th floor),timeliness,,4,0
+zigong,general medicine ward(9th floor),continuity,1.0,3,1
+zigong,general medicine ward(9th floor),automation,0.9782608695652174,5,1
+zigong,general medicine ward(9th floor),ai_readiness,0.5,2,2
+zigong,general medicine ward(9th floor),equity,,2,0

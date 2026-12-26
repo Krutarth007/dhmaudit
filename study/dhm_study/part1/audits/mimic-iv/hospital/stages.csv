@@ -1,0 +1,2 @@
+site_id,stage2_score,stage2_assessable,stage3_score,stage3_assessable,stage4_score,stage4_assessable,stage5_score,stage5_assessable,stage,stage_label,evidence_note,limited_evidence
+mimic-iv,0.9799826932792618,1.0,0.7508649229862214,1.0,0.8608702840300778,0.9166666666666666,0.9832787868872453,1.0,5,AI-ready and equitable,All stages assessed.,False

@@ -1,0 +1,10 @@
+site_id,dimension,score,n_indicators,n_assessable
+zigong,completeness,0.9588195591552547,7,7
+zigong,conformance,0.8240298274859704,5,5
+zigong,plausibility,0.9682644009069802,3,3
+zigong,standardisation,0.5792520124307926,4,4
+zigong,timeliness,,4,0
+zigong,continuity,0.8929711135977455,3,1
+zigong,automation,0.8505860861461688,5,1
+zigong,ai_readiness,0.4019822028027921,2,2
+zigong,equity,0.9672640070521235,2,1

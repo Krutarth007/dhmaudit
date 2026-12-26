@@ -1,0 +1,2 @@
+site_id,stage2_score,stage2_assessable,stage3_score,stage3_assessable,stage4_score,stage4_assessable,stage5_score,stage5_assessable,stage,stage_label,evidence_note,limited_evidence
+zigong,0.9626288853387961,1.0,0.6431629542707419,1.0,0.8717785998719572,0.16666666666666666,0.5904094708859026,0.75,3,Standardised and interoperable,Stage 4 could not be assessed with the available data (assessable share 17%).,True

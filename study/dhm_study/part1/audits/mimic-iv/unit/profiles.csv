@@ -1,0 +1,64 @@
+site_id,unit_id,profile,profile_title,score,score_equal_weights,assessable_weight,verdict,failed_gates
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),general,General digital data maturity,0.8964964880166509,0.8964964880166509,0.9714285714285714,ready,
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),ai_risk_prediction,Clinical risk prediction models,0.9689701743752995,0.9579401779685645,1.0,ready,
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),early_warning,Continuous deterioration monitoring,0.8521080109229477,0.8990024946368875,0.8823529411764706,ready,
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),medication_safety,Medication safety and pharmacovigilance,0.8725254588219157,0.7956204409501408,1.0,ready,
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),interoperability_exchange,Data exchange and interoperability,0.7162228429045611,0.8227879023931216,1.0,not ready,STD02<0.3
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),quality_registry,Quality reporting and research registries,0.9097744791822451,0.8785051603817583,1.0,ready,
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),essential_foundations,Essential digital foundations,0.9881197518730777,0.9900282315194429,1.0,ready,
+mimic-iv,Coronary Care Unit (CCU),general,General digital data maturity,0.9039981628305795,0.9039981628305795,0.9714285714285714,ready,
+mimic-iv,Coronary Care Unit (CCU),ai_risk_prediction,Clinical risk prediction models,0.9745823678712885,0.9637728396532993,1.0,ready,
+mimic-iv,Coronary Care Unit (CCU),early_warning,Continuous deterioration monitoring,0.8739367874718734,0.9065983204753513,0.8823529411764706,ready,
+mimic-iv,Coronary Care Unit (CCU),medication_safety,Medication safety and pharmacovigilance,0.8579678385623264,0.7801462341376924,1.0,ready,
+mimic-iv,Coronary Care Unit (CCU),interoperability_exchange,Data exchange and interoperability,0.7376825987371233,0.8374551858292915,1.0,not ready,STD02<0.3
+mimic-iv,Coronary Care Unit (CCU),quality_registry,Quality reporting and research registries,0.9123526865172085,0.881843102437443,1.0,ready,
+mimic-iv,Coronary Care Unit (CCU),essential_foundations,Essential digital foundations,0.9938495342413517,0.994098055093169,1.0,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),general,General digital data maturity,0.899571106456514,0.899571106456514,0.9714285714285714,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),ai_risk_prediction,Clinical risk prediction models,0.975526232811371,0.9648060047286601,1.0,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),early_warning,Continuous deterioration monitoring,0.891969186019778,0.9207478624678033,0.8823529411764706,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),medication_safety,Medication safety and pharmacovigilance,0.8649016024025542,0.7930555350378116,1.0,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),interoperability_exchange,Data exchange and interoperability,0.7262168703281118,0.8287534616902535,1.0,not ready,STD02<0.3
+mimic-iv,Medical Intensive Care Unit (MICU),quality_registry,Quality reporting and research registries,0.9137350810385166,0.8838714816295457,1.0,ready,
+mimic-iv,Medical Intensive Care Unit (MICU),essential_foundations,Essential digital foundations,0.99490539080994,0.995012233360216,1.0,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),general,General digital data maturity,0.8929297320845674,0.8929297320845674,0.9714285714285714,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),ai_risk_prediction,Clinical risk prediction models,0.974717081611708,0.9631545934571317,1.0,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),early_warning,Continuous deterioration monitoring,0.8820892724672238,0.9137315730544834,0.8823529411764706,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),medication_safety,Medication safety and pharmacovigilance,0.8602893159936338,0.7842305353327186,1.0,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),interoperability_exchange,Data exchange and interoperability,0.7240940003619745,0.8269400561054348,1.0,not ready,STD02<0.3
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),quality_registry,Quality reporting and research registries,0.911548278486768,0.8805098508992593,1.0,ready,
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),essential_foundations,Essential digital foundations,0.9959228909244947,0.995772535705989,1.0,ready,
+mimic-iv,Neuro Intermediate,general,General digital data maturity,0.8301151965563321,0.8301151965563321,0.9714285714285714,ready,
+mimic-iv,Neuro Intermediate,ai_risk_prediction,Clinical risk prediction models,0.9128875409776429,0.8715143908114725,1.0,ready,
+mimic-iv,Neuro Intermediate,early_warning,Continuous deterioration monitoring,0.7806362968536057,0.8489812840569086,0.8823529411764706,not ready,CNT01<0.5
+mimic-iv,Neuro Intermediate,medication_safety,Medication safety and pharmacovigilance,0.8198066793052393,0.7070213201239222,1.0,ready,
+mimic-iv,Neuro Intermediate,interoperability_exchange,Data exchange and interoperability,0.6366798645219695,0.759226716272012,1.0,not ready,STD02<0.3
+mimic-iv,Neuro Intermediate,quality_registry,Quality reporting and research registries,0.8377417924990584,0.7794158349171884,1.0,ready,
+mimic-iv,Neuro Intermediate,essential_foundations,Essential digital foundations,0.9957281258894722,0.9957370926791549,1.0,ready,
+mimic-iv,Neuro Stepdown,general,General digital data maturity,0.8280229448783999,0.8280229448783999,0.9714285714285714,ready,
+mimic-iv,Neuro Stepdown,ai_risk_prediction,Clinical risk prediction models,0.9121631789081038,0.8711147350963848,1.0,ready,
+mimic-iv,Neuro Stepdown,early_warning,Continuous deterioration monitoring,0.7734074867211596,0.8437607817053565,0.8823529411764706,not ready,CNT01<0.5
+mimic-iv,Neuro Stepdown,medication_safety,Medication safety and pharmacovigilance,0.8121534959708796,0.7012690612091186,1.0,ready,
+mimic-iv,Neuro Stepdown,interoperability_exchange,Data exchange and interoperability,0.6425964388242069,0.7636117961021052,1.0,not ready,STD02<0.3
+mimic-iv,Neuro Stepdown,quality_registry,Quality reporting and research registries,0.8376862598031292,0.7792928154092958,1.0,ready,
+mimic-iv,Neuro Stepdown,essential_foundations,Essential digital foundations,0.9967200695099128,0.9965703639461594,1.0,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),general,General digital data maturity,0.8602970817596425,0.8602970817596425,0.9714285714285714,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),ai_risk_prediction,Clinical risk prediction models,0.9523466854728968,0.9299273871094942,1.0,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),early_warning,Continuous deterioration monitoring,0.8877803924813631,0.9168465734390389,0.8823529411764706,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),medication_safety,Medication safety and pharmacovigilance,0.8478660902402033,0.7535619831894168,1.0,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),interoperability_exchange,Data exchange and interoperability,0.6556825866086219,0.774386246274583,1.0,not ready,STD02<0.3
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),quality_registry,Quality reporting and research registries,0.8711882937694276,0.8259145183140735,1.0,ready,
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),essential_foundations,Essential digital foundations,0.9953243399227771,0.9954493879594258,1.0,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),general,General digital data maturity,0.8955287213490363,0.8955287213490363,0.9714285714285714,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),ai_risk_prediction,Clinical risk prediction models,0.9733512016528235,0.9616524722162899,1.0,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),early_warning,Continuous deterioration monitoring,0.8987055600679772,0.9265627108630426,0.8823529411764706,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),medication_safety,Medication safety and pharmacovigilance,0.871032498889906,0.8018849436753571,1.0,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),interoperability_exchange,Data exchange and interoperability,0.7358759411605924,0.8367593808528403,1.0,not ready,STD02<0.3
+mimic-iv,Surgical Intensive Care Unit (SICU),quality_registry,Quality reporting and research registries,0.9159120528305055,0.8868046478585458,1.0,ready,
+mimic-iv,Surgical Intensive Care Unit (SICU),essential_foundations,Essential digital foundations,0.9948380096908881,0.9951019365761776,1.0,ready,
+mimic-iv,Trauma SICU (TSICU),general,General digital data maturity,0.8906184599142215,0.8906184599142215,0.9714285714285714,ready,
+mimic-iv,Trauma SICU (TSICU),ai_risk_prediction,Clinical risk prediction models,0.9708590361077682,0.957634300398097,1.0,ready,
+mimic-iv,Trauma SICU (TSICU),early_warning,Continuous deterioration monitoring,0.9067666006127693,0.9331291559736764,0.8823529411764706,ready,
+mimic-iv,Trauma SICU (TSICU),medication_safety,Medication safety and pharmacovigilance,0.8732568951786253,0.8040265304865339,1.0,ready,
+mimic-iv,Trauma SICU (TSICU),interoperability_exchange,Data exchange and interoperability,0.7294763783825856,0.8317240968988517,1.0,not ready,STD02<0.3
+mimic-iv,Trauma SICU (TSICU),quality_registry,Quality reporting and research registries,0.90955000473509,0.87798476353427,1.0,ready,
+mimic-iv,Trauma SICU (TSICU),essential_foundations,Essential digital foundations,0.9955068444569078,0.9956153225991397,1.0,ready,

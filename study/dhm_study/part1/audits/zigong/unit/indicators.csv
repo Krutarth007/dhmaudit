@@ -1,0 +1,659 @@
+site_id,unit_id,indicator,key,name,dimension,value,ci_low,ci_high,pooled,n_encounters,denominator,assessable,reason,unit,direction,score,scored,stage,floor,target
+zigong,Department of Neurology critical NICU,CMP01,core_vital_presence,Core vital signs present,completeness,0.7051282051282052,0.5986363636363636,0.8031343283582089,,78,,True,,proportion,1,0.5085470085470086,True,2,0.4,1.0
+zigong,Department of respiratory and critical care medicine,CMP01,core_vital_presence,Core vital signs present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.4,1.0
+zigong,EICU,CMP01,core_vital_presence,Core vital signs present,completeness,0.7030716723549488,0.6499052346570398,0.7490249158249158,,293,,True,,proportion,1,0.5051194539249148,True,2,0.4,1.0
+zigong,EICU Huidong,CMP01,core_vital_presence,Core vital signs present,completeness,0.3246753246753247,0.23065921420351806,0.44,,77,,True,,proportion,1,0.0,True,2,0.4,1.0
+zigong,EICU headquarters,CMP01,core_vital_presence,Core vital signs present,completeness,0.9318181818181818,0.8948341183698546,0.9622264943713335,,220,,True,,proportion,1,0.8863636363636362,True,2,0.4,1.0
+zigong,Emergency department ward (EICU),CMP01,core_vital_presence,Core vital signs present,completeness,0.9082706766917295,0.8832530085460147,0.9318248924327952,,532,,True,,proportion,1,0.8471177944862157,True,2,0.4,1.0
+zigong,Intensive care unit (ICU),CMP01,core_vital_presence,Core vital signs present,completeness,0.7010309278350515,0.6384230769230769,0.7640245966675483,,194,,True,,proportion,1,0.5017182130584191,True,2,0.4,1.0
+zigong,Intensive care unit (ICU) ward B,CMP01,core_vital_presence,Core vital signs present,completeness,0.9408284023668639,0.9181120767156128,0.9640624999999999,,338,,True,,proportion,1,0.9013806706114399,True,2,0.4,1.0
+zigong,Intensive care unit (ICU) ward a,CMP01,core_vital_presence,Core vital signs present,completeness,0.9424307036247335,0.9210526315789473,0.9628859713104789,,469,,True,,proportion,1,0.9040511727078892,True,2,0.4,1.0
+zigong,Neurosurgery severe NICU,CMP01,core_vital_presence,Core vital signs present,completeness,0.7662100456621005,0.7116999472202674,0.8200414903327525,,219,,True,,proportion,1,0.6103500761035008,True,2,0.4,1.0
+zigong,Respiratory intensive care unit RICU,CMP01,core_vital_presence,Core vital signs present,completeness,0.6864583333333334,0.6139045509464358,0.7584871794871795,,192,,True,,proportion,1,0.47743055555555564,True,2,0.4,1.0
+zigong,SICU,CMP01,core_vital_presence,Core vital signs present,completeness,0.6875,0.5598484848484848,0.8080645161290322,,64,,True,,proportion,1,0.47916666666666663,True,2,0.4,1.0
+zigong,Vascular Surgery ICU,CMP01,core_vital_presence,Core vital signs present,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.4,1.0
+zigong,general medicine ward(9th floor),CMP01,core_vital_presence,Core vital signs present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.4,1.0
+zigong,Department of Neurology critical NICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.8498168498168499,0.811163003663004,0.8841950959488275,,78,,True,,proportion,1,0.9283097854526429,True,2,0.2,0.9
+zigong,Department of respiratory and critical care medicine,CMP02,core_lab_presence,Core laboratory tests present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,EICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.7908337396392005,0.7599993611876298,0.8165242134102798,,293,,True,,proportion,1,0.8440481994845722,True,2,0.2,0.9
+zigong,EICU Huidong,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.7217068645640073,0.6639672609620344,0.7796571869488537,,77,,True,,proportion,1,0.7452955208057247,True,2,0.2,0.9
+zigong,EICU headquarters,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.8051948051948065,0.776757182511473,0.8348826521618692,,220,,True,,proportion,1,0.864564007421152,True,2,0.2,0.9
+zigong,Emergency department ward (EICU),CMP02,core_lab_presence,Core laboratory tests present,completeness,0.9860365198711061,0.9796093347086128,0.9908137752974535,,532,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Intensive care unit (ICU),CMP02,core_lab_presence,Core laboratory tests present,completeness,0.9815905743740799,0.9672131147540983,0.9927633401504101,,194,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Intensive care unit (ICU) ward B,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.950126796280643,0.9383463402227458,0.9609671658771307,,338,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Intensive care unit (ICU) ward a,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.9198903441973816,0.9070714567276146,0.9309884804985823,,469,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Neurosurgery severe NICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.9093281148075669,0.8879972444287794,0.9292326244054019,,219,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Respiratory intensive care unit RICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.8995535714285706,0.871206944316188,0.9257676700023635,,192,,True,,proportion,1,0.999362244897958,True,2,0.2,0.9
+zigong,SICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.7455357142857149,0.699107142857143,0.7911011904761907,,64,,True,,proportion,1,0.7793367346938784,True,2,0.2,0.9
+zigong,Vascular Surgery ICU,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.7142857142857143,0.7142857142857142,0.7142857142857143,,3,,True,,proportion,1,0.7346938775510203,True,2,0.2,0.9
+zigong,general medicine ward(9th floor),CMP02,core_lab_presence,Core laboratory tests present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,Department of Neurology critical NICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,78,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of respiratory and critical care medicine,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,293,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU Huidong,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,77,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU headquarters,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,220,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Emergency department ward (EICU),CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,532,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU),CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,194,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward B,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,338,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward a,CMP03,demographic_completeness,Demographics recorded,completeness,0.9989339019189766,0.9967594989853754,1.0,,469,,True,,proportion,1,0.9946695095948829,True,2,0.8,1.0
+zigong,Neurosurgery severe NICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,219,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Respiratory intensive care unit RICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,192,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,SICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,64,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Vascular Surgery ICU,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,general medicine ward(9th floor),CMP03,demographic_completeness,Demographics recorded,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of Neurology critical NICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,78,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of respiratory and critical care medicine,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,293,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU Huidong,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,77,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU headquarters,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,220,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Emergency department ward (EICU),CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,532,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU),CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,194,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward B,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,338,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward a,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,469,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Neurosurgery severe NICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,219,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Respiratory intensive care unit RICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,192,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,SICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,64,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Vascular Surgery ICU,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,general medicine ward(9th floor),CMP04,outcome_completeness,Outcome recorded,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of Neurology critical NICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,78,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Department of respiratory and critical care medicine,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,EICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,293,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,EICU Huidong,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,77,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,EICU headquarters,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,220,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Emergency department ward (EICU),CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,532,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Intensive care unit (ICU),CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,194,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Intensive care unit (ICU) ward B,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,338,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Intensive care unit (ICU) ward a,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,469,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Neurosurgery severe NICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,219,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Respiratory intensive care unit RICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,192,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,SICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,64,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Vascular Surgery ICU,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,general medicine ward(9th floor),CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,Department of Neurology critical NICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,78,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Department of respiratory and critical care medicine,CMP06,medication_record_presence,Medication record present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,EICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,293,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,EICU Huidong,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,77,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,EICU headquarters,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,220,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Emergency department ward (EICU),CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,532,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Intensive care unit (ICU),CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,194,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Intensive care unit (ICU) ward B,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,338,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Intensive care unit (ICU) ward a,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,469,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Neurosurgery severe NICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,219,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Respiratory intensive care unit RICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,192,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,SICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,64,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Vascular Surgery ICU,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,general medicine ward(9th floor),CMP06,medication_record_presence,Medication record present,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,Department of Neurology critical NICU,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9166666666666666,0.8709950110864745,0.9548655063291139,,78,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Department of respiratory and critical care medicine,CMP07,domain_breadth,Breadth of documented domains,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,EICU,CMP07,domain_breadth,Breadth of documented domains,completeness,0.895335608646189,0.8720612916219119,0.9180174937453252,,293,,True,,proportion,1,0.990671217292378,True,2,0.4,0.9
+zigong,EICU Huidong,CMP07,domain_breadth,Breadth of documented domains,completeness,0.6623376623376623,0.6153296071017591,0.72,,77,,True,,proportion,1,0.5246753246753246,True,2,0.4,0.9
+zigong,EICU headquarters,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9681818181818181,0.9490356533069734,0.9832331223628692,,220,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Emergency department ward (EICU),CMP07,domain_breadth,Breadth of documented domains,completeness,0.9887218045112782,0.9827915969899665,0.993793150302603,,532,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Intensive care unit (ICU),CMP07,domain_breadth,Breadth of documented domains,completeness,0.8994845360824743,0.8682692307692308,0.926901205809811,,194,,True,,proportion,1,0.9989690721649485,True,2,0.4,0.9
+zigong,Intensive care unit (ICU) ward B,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9718934911242604,0.960145133570905,0.9835869072787677,,338,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Intensive care unit (ICU) ward a,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9733475479744137,0.9629429690022603,0.982613363563617,,469,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Neurosurgery severe NICU,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9505327245053272,0.9296074028603428,0.9702941775462517,,219,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Respiratory intensive care unit RICU,CMP07,domain_breadth,Breadth of documented domains,completeness,0.8993055555555555,0.867526455026455,0.9281904719868173,,192,,True,,proportion,1,0.9986111111111109,True,2,0.4,0.9
+zigong,SICU,CMP07,domain_breadth,Breadth of documented domains,completeness,0.8880208333333334,0.828636806231743,0.9365666219539459,,64,,True,,proportion,1,0.9760416666666667,True,2,0.4,0.9
+zigong,Vascular Surgery ICU,CMP07,domain_breadth,Breadth of documented domains,completeness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,general medicine ward(9th floor),CMP07,domain_breadth,Breadth of documented domains,completeness,1.0,,,,1,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,Department of Neurology critical NICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9822373093071505,0.9743067739025713,0.9888658640938811,0.9684610605562256,78,54726.0,True,,proportion,1,0.8223730930715047,True,2,0.9,1.0
+zigong,Department of respiratory and critical care medicine,CNF01,numeric_value_conformance,Numeric values conform,conformance,1.0,,,1.0,1,780.0,True,,proportion,1,1.0,True,2,0.9,1.0
+zigong,EICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.999372466538806,0.9988762566281083,0.9997818030839367,0.9987496151453651,289,159151.0,True,,proportion,1,0.9937246653880596,True,2,0.9,1.0
+zigong,EICU Huidong,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9993048451402873,0.9983170376251999,1.0,0.9968422343491323,77,32618.0,True,,proportion,1,0.9930484514028728,True,2,0.9,1.0
+zigong,EICU headquarters,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9999606573067532,0.9998925436887526,1.0,0.9999733492527131,220,187612.0,True,,proportion,1,0.9996065730675321,True,2,0.9,1.0
+zigong,Emergency department ward (EICU),CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9999378085220714,0.999880014204528,0.9999827496307674,0.9999314013933139,532,393594.0,True,,proportion,1,0.9993780852207137,True,2,0.9,1.0
+zigong,Intensive care unit (ICU),CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9895626906961137,0.9862449717501599,0.9927227437351341,0.9848434453492373,194,174380.0,True,,proportion,1,0.8956269069611369,True,2,0.9,1.0
+zigong,Intensive care unit (ICU) ward B,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9960070689511104,0.9944246595578718,0.9972259352531994,0.9958523384683057,338,418308.0,True,,proportion,1,0.9600706895111035,True,2,0.9,1.0
+zigong,Intensive care unit (ICU) ward a,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9910268299561227,0.9891509289034752,0.9928177856362649,0.9896765261781131,469,535963.0,True,,proportion,1,0.9102682995612268,True,2,0.9,1.0
+zigong,Neurosurgery severe NICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9725201024406632,0.9675336008502976,0.9767982835969263,0.963310508073379,218,177435.0,True,,proportion,1,0.7252010244066321,True,2,0.9,1.0
+zigong,Respiratory intensive care unit RICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9919420540861289,0.988662483190616,0.9950393814666113,0.9849036428296809,188,166464.0,True,,proportion,1,0.919420540861289,True,2,0.9,1.0
+zigong,SICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9944666720983233,0.9899842211246638,0.9978705871386203,0.9939642164259539,63,60307.0,True,,proportion,1,0.9446667209832329,True,2,0.9,1.0
+zigong,Vascular Surgery ICU,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9892047499100395,0.9676142497301188,1.0,0.9875225287675031,3,7213.0,True,,proportion,1,0.8920474991003948,True,2,0.9,1.0
+zigong,general medicine ward(9th floor),CNF01,numeric_value_conformance,Numeric values conform,conformance,1.0,,,1.0,1,894.0,True,,proportion,1,1.0,True,2,0.9,1.0
+zigong,Department of Neurology critical NICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,78,139761.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Department of respiratory and critical care medicine,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,,,1.0,1,2075.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,EICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,0.9996135528948226,0.9988029939386903,1.0,0.999790601679898,293,382047.0,True,,proportion,1,0.9922710578964513,True,2,0.95,1.0
+zigong,EICU Huidong,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,77,79766.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,EICU headquarters,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,220,437823.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Emergency department ward (EICU),CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,532,940111.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Intensive care unit (ICU),CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,194,433997.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Intensive care unit (ICU) ward B,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,338,998181.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Intensive care unit (ICU) ward a,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,469,1279534.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Neurosurgery severe NICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,219,438831.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Respiratory intensive care unit RICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,192,418667.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,SICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,64,159794.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Vascular Surgery ICU,CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,1.0,1.0,1.0,3,15574.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,general medicine ward(9th floor),CNF02,temporal_conformance,Timestamps within encounter,conformance,1.0,,,1.0,1,1705.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Department of Neurology critical NICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,78,139761.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of respiratory and critical care medicine,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,,,1.0,1,2075.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,293,382047.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU Huidong,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,77,79766.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,EICU headquarters,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,220,437823.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Emergency department ward (EICU),CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,532,940111.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU),CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,194,433997.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward B,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,338,998181.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Intensive care unit (ICU) ward a,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,469,1279534.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Neurosurgery severe NICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,219,438831.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Respiratory intensive care unit RICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,192,418667.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,SICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,64,159794.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Vascular Surgery ICU,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,3,15574.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,general medicine ward(9th floor),CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,,,1.0,1,1705.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,Department of Neurology critical NICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7727503806726345,0.7533271360307793,0.7921314257553462,0.7580963108983385,78,14204.0,True,,proportion,1,0.24250126890878165,True,3,0.7,1.0
+zigong,Department of respiratory and critical care medicine,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7521367521367521,,,0.7521367521367521,1,351.0,True,,proportion,1,0.17378917378917388,True,3,0.7,1.0
+zigong,EICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7703881211737718,0.75926649573746,0.7805200647806412,0.7490653928317114,289,67408.0,True,,proportion,1,0.2346270705792393,True,3,0.7,1.0
+zigong,EICU Huidong,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7827193472395837,0.7499266839174171,0.8126958273227622,0.7045302238305857,77,14922.0,True,,proportion,1,0.2757311574652791,True,3,0.7,1.0
+zigong,EICU headquarters,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7284379214005571,0.7153619072743549,0.7412054791054928,0.7247063109006465,220,65886.0,True,,proportion,1,0.09479307133519038,True,3,0.7,1.0
+zigong,Emergency department ward (EICU),CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7584262276820949,0.7511533478091688,0.7647329230490217,0.7484326360014802,532,183748.0,True,,proportion,1,0.19475409227364976,True,3,0.7,1.0
+zigong,Intensive care unit (ICU),CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7624225327774947,0.7508914984219822,0.7749251772486753,0.7417257022817172,194,44747.0,True,,proportion,1,0.20807510925831585,True,3,0.7,1.0
+zigong,Intensive care unit (ICU) ward B,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7406684683562397,0.7315560706512623,0.7492804738197774,0.7303446646187084,338,88869.0,True,,proportion,1,0.1355615611874657,True,3,0.7,1.0
+zigong,Intensive care unit (ICU) ward a,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7479572565694949,0.7414503237883955,0.7555636695081674,0.7413882548246524,469,115656.0,True,,proportion,1,0.1598575218983163,True,3,0.7,1.0
+zigong,Neurosurgery severe NICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7612019449623436,0.746337266320894,0.772001586431026,0.7426479162293896,218,42879.0,True,,proportion,1,0.20400648320781217,True,3,0.7,1.0
+zigong,Respiratory intensive care unit RICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7654490018231056,0.7502882162587625,0.7787682731647557,0.7451885867602291,188,38762.0,True,,proportion,1,0.21816333941035213,True,3,0.7,1.0
+zigong,SICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7794798128831157,0.7558670569623787,0.8012689323087647,0.7581091772151899,63,15168.0,True,,proportion,1,0.2649327096103859,True,3,0.7,1.0
+zigong,Vascular Surgery ICU,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.6768760615788002,0.5938864628820961,0.748,0.6798975672215108,3,781.0,True,,proportion,1,0.0,True,3,0.7,1.0
+zigong,general medicine ward(9th floor),CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.4050632911392405,,,0.4050632911392405,1,237.0,True,,proportion,1,0.0,True,3,0.7,1.0
+zigong,Department of Neurology critical NICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,78,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Department of respiratory and critical care medicine,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,1,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,EICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,293,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,EICU Huidong,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,77,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,EICU headquarters,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,0.9996988858777477,,,,220,,True,,proportion,1,0.9984944293887384,True,3,0.8,1.0
+zigong,Emergency department ward (EICU),CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,532,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Intensive care unit (ICU),CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,194,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Intensive care unit (ICU) ward B,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,338,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Intensive care unit (ICU) ward a,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,469,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Neurosurgery severe NICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,219,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Respiratory intensive care unit RICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,192,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,SICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,64,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Vascular Surgery ICU,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,3,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,general medicine ward(9th floor),CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,1,,True,,proportion,1,1.0,True,3,0.8,1.0
+zigong,Department of Neurology critical NICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9964347061569592,0.9916352445187389,0.9995380773683851,0.9980377358490566,78,53000.0,True,,proportion,1,0.9286941231391835,True,2,0.95,1.0
+zigong,Department of respiratory and critical care medicine,PLS01,value_plausibility,Values physiologically plausible,plausibility,1.0,,,1.0,1,780.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,EICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9978494793041842,0.9967370688439704,0.9987283943761595,0.9988109617997886,289,158952.0,True,,proportion,1,0.9569895860836843,True,2,0.95,1.0
+zigong,EICU Huidong,PLS01,value_plausibility,Values physiologically plausible,plausibility,1.0,1.0,1.0,1.0,77,32515.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,EICU headquarters,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9999609987973906,0.9998789178015335,1.0,0.9999733485424318,220,187607.0,True,,proportion,1,0.9992199759478129,True,2,0.95,1.0
+zigong,Emergency department ward (EICU),PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9982944134302928,0.9975570265299669,0.9990094467422838,0.9993190485990949,532,393567.0,True,,proportion,1,0.9658882686058559,True,2,0.95,1.0
+zigong,Intensive care unit (ICU),PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9854845168932711,0.9790661450990825,0.9917212434122822,0.9923021829891054,194,171737.0,True,,proportion,1,0.7096903378654222,True,2,0.95,1.0
+zigong,Intensive care unit (ICU) ward B,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.999893089672853,0.9998048436090691,0.9999584828272543,0.9998727713990105,338,416573.0,True,,proportion,1,0.997861793457059,True,2,0.95,1.0
+zigong,Intensive care unit (ICU) ward a,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9996785534069061,0.9993692541273144,0.9999081821686868,0.9996304884716174,469,530430.0,True,,proportion,1,0.9935710681381229,True,2,0.95,1.0
+zigong,Neurosurgery severe NICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9955351155797246,0.9921678712917874,0.9979934313390662,0.9969694310370045,218,170925.0,True,,proportion,1,0.9107023115944927,True,2,0.95,1.0
+zigong,Respiratory intensive care unit RICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9919700063832436,0.9858640348280693,0.9965604966566003,0.9973955633085495,188,163951.0,True,,proportion,1,0.8394001276648725,True,2,0.95,1.0
+zigong,SICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9963215610663143,0.9927438166470257,0.9989706538825953,0.9965133543533023,63,59943.0,True,,proportion,1,0.9264312213262863,True,2,0.95,1.0
+zigong,Vascular Surgery ICU,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.9994117647058823,0.9982352941176471,1.0,0.9995788291450232,3,7123.0,True,,proportion,1,0.9882352941176467,True,2,0.95,1.0
+zigong,general medicine ward(9th floor),PLS01,value_plausibility,Values physiologically plausible,plausibility,1.0,,,1.0,1,894.0,True,,proportion,1,1.0,True,2,0.95,1.0
+zigong,Department of Neurology critical NICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,78,53000.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Department of respiratory and critical care medicine,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,,,0.0,1,780.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,EICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,289,158952.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,EICU Huidong,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,77,32515.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,EICU headquarters,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,220,187607.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Emergency department ward (EICU),PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,532,393567.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Intensive care unit (ICU),PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,194,171737.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Intensive care unit (ICU) ward B,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,338,416573.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Intensive care unit (ICU) ward a,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,469,530430.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Neurosurgery severe NICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,218,170925.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Respiratory intensive care unit RICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,188,163951.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,SICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,63,59943.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Vascular Surgery ICU,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,3,7123.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,general medicine ward(9th floor),PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,,,0.0,1,894.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,Department of Neurology critical NICU,PLS03,duplicate_records,Duplicate records,plausibility,0.0031527998121752576,0.0022398884189267524,0.004205545045463366,0.002858870746055308,78,18189.0,True,,proportion,-1,0.9369440037564949,True,2,0.05,0.0
+zigong,Department of respiratory and critical care medicine,PLS03,duplicate_records,Duplicate records,plausibility,0.0,,,0.0,1,423.0,True,,proportion,-1,1.0,True,2,0.05,0.0
+zigong,EICU,PLS03,duplicate_records,Duplicate records,plausibility,0.0022433380825629197,0.0018484288623852696,0.0027183273328407736,0.0014964690750337015,293,80857.0,True,,proportion,-1,0.9551332383487416,True,2,0.05,0.0
+zigong,EICU Huidong,PLS03,duplicate_records,Duplicate records,plausibility,0.000978102377887235,0.00036226696344988495,0.0018125473624919812,0.0008739826295952368,77,18307.0,True,,proportion,-1,0.9804379524422553,True,2,0.05,0.0
+zigong,EICU headquarters,PLS03,duplicate_records,Duplicate records,plausibility,0.0003451574035655897,0.00016315013478046403,0.0005759868265501275,0.00032163390021308245,220,74619.0,True,,proportion,-1,0.9930968519286882,True,2,0.05,0.0
+zigong,Emergency department ward (EICU),PLS03,duplicate_records,Duplicate records,plausibility,0.0005004654865753558,0.0003773970986798772,0.0006354056675020617,0.00035753801257180955,532,206971.0,True,,proportion,-1,0.989990690268493,True,2,0.05,0.0
+zigong,Intensive care unit (ICU),PLS03,duplicate_records,Duplicate records,plausibility,0.002239624496097976,0.0017815562165151776,0.0027082778919120393,0.0020591369687336307,194,55363.0,True,,proportion,-1,0.9552075100780405,True,2,0.05,0.0
+zigong,Intensive care unit (ICU) ward B,PLS03,duplicate_records,Duplicate records,plausibility,0.00203779627549479,0.0017121034226587413,0.002370139942283665,0.0017409912769082896,338,110282.0,True,,proportion,-1,0.9592440744901043,True,2,0.05,0.0
+zigong,Intensive care unit (ICU) ward a,PLS03,duplicate_records,Duplicate records,plausibility,0.0020672703652573838,0.001839234844180679,0.0023219053770038266,0.0019076714188730481,469,147300.0,True,,proportion,-1,0.9586545926948523,True,2,0.05,0.0
+zigong,Neurosurgery severe NICU,PLS03,duplicate_records,Duplicate records,plausibility,0.004488095595958056,0.0037825934199306657,0.005334477300277988,0.003719192098941187,219,56195.0,True,,proportion,-1,0.9102380880808388,True,2,0.05,0.0
+zigong,Respiratory intensive care unit RICU,PLS03,duplicate_records,Duplicate records,plausibility,0.002330881866150727,0.001848798306026126,0.0028801607877812457,0.002144993296895947,192,48485.0,True,,proportion,-1,0.9533823626769855,True,2,0.05,0.0
+zigong,SICU,PLS03,duplicate_records,Duplicate records,plausibility,0.005369152382579729,0.003233190226629386,0.008468946367536081,0.0034933573281109406,64,18893.0,True,,proportion,-1,0.8926169523484054,True,2,0.05,0.0
+zigong,Vascular Surgery ICU,PLS03,duplicate_records,Duplicate records,plausibility,0.003918257496800749,0.0,0.008733624454148471,0.003367003367003367,3,891.0,True,,proportion,-1,0.921634850063985,True,2,0.05,0.0
+zigong,general medicine ward(9th floor),PLS03,duplicate_records,Duplicate records,plausibility,0.0,,,0.0,1,160.0,True,,proportion,-1,1.0,True,2,0.05,0.0
+zigong,Department of Neurology critical NICU,STD01,coded_entry_share,Entries coded,standardisation,0.6551929365323693,0.6366560355731095,0.674740351316984,0.6533268340238849,78,20515.0,True,,proportion,1,0.31038587306473864,True,3,0.5,1.0
+zigong,Department of respiratory and critical care medicine,STD01,coded_entry_share,Entries coded,standardisation,0.7182795698924731,,,0.7182795698924731,1,465.0,True,,proportion,1,0.4365591397849462,True,3,0.5,1.0
+zigong,EICU,STD01,coded_entry_share,Entries coded,standardisation,0.6918001452240645,0.6768030917842501,0.7073597888762405,0.7007138450691813,293,90776.0,True,,proportion,1,0.38360029044812904,True,3,0.5,1.0
+zigong,EICU Huidong,STD01,coded_entry_share,Entries coded,standardisation,0.6585230568987128,0.6318782758459933,0.6826621515298795,0.6260041792430926,77,21535.0,True,,proportion,1,0.31704611379742564,True,3,0.5,1.0
+zigong,EICU headquarters,STD01,coded_entry_share,Entries coded,standardisation,0.6826772921414892,0.6649921072252911,0.7001876886761433,0.6950583358561747,220,85882.0,True,,proportion,1,0.3653545842829784,True,3,0.5,1.0
+zigong,Emergency department ward (EICU),STD01,coded_entry_share,Entries coded,standardisation,0.7514358709913861,0.7444738784594381,0.7584896505279254,0.7389539638513031,532,231101.0,True,,proportion,1,0.5028717419827722,True,3,0.5,1.0
+zigong,Intensive care unit (ICU),STD01,coded_entry_share,Entries coded,standardisation,0.6732901890651126,0.6601430351757142,0.6870308131114387,0.6617395437262358,194,63120.0,True,,proportion,1,0.34658037813022524,True,3,0.5,1.0
+zigong,Intensive care unit (ICU) ward B,STD01,coded_entry_share,Entries coded,standardisation,0.6391096668886924,0.6307958821871297,0.6478404861771732,0.635776393562604,338,125703.0,True,,proportion,1,0.27821933377738484,True,3,0.5,1.0
+zigong,Intensive care unit (ICU) ward a,STD01,coded_entry_share,Entries coded,standardisation,0.6325384095294666,0.6243571881459085,0.6400209390191633,0.6343126115890277,469,166347.0,True,,proportion,1,0.2650768190589332,True,3,0.5,1.0
+zigong,Neurosurgery severe NICU,STD01,coded_entry_share,Entries coded,standardisation,0.6403300383110747,0.6267471809723784,0.6552900737084171,0.6344717603776862,219,63333.0,True,,proportion,1,0.2806600766221494,True,3,0.5,1.0
+zigong,Respiratory intensive care unit RICU,STD01,coded_entry_share,Entries coded,standardisation,0.6606515137313757,0.6464266822479506,0.6763093974801081,0.6513751553466256,192,55521.0,True,,proportion,1,0.3213030274627513,True,3,0.5,1.0
+zigong,SICU,STD01,coded_entry_share,Entries coded,standardisation,0.6525059708375177,0.625862176996685,0.6779197504998853,0.6505458062733177,64,21711.0,True,,proportion,1,0.3050119416750354,True,3,0.5,1.0
+zigong,Vascular Surgery ICU,STD01,coded_entry_share,Entries coded,standardisation,0.5702108331362258,0.5396825396825397,0.5916230366492147,0.5723270440251572,3,1113.0,True,,proportion,1,0.14042166627245156,True,3,0.5,1.0
+zigong,general medicine ward(9th floor),STD01,coded_entry_share,Entries coded,standardisation,0.4483985765124555,,,0.4483985765124555,1,281.0,True,,proportion,1,0.0,True,3,0.5,1.0
+zigong,Department of Neurology critical NICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.053827084405116285,0.047723225173966856,0.060950227625147804,0.047087496953448695,78,20515.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Department of respiratory and critical care medicine,STD02,standard_terminology_share,Standard terminology used,standardisation,0.03225806451612903,,,0.03225806451612903,1,465.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,EICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.059693008975389227,0.05094614549927932,0.0703942151072943,0.03949281748479774,293,90776.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,EICU Huidong,STD02,standard_terminology_share,Standard terminology used,standardisation,0.06246986262738328,0.054627244994848785,0.06952183463324967,0.05107963779893197,77,21535.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,EICU headquarters,STD02,standard_terminology_share,Standard terminology used,standardisation,0.04188441970786991,0.03873735756745485,0.045880318964967706,0.03487343098670268,220,85882.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Emergency department ward (EICU),STD02,standard_terminology_share,Standard terminology used,standardisation,0.03213294896715856,0.030383124445564725,0.03377546544198751,0.02791420201556895,532,231101.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Intensive care unit (ICU),STD02,standard_terminology_share,Standard terminology used,standardisation,0.055725229517039836,0.05084773874771136,0.060928402429517,0.04440747782002535,194,63120.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Intensive care unit (ICU) ward B,STD02,standard_terminology_share,Standard terminology used,standardisation,0.037313523487691756,0.03503340770882469,0.039517536224124766,0.033356403586231036,338,125703.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Intensive care unit (ICU) ward a,STD02,standard_terminology_share,Standard terminology used,standardisation,0.03801508871927728,0.036218228257194576,0.03978058182888795,0.03502918597870716,469,166347.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Neurosurgery severe NICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.05182465791656078,0.046329657697750014,0.05839110043604501,0.04410023210648477,219,63333.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Respiratory intensive care unit RICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.06531288717971388,0.05531381857208257,0.07757945672123305,0.048756326435042595,192,55521.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,SICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.07547434481389674,0.05452084579800049,0.10427323033503641,0.049836488416010315,64,21711.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Vascular Surgery ICU,STD02,standard_terminology_share,Standard terminology used,standardisation,0.043855971931888164,0.03365384615384615,0.050793650793650794,0.0431266846361186,3,1113.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,general medicine ward(9th floor),STD02,standard_terminology_share,Standard terminology used,standardisation,0.03202846975088968,,,0.03202846975088968,1,281.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,Department of Neurology critical NICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9893341161661866,0.9878335931325322,0.9908040281443442,0.9897845468053492,78,10768.0,True,,proportion,1,0.9644470538872887,True,3,0.7,1.0
+zigong,Department of respiratory and critical care medicine,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9924242424242424,,,0.9924242424242424,1,264.0,True,,proportion,1,0.9747474747474748,True,3,0.7,1.0
+zigong,EICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9878050156132478,0.9868140392629489,0.9887638095552349,0.9895827144356644,289,50493.0,True,,proportion,1,0.9593500520441595,True,3,0.7,1.0
+zigong,EICU Huidong,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9855711004486372,0.9838740622119834,0.9873987796667475,0.9869685151716922,77,10513.0,True,,proportion,1,0.9519036681621239,True,3,0.7,1.0
+zigong,EICU headquarters,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9868976807867622,0.985637290099696,0.988345515095874,0.9890676049258608,220,47748.0,True,,proportion,1,0.9563256026225407,True,3,0.7,1.0
+zigong,Emergency department ward (EICU),STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9886411996569905,0.9883504148278592,0.9889468515062255,0.9889545748711125,530,137523.0,True,,proportion,1,0.9621373321899683,True,3,0.7,1.0
+zigong,Intensive care unit (ICU),STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9927328683829441,0.992055233181344,0.9934678525991294,0.992919554082555,194,33190.0,True,,proportion,1,0.9757762279431469,True,3,0.7,1.0
+zigong,Intensive care unit (ICU) ward B,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9922324841821463,0.9917613592986247,0.9927149997881998,0.9925891687851475,338,64905.0,True,,proportion,1,0.9741082806071543,True,3,0.7,1.0
+zigong,Intensive care unit (ICU) ward a,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9926565165474157,0.9922119283708032,0.9930797540688581,0.9929559396356681,469,85746.0,True,,proportion,1,0.9755217218247191,True,3,0.7,1.0
+zigong,Neurosurgery severe NICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9909969856594912,0.9901504890294448,0.9918791967638992,0.9914583595025751,218,31844.0,True,,proportion,1,0.9699899521983041,True,3,0.7,1.0
+zigong,Respiratory intensive care unit RICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9904746019264783,0.9897330504447975,0.991123005339801,0.9908949281634066,188,28885.0,True,,proportion,1,0.968248673088261,True,3,0.7,1.0
+zigong,SICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9897461957572853,0.9874713125456764,0.9914662829210467,0.9912166275328289,63,11499.0,True,,proportion,1,0.9658206525242843,True,3,0.7,1.0
+zigong,Vascular Surgery ICU,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9899304127245303,0.9852941176470589,0.9951923076923077,0.9905838041431262,3,531.0,True,,proportion,1,0.9664347090817677,True,3,0.7,1.0
+zigong,general medicine ward(9th floor),STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9895833333333334,,,0.9895833333333334,1,96.0,True,,proportion,1,0.9652777777777779,True,3,0.7,1.0
+zigong,Department of Neurology critical NICU,STD04,structured_value_share,Values structured,standardisation,0.9513957374138459,0.946184718277259,0.9574848238766086,0.9376247965948739,78,140729.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,Department of respiratory and critical care medicine,STD04,structured_value_share,Values structured,standardisation,0.9473684210526315,,,0.9473684210526315,1,2090.0,True,,proportion,1,0.9941520467836257,True,3,0.5,0.95
+zigong,EICU,STD04,structured_value_share,Values structured,standardisation,0.9669734329057446,0.9648636596748073,0.9690593674521697,0.9577845716612082,293,385641.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,EICU Huidong,STD04,structured_value_share,Values structured,standardisation,0.9862609488083494,0.9810395176421118,0.9907743662180372,0.956474428726877,77,80872.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,EICU headquarters,STD04,structured_value_share,Values structured,standardisation,0.9633268018604513,0.9614709864438251,0.9654176013144812,0.957037080726461,220,440822.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,Emergency department ward (EICU),STD04,structured_value_share,Values structured,standardisation,0.9588834547781032,0.9578075860861152,0.9599619431535554,0.9536450707082232,532,946566.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,Intensive care unit (ICU),STD04,structured_value_share,Values structured,standardisation,0.9475253297738537,0.9430286054132226,0.9528009614770537,0.9297071206338813,194,436801.0,True,,proportion,1,0.9945007328307862,True,3,0.5,0.95
+zigong,Intensive care unit (ICU) ward B,STD04,structured_value_share,Values structured,standardisation,0.9466090050700768,0.9440081102649855,0.9491318889549004,0.9375217606878024,338,1002381.0,True,,proportion,1,0.992464455711282,True,3,0.5,0.95
+zigong,Intensive care unit (ICU) ward a,STD04,structured_value_share,Values structured,standardisation,0.9483239751182055,0.9460742764360135,0.9503495405041357,0.9400766779525991,469,1285376.0,True,,proportion,1,0.9962755002626791,True,3,0.5,0.95
+zigong,Neurosurgery severe NICU,STD04,structured_value_share,Values structured,standardisation,0.9470411527439486,0.9441368234891777,0.9502619998530525,0.9366006308462533,219,441629.0,True,,proportion,1,0.9934247838754415,True,3,0.5,0.95
+zigong,Respiratory intensive care unit RICU,STD04,structured_value_share,Values structured,standardisation,0.9516014258940709,0.947175771710387,0.9558087608267388,0.9348279569126934,192,421377.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,SICU,STD04,structured_value_share,Values structured,standardisation,0.9515390650201445,0.9423295388704594,0.9601081060046222,0.929425658876181,64,160880.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,Vascular Surgery ICU,STD04,structured_value_share,Values structured,standardisation,0.9334431198091369,0.9167471042471043,0.9500576258163658,0.9345836267042181,3,15623.0,True,,proportion,1,0.9632069329091931,True,3,0.5,0.95
+zigong,general medicine ward(9th floor),STD04,structured_value_share,Values structured,standardisation,0.9597432905484248,,,0.9597432905484248,1,1714.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,Department of Neurology critical NICU,STD05,label_synonyms,Local labels per core concept,standardisation,2.0,,,,78,,True,,count,-1,,False,0,4.0,1.0
+zigong,Department of respiratory and critical care medicine,STD05,label_synonyms,Local labels per core concept,standardisation,1.1666666666666667,,,,1,,True,,count,-1,,False,0,4.0,1.0
+zigong,EICU,STD05,label_synonyms,Local labels per core concept,standardisation,1.9583333333333333,,,,293,,True,,count,-1,,False,0,4.0,1.0
+zigong,EICU Huidong,STD05,label_synonyms,Local labels per core concept,standardisation,1.75,,,,77,,True,,count,-1,,False,0,4.0,1.0
+zigong,EICU headquarters,STD05,label_synonyms,Local labels per core concept,standardisation,1.9583333333333333,,,,220,,True,,count,-1,,False,0,4.0,1.0
+zigong,Emergency department ward (EICU),STD05,label_synonyms,Local labels per core concept,standardisation,1.9583333333333333,,,,532,,True,,count,-1,,False,0,4.0,1.0
+zigong,Intensive care unit (ICU),STD05,label_synonyms,Local labels per core concept,standardisation,2.0,,,,194,,True,,count,-1,,False,0,4.0,1.0
+zigong,Intensive care unit (ICU) ward B,STD05,label_synonyms,Local labels per core concept,standardisation,1.875,,,,338,,True,,count,-1,,False,0,4.0,1.0
+zigong,Intensive care unit (ICU) ward a,STD05,label_synonyms,Local labels per core concept,standardisation,1.875,,,,469,,True,,count,-1,,False,0,4.0,1.0
+zigong,Neurosurgery severe NICU,STD05,label_synonyms,Local labels per core concept,standardisation,2.125,,,,219,,True,,count,-1,,False,0,4.0,1.0
+zigong,Respiratory intensive care unit RICU,STD05,label_synonyms,Local labels per core concept,standardisation,2.0833333333333335,,,,192,,True,,count,-1,,False,0,4.0,1.0
+zigong,SICU,STD05,label_synonyms,Local labels per core concept,standardisation,1.8333333333333333,,,,64,,True,,count,-1,,False,0,4.0,1.0
+zigong,Vascular Surgery ICU,STD05,label_synonyms,Local labels per core concept,standardisation,1.4090909090909092,,,,3,,True,,count,-1,,False,0,4.0,1.0
+zigong,general medicine ward(9th floor),STD05,label_synonyms,Local labels per core concept,standardisation,1.0,,,,1,,True,,count,-1,,False,0,4.0,1.0
+zigong,Department of Neurology critical NICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Department of respiratory and critical care medicine,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,EICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,EICU Huidong,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,EICU headquarters,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Emergency department ward (EICU),TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Intensive care unit (ICU),TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Intensive care unit (ICU) ward B,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Intensive care unit (ICU) ward a,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Neurosurgery severe NICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Respiratory intensive care unit RICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,SICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Vascular Surgery ICU,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,general medicine ward(9th floor),TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,Department of Neurology critical NICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Department of respiratory and critical care medicine,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,EICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,EICU Huidong,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,EICU headquarters,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Emergency department ward (EICU),TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Intensive care unit (ICU),TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Intensive care unit (ICU) ward B,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Intensive care unit (ICU) ward a,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Neurosurgery severe NICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Respiratory intensive care unit RICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,SICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Vascular Surgery ICU,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,general medicine ward(9th floor),TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,Department of Neurology critical NICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Department of respiratory and critical care medicine,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU Huidong,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU headquarters,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Emergency department ward (EICU),TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU),TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU) ward B,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU) ward a,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Neurosurgery severe NICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Respiratory intensive care unit RICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,SICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Vascular Surgery ICU,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,general medicine ward(9th floor),TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Department of Neurology critical NICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Department of respiratory and critical care medicine,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU Huidong,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,EICU headquarters,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Emergency department ward (EICU),TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU),TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU) ward B,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Intensive care unit (ICU) ward a,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Neurosurgery severe NICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Respiratory intensive care unit RICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,SICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Vascular Surgery ICU,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,general medicine ward(9th floor),TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,Department of Neurology critical NICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Department of respiratory and critical care medicine,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,EICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,EICU Huidong,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,EICU headquarters,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Emergency department ward (EICU),TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Intensive care unit (ICU),TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Intensive care unit (ICU) ward B,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Intensive care unit (ICU) ward a,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Neurosurgery severe NICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Respiratory intensive care unit RICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,SICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Vascular Surgery ICU,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,general medicine ward(9th floor),TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,Department of Neurology critical NICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Department of respiratory and critical care medicine,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,EICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,EICU Huidong,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,EICU headquarters,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Emergency department ward (EICU),TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Intensive care unit (ICU),TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Intensive care unit (ICU) ward B,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Intensive care unit (ICU) ward a,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Neurosurgery severe NICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Respiratory intensive care unit RICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,SICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Vascular Surgery ICU,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,general medicine ward(9th floor),TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,Department of Neurology critical NICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Department of respiratory and critical care medicine,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,EICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,EICU Huidong,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,EICU headquarters,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Emergency department ward (EICU),TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Intensive care unit (ICU),TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Intensive care unit (ICU) ward B,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Intensive care unit (ICU) ward a,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Neurosurgery severe NICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Respiratory intensive care unit RICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,SICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Vascular Surgery ICU,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,general medicine ward(9th floor),TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,Department of Neurology critical NICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Department of respiratory and critical care medicine,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,EICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,EICU Huidong,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,EICU headquarters,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Emergency department ward (EICU),CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Intensive care unit (ICU),CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Intensive care unit (ICU) ward B,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Intensive care unit (ICU) ward a,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Neurosurgery severe NICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Respiratory intensive care unit RICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,SICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Vascular Surgery ICU,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,general medicine ward(9th floor),CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,Department of Neurology critical NICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Department of respiratory and critical care medicine,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,EICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,EICU Huidong,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,EICU headquarters,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Emergency department ward (EICU),CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Intensive care unit (ICU),CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Intensive care unit (ICU) ward B,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Intensive care unit (ICU) ward a,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Neurosurgery severe NICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Respiratory intensive care unit RICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,SICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Vascular Surgery ICU,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,general medicine ward(9th floor),CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,Department of Neurology critical NICU,CNT03,vital_density,Vital sign observations per hour,continuity,4.519394896568809,3.454328501108393,5.687418725703452,,78,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Department of respiratory and critical care medicine,CNT03,vital_density,Vital sign observations per hour,continuity,8.5,,,,1,,True,,per hour,1,,False,0,1.0,12.0
+zigong,EICU,CNT03,vital_density,Vital sign observations per hour,continuity,5.014752923886307,4.464152536267044,5.551317633137564,,293,,True,,per hour,1,,False,0,1.0,12.0
+zigong,EICU Huidong,CNT03,vital_density,Vital sign observations per hour,continuity,3.5449134199134202,2.171113648947952,5.21077571077571,,77,,True,,per hour,1,,False,0,1.0,12.0
+zigong,EICU headquarters,CNT03,vital_density,Vital sign observations per hour,continuity,7.763304737707204,7.0734978297501305,8.516768217317855,,220,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Emergency department ward (EICU),CNT03,vital_density,Vital sign observations per hour,continuity,6.682484718087447,6.277324189958453,7.0769776728178595,,532,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Intensive care unit (ICU),CNT03,vital_density,Vital sign observations per hour,continuity,7.026730513034394,6.096789512915931,8.007307157197031,,194,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Intensive care unit (ICU) ward B,CNT03,vital_density,Vital sign observations per hour,continuity,8.482363598074905,7.8967220249480805,9.152928973002721,,338,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Intensive care unit (ICU) ward a,CNT03,vital_density,Vital sign observations per hour,continuity,8.009559830126292,7.461810359186328,8.485444929539344,,469,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Neurosurgery severe NICU,CNT03,vital_density,Vital sign observations per hour,continuity,5.194118183242348,4.604436784725648,5.95738151620586,,219,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Respiratory intensive care unit RICU,CNT03,vital_density,Vital sign observations per hour,continuity,5.965777375623422,5.10150819006229,6.9269554545183,,192,,True,,per hour,1,,False,0,1.0,12.0
+zigong,SICU,CNT03,vital_density,Vital sign observations per hour,continuity,7.3255276864035075,5.51406456705822,9.27140813817038,,64,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Vascular Surgery ICU,CNT03,vital_density,Vital sign observations per hour,continuity,16.430555555555557,15.75,17.166666666666668,,3,,True,,per hour,1,,False,0,1.0,12.0
+zigong,general medicine ward(9th floor),CNT03,vital_density,Vital sign observations per hour,continuity,12.75,,,,1,,True,,per hour,1,,False,0,1.0,12.0
+zigong,Department of Neurology critical NICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.8867521367521366,0.8323158914728683,0.9308061738208797,,78,,True,,proportion,1,0.811253561253561,True,4,0.4,1.0
+zigong,Department of respiratory and critical care medicine,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,1.0,,,,1,,True,,proportion,1,1.0,True,4,0.4,1.0
+zigong,EICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9129692832764503,0.8893643643643643,0.9357053662334551,,293,,True,,proportion,1,0.8549488054607506,True,4,0.4,1.0
+zigong,EICU Huidong,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.8722943722943721,0.8220727848101266,0.9215021008403361,,77,,True,,proportion,1,0.7871572871572868,True,4,0.4,1.0
+zigong,EICU headquarters,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9787878787878787,0.9652442446998141,0.9891090571205009,,220,,True,,proportion,1,0.9646464646464644,True,4,0.4,1.0
+zigong,Emergency department ward (EICU),CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9598997493734337,0.9488901313285116,0.9702896014464573,,532,,True,,proportion,1,0.9331662489557229,True,4,0.4,1.0
+zigong,Intensive care unit (ICU),CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.8530927835051548,0.8163052187848382,0.8824614643545279,,194,,True,,proportion,1,0.755154639175258,True,4,0.4,1.0
+zigong,Intensive care unit (ICU) ward B,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9733727810650887,0.9622303921568629,0.9833333333333333,,338,,True,,proportion,1,0.9556213017751479,True,4,0.4,1.0
+zigong,Intensive care unit (ICU) ward a,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9761904761904765,0.9674838056680162,0.9847069114263803,,469,,True,,proportion,1,0.9603174603174608,True,4,0.4,1.0
+zigong,Neurosurgery severe NICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9018264840182649,0.8728062395156471,0.9287949921752738,,219,,True,,proportion,1,0.8363774733637749,True,4,0.4,1.0
+zigong,Respiratory intensive care unit RICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.8776041666666666,0.8392308897243108,0.9085631310615119,,192,,True,,proportion,1,0.7960069444444444,True,4,0.4,1.0
+zigong,SICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.8697916666666666,0.8005555555555556,0.9286032552658713,,64,,True,,proportion,1,0.782986111111111,True,4,0.4,1.0
+zigong,Vascular Surgery ICU,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,4,0.4,1.0
+zigong,general medicine ward(9th floor),CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,1.0,,,,1,,True,,proportion,1,1.0,True,4,0.4,1.0
+zigong,Department of Neurology critical NICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,44439.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Department of respiratory and critical care medicine,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,672.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,EICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,139065.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,EICU Huidong,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,26870.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,EICU headquarters,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,164108.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Emergency department ward (EICU),AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,340863.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Intensive care unit (ICU),AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,143169.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Intensive care unit (ICU) ward B,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,344422.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Intensive care unit (ICU) ward a,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,441204.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Neurosurgery severe NICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,145808.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Respiratory intensive care unit RICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,135679.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,SICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,49039.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Vascular Surgery ICU,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,6228.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,general medicine ward(9th floor),AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,723.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,Department of Neurology critical NICU,AUT02,digit_heaping,Terminal digit preference,automation,0.16558768895774362,0.14155962407338488,0.18744626184627058,,65,,True,,index,-1,0.7431384689827919,True,4,0.5,0.05
+zigong,Department of respiratory and critical care medicine,AUT02,digit_heaping,Terminal digit preference,automation,0.06640624999999997,,,,1,,True,,index,-1,0.9635416666666666,True,4,0.5,0.05
+zigong,EICU,AUT02,digit_heaping,Terminal digit preference,automation,0.07768122936440117,0.06901869745901353,0.08622556430020442,,234,,True,,index,-1,0.9384861569679974,True,4,0.5,0.05
+zigong,EICU Huidong,AUT02,digit_heaping,Terminal digit preference,automation,0.07310308215802175,0.04885387884568827,0.09623640913440783,,25,,True,,index,-1,0.9486598174266183,True,4,0.5,0.05
+zigong,EICU headquarters,AUT02,digit_heaping,Terminal digit preference,automation,0.07870385956477512,0.072646413697826,0.08431583315264711,,206,,True,,index,-1,0.9362136454116109,True,4,0.5,0.05
+zigong,Emergency department ward (EICU),AUT02,digit_heaping,Terminal digit preference,automation,0.08295446156831354,0.07783399378580659,0.08814677840892889,,520,,True,,index,-1,0.9267678631815255,True,4,0.5,0.05
+zigong,Intensive care unit (ICU),AUT02,digit_heaping,Terminal digit preference,automation,0.1548629226810505,0.1380253448844699,0.17152285823910676,,155,,True,,index,-1,0.7669712829309988,True,4,0.5,0.05
+zigong,Intensive care unit (ICU) ward B,AUT02,digit_heaping,Terminal digit preference,automation,0.1338702893211572,0.1244132376916294,0.14256744480004546,,319,,True,,index,-1,0.8136215792863173,True,4,0.5,0.05
+zigong,Intensive care unit (ICU) ward a,AUT02,digit_heaping,Terminal digit preference,automation,0.13242410065296062,0.125154784790175,0.13917241959978224,,444,,True,,index,-1,0.8168353318823097,True,4,0.5,0.05
+zigong,Neurosurgery severe NICU,AUT02,digit_heaping,Terminal digit preference,automation,0.1648165262407221,0.15293774280678307,0.17729913866960909,,198,,True,,index,-1,0.7448521639095065,True,4,0.5,0.05
+zigong,Respiratory intensive care unit RICU,AUT02,digit_heaping,Terminal digit preference,automation,0.13614794456751497,0.12166298600546076,0.15316158139532837,,155,,True,,index,-1,0.8085601231833,True,4,0.5,0.05
+zigong,SICU,AUT02,digit_heaping,Terminal digit preference,automation,0.17494193471958616,0.1492365459723136,0.19850418963325012,,50,,True,,index,-1,0.7223512561786973,True,4,0.5,0.05
+zigong,Vascular Surgery ICU,AUT02,digit_heaping,Terminal digit preference,automation,0.10709730064897179,0.08395522388059698,0.15188470066518847,,3,,True,,index,-1,0.8731171096689516,True,4,0.5,0.05
+zigong,general medicine ward(9th floor),AUT02,digit_heaping,Terminal digit preference,automation,0.059782608695652176,,,,1,,True,,index,-1,0.9782608695652174,True,4,0.5,0.05
+zigong,Department of Neurology critical NICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Department of respiratory and critical care medicine,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,EICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,EICU Huidong,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,EICU headquarters,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Emergency department ward (EICU),AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Intensive care unit (ICU),AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Intensive care unit (ICU) ward B,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Intensive care unit (ICU) ward a,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Neurosurgery severe NICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Respiratory intensive care unit RICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,SICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Vascular Surgery ICU,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,general medicine ward(9th floor),AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,Department of Neurology critical NICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Department of respiratory and critical care medicine,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,EICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,EICU Huidong,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,EICU headquarters,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Emergency department ward (EICU),AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Intensive care unit (ICU),AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Intensive care unit (ICU) ward B,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Intensive care unit (ICU) ward a,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Neurosurgery severe NICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Respiratory intensive care unit RICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,SICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Vascular Surgery ICU,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,general medicine ward(9th floor),AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,Department of Neurology critical NICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Department of respiratory and critical care medicine,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,EICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,EICU Huidong,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,EICU headquarters,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Emergency department ward (EICU),AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU),AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU) ward B,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU) ward a,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Neurosurgery severe NICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Respiratory intensive care unit RICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,SICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Vascular Surgery ICU,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,general medicine ward(9th floor),AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,Department of Neurology critical NICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Department of respiratory and critical care medicine,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,EICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,EICU Huidong,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,EICU headquarters,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Emergency department ward (EICU),AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU),AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU) ward B,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Intensive care unit (ICU) ward a,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Neurosurgery severe NICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Respiratory intensive care unit RICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,SICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Vascular Surgery ICU,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,general medicine ward(9th floor),AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,Department of Neurology critical NICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Department of respiratory and critical care medicine,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,EICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,EICU Huidong,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,EICU headquarters,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Emergency department ward (EICU),AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Intensive care unit (ICU),AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Intensive care unit (ICU) ward B,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Intensive care unit (ICU) ward a,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Neurosurgery severe NICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Respiratory intensive care unit RICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,SICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Vascular Surgery ICU,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,general medicine ward(9th floor),AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,Department of Neurology critical NICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.6538461538461539,0.5486184210526317,0.7605633802816901,,78,,True,,proportion,1,0.6483516483516484,True,5,0.2,0.9
+zigong,Department of respiratory and critical care medicine,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,1.0,,,,1,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,EICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.4880546075085324,0.42806354916067146,0.5432177288903267,,293,,True,,proportion,1,0.4115065821550463,True,5,0.2,0.9
+zigong,EICU Huidong,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.2987012987012987,0.2011309523809524,0.4125882352941176,,77,,True,,proportion,1,0.14100185528756956,True,5,0.2,0.9
+zigong,EICU headquarters,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.5454545454545454,0.48235088536812676,0.6109917043740574,,220,,True,,proportion,1,0.49350649350649345,True,5,0.2,0.9
+zigong,Emergency department ward (EICU),AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.9060150375939849,0.8810338672651655,0.9306801125703565,,532,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,Intensive care unit (ICU),AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.7010309278350515,0.6361188811188812,0.7625662878787879,,194,,True,,proportion,1,0.7157584683357879,True,5,0.2,0.9
+zigong,Intensive care unit (ICU) ward B,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.9378698224852071,0.9146707918789937,0.9617699980103634,,338,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,Intensive care unit (ICU) ward a,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.9339019189765458,0.9100586233617466,0.9559955690944336,,469,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,Neurosurgery severe NICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.7488584474885844,0.689118558382257,0.8044,,219,,True,,proportion,1,0.7840834964122636,True,5,0.2,0.9
+zigong,Respiratory intensive care unit RICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.6666666666666666,0.5924869162640901,0.7383467579540878,,192,,True,,proportion,1,0.6666666666666666,True,5,0.2,0.9
+zigong,SICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.59375,0.4679228998849252,0.7111824769433465,,64,,True,,proportion,1,0.5625,True,5,0.2,0.9
+zigong,Vascular Surgery ICU,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,1.0,1.0,1.0,,3,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,general medicine ward(9th floor),AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,1.0,,,,1,,True,,proportion,1,1.0,True,5,0.2,0.9
+zigong,Department of Neurology critical NICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.32465406910936256,0.25808328660532665,0.4050168220605447,0.13015075736435772,78,139761.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Department of respiratory and critical care medicine,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.20481927710843373,,,0.20481927710843373,1,2075.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,EICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.4061816348684706,0.3714214290390033,0.4418325405977953,0.21195036212821983,293,382047.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,EICU Huidong,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.7273967121675765,0.6305809809648574,0.8068766388734735,0.22952134994859966,77,79766.0,True,,proportion,1,0.454793424335153,True,5,0.5,1.0
+zigong,EICU headquarters,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.2623508604615467,0.23342378312974763,0.2975836239142394,0.1706168931280449,220,437823.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Emergency department ward (EICU),AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.30102705302441574,0.2890244508874084,0.3150500391907484,0.22057714461377434,532,940111.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Intensive care unit (ICU),AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.34992118804572947,0.29661446672884834,0.4031563460799121,0.127623002002318,194,433997.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Intensive care unit (ICU) ward B,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.19062938587709377,0.1689509038273855,0.212074710474954,0.11050100132140363,338,998181.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Intensive care unit (ICU) ward a,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.19639813969613892,0.17940166152510748,0.21588384035390773,0.11512941430239447,469,1279534.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Neurosurgery severe NICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.27244507332287815,0.23969501458866682,0.3102249460573183,0.12809031267162074,219,438831.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Respiratory intensive care unit RICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.3352003714474847,0.2862435968211542,0.3878201385171208,0.11582952561343503,192,418667.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,SICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.3708223875922178,0.28662726430967106,0.46848932065938753,0.1182397336570835,64,159794.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Vascular Surgery ICU,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.059079546937989065,0.044131817305839274,0.08022297624818225,0.0572107358417876,3,15574.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,general medicine ward(9th floor),AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.093841642228739,,,0.093841642228739,1,1705.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,Department of Neurology critical NICU,AIR03,feature_availability,Model features available,ai_readiness,0.789529914529915,0.7452864583333334,0.833035876321401,,78,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Department of respiratory and critical care medicine,AIR03,feature_availability,Model features available,ai_readiness,1.0,,,,1,,True,,proportion,1,,False,0,0.4,1.0
+zigong,EICU,AIR03,feature_availability,Model features available,ai_readiness,0.7542662116040958,0.7226891172392902,0.7856284070326857,,293,,True,,proportion,1,,False,0,0.4,1.0
+zigong,EICU Huidong,AIR03,feature_availability,Model features available,ai_readiness,0.5562770562770561,0.4895449444838175,0.6319527420343136,,77,,True,,proportion,1,,False,0,0.4,1.0
+zigong,EICU headquarters,AIR03,feature_availability,Model features available,ai_readiness,0.8579545454545454,0.8341539115646258,0.8796656013257576,,220,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Emergency department ward (EICU),AIR03,feature_availability,Model features available,ai_readiness,0.9536340852130327,0.941521587335117,0.9653722861801319,,532,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Intensive care unit (ICU),AIR03,feature_availability,Model features available,ai_readiness,0.8646907216494848,0.8351803118908382,0.8930192109133765,,194,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Intensive care unit (ICU) ward B,AIR03,feature_availability,Model features available,ai_readiness,0.9462524654832345,0.9338132353544049,0.9584629699025364,,338,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Intensive care unit (ICU) ward a,AIR03,feature_availability,Model features available,ai_readiness,0.9292821606254424,0.9175151521742282,0.9397920675900326,,469,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Neurosurgery severe NICU,AIR03,feature_availability,Model features available,ai_readiness,0.8496955859969562,0.8218111992887247,0.8768731543004796,,219,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Respiratory intensive care unit RICU,AIR03,feature_availability,Model features available,ai_readiness,0.8107638888888884,0.7746257939056591,0.8465651164311879,,192,,True,,proportion,1,,False,0,0.4,1.0
+zigong,SICU,AIR03,feature_availability,Model features available,ai_readiness,0.7213541666666669,0.6549479166666666,0.7868371212121213,,64,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Vascular Surgery ICU,AIR03,feature_availability,Model features available,ai_readiness,0.8333333333333334,0.8333333333333334,0.8333333333333334,,3,,True,,proportion,1,,False,0,0.4,1.0
+zigong,general medicine ward(9th floor),AIR03,feature_availability,Model features available,ai_readiness,1.0,,,,1,,True,,proportion,1,,False,0,0.4,1.0
+zigong,Department of Neurology critical NICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Department of respiratory and critical care medicine,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,EICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,EICU Huidong,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,EICU headquarters,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Emergency department ward (EICU),AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU),AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU) ward B,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU) ward a,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Neurosurgery severe NICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Respiratory intensive care unit RICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,SICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Vascular Surgery ICU,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,general medicine ward(9th floor),AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,Department of Neurology critical NICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.06825396825396812,0.0,0.1634205507891845,,78,,True,,absolute difference,-1,0.31746031746031883,True,5,0.1,0.0
+zigong,Department of respiratory and critical care medicine,EQT01,sex_completeness_gap,Completeness gap by sex,equity,,,,,0,,False,Sex not recorded or groups too small.,absolute difference,-1,,True,5,0.1,0.0
+zigong,EICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.018396957219624865,0.0,0.07172632249203112,,293,,True,,absolute difference,-1,0.8160304278037513,True,5,0.1,0.0
+zigong,EICU Huidong,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.0549603174603176,0.0,0.17732531261937168,,77,,True,,absolute difference,-1,0.4503968253968241,True,5,0.1,0.0
+zigong,EICU headquarters,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.03382034632034592,0.0007333498479455242,0.07501862814656077,,220,,True,,absolute difference,-1,0.6617965367965408,True,5,0.1,0.0
+zigong,Emergency department ward (EICU),EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.00872493734335833,0.0,0.033703867734494214,,532,,True,,absolute difference,-1,0.9127506265664167,True,5,0.1,0.0
+zigong,Intensive care unit (ICU),EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.03721417320108655,0.0,0.09455074846789929,,194,,True,,absolute difference,-1,0.6278582679891345,True,5,0.1,0.0
+zigong,Intensive care unit (ICU) ward B,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.008264205562386162,0.0,0.03220794753388851,,338,,True,,absolute difference,-1,0.9173579443761384,True,5,0.1,0.0
+zigong,Intensive care unit (ICU) ward a,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.018878838589562075,0.0,0.046408786479591936,,469,,True,,absolute difference,-1,0.8112116141043793,True,5,0.1,0.0
+zigong,Neurosurgery severe NICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.034549212089898584,0.0,0.08918683610727002,,219,,True,,absolute difference,-1,0.6545078791010142,True,5,0.1,0.0
+zigong,Respiratory intensive care unit RICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.0026406926406926656,0.0,0.05233917661298223,,192,,True,,absolute difference,-1,0.9735930735930733,True,5,0.1,0.0
+zigong,SICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.03165266106442588,0.0,0.142125447092556,,64,,True,,absolute difference,-1,0.6834733893557412,True,5,0.1,0.0
+zigong,Vascular Surgery ICU,EQT01,sex_completeness_gap,Completeness gap by sex,equity,,,,,0,,False,Sex not recorded or groups too small.,absolute difference,-1,,True,5,0.1,0.0
+zigong,general medicine ward(9th floor),EQT01,sex_completeness_gap,Completeness gap by sex,equity,,,,,0,,False,Sex not recorded or groups too small.,absolute difference,-1,,True,5,0.1,0.0
+zigong,Department of Neurology critical NICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Department of respiratory and critical care medicine,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,EICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,EICU Huidong,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,EICU headquarters,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Emergency department ward (EICU),EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Intensive care unit (ICU),EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Intensive care unit (ICU) ward B,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Intensive care unit (ICU) ward a,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Neurosurgery severe NICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Respiratory intensive care unit RICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,SICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Vascular Surgery ICU,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,general medicine ward(9th floor),EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,Department of Neurology critical NICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Department of respiratory and critical care medicine,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,EICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,EICU Huidong,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,EICU headquarters,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Emergency department ward (EICU),EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU),EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU) ward B,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Intensive care unit (ICU) ward a,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Neurosurgery severe NICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Respiratory intensive care unit RICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,SICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Vascular Surgery ICU,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,general medicine ward(9th floor),EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,Department of Neurology critical NICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,361.96428429894166,275.9459361773522,459.65119632650203,,78,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Department of respiratory and critical care medicine,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,679.9482979829539,,,,1,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,EICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,409.06699388422874,368.8816025263338,445.6071540043215,,293,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,EICU Huidong,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,193.4724408449014,126.87771761250183,269.11658281098823,,77,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,EICU headquarters,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,385.58525775842355,345.67623718251815,427.40852717064746,,220,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Emergency department ward (EICU),WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,451.4737215121622,424.4579823011547,476.0491864643259,,532,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Intensive care unit (ICU),WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,619.8724001186413,534.1220095047574,712.8175269670239,,194,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Intensive care unit (ICU) ward B,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,607.7497408118585,553.4376997661899,659.7429880866725,,338,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Intensive care unit (ICU) ward a,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,588.0020828071945,541.8780245971373,630.6798106304742,,469,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Neurosurgery severe NICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,375.30130190349996,331.11909365483166,423.55677110883823,,219,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Respiratory intensive care unit RICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,474.45550676760627,410.6898499346502,538.2033253114263,,192,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,SICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,564.7896397015702,412.1325124141336,747.4408349579805,,64,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Vascular Surgery ICU,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,1275.0901683544414,713.3295822353929,1690.475533026961,,3,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,general medicine ward(9th floor),WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,880.4115552037982,,,,1,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,Department of Neurology critical NICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Department of respiratory and critical care medicine,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,EICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,EICU Huidong,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,EICU headquarters,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Emergency department ward (EICU),WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Intensive care unit (ICU),WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Intensive care unit (ICU) ward B,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Intensive care unit (ICU) ward a,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Neurosurgery severe NICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Respiratory intensive care unit RICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,SICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,Vascular Surgery ICU,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0
+zigong,general medicine ward(9th floor),WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0

@@ -1,0 +1,15 @@
+site_id,unit_id,n_encounters,n_events,country,setting
+zigong,Department of Neurology critical NICU,78,140729,China,tertiary hospital
+zigong,Department of respiratory and critical care medicine,1,2090,China,tertiary hospital
+zigong,EICU,293,385641,China,tertiary hospital
+zigong,EICU Huidong,77,80872,China,tertiary hospital
+zigong,EICU headquarters,220,440822,China,tertiary hospital
+zigong,Emergency department ward (EICU),532,946566,China,tertiary hospital
+zigong,Intensive care unit (ICU),194,436801,China,tertiary hospital
+zigong,Intensive care unit (ICU) ward B,338,1002381,China,tertiary hospital
+zigong,Intensive care unit (ICU) ward a,469,1285376,China,tertiary hospital
+zigong,Neurosurgery severe NICU,219,441629,China,tertiary hospital
+zigong,Respiratory intensive care unit RICU,192,421377,China,tertiary hospital
+zigong,SICU,64,160880,China,tertiary hospital
+zigong,Vascular Surgery ICU,3,15623,China,tertiary hospital
+zigong,general medicine ward(9th floor),1,1714,China,tertiary hospital

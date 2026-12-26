@@ -1,0 +1,48 @@
+site_id,indicator,key,name,dimension,value,ci_low,ci_high,pooled,n_encounters,denominator,assessable,reason,unit,direction,score,scored,stage,floor,target
+mimic-iv,CMP01,core_vital_presence,Core vital signs present,completeness,0.9928081342482012,0.9924637725189723,0.9931087818058756,,72582,,True,,proportion,1,0.9880135570803354,True,2,0.4,1.0
+mimic-iv,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.956461066694991,0.9551495878621883,0.9577774418241277,,72582,,True,,proportion,1,1.0,True,2,0.2,0.9
+mimic-iv,CMP03,demographic_completeness,Demographics recorded,completeness,1.0,1.0,1.0,,72582,,True,,proportion,1,1.0,True,2,0.8,1.0
+mimic-iv,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,72582,,True,,proportion,1,1.0,True,2,0.8,1.0
+mimic-iv,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,0.9997106720674548,0.9995791068963379,0.9998210086220146,,72582,,True,,proportion,1,1.0,True,2,0.5,0.98
+mimic-iv,CMP06,medication_record_presence,Medication record present,completeness,0.999752004629247,0.9996144900735322,0.9998628358767314,,72582,,True,,proportion,1,1.0,True,2,0.5,0.95
+mimic-iv,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9942387001368704,0.993997235946285,0.9944716536465237,,72582,,True,,proportion,1,1.0,True,2,0.4,0.9
+mimic-iv,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9998388257934077,0.9998296283102046,0.99984766789305,0.9998534505072139,72582,33681454.0,True,,proportion,1,0.9983882579340766,True,2,0.9,1.0
+mimic-iv,CNF02,temporal_conformance,Timestamps within encounter,conformance,0.9998274867782805,0.9997984404225896,0.9998513861950473,0.9999329266161628,72582,199632093.0,True,,proportion,1,0.9965497355656097,True,2,0.95,1.0
+mimic-iv,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,72582,199632093.0,True,,proportion,1,1.0,True,2,0.8,1.0
+mimic-iv,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.8353301618351965,0.8346116058893499,0.8360229881852663,0.826849151999298,72056,12580591.0,True,,proportion,1,0.45110053945065504,True,3,0.7,1.0
+mimic-iv,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,1.0,,,,72582,,True,,proportion,1,1.0,True,3,0.8,1.0
+mimic-iv,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.999247440943698,0.9992197026540692,0.9992781903676554,0.9992463888339049,72582,33676518.0,True,,proportion,1,0.9849488188739599,True,2,0.95,1.0
+mimic-iv,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,4.4110123389648704e-07,2.526868018073319e-07,6.686434676348099e-07,5.344970640967097e-07,72582,33676518.0,True,,proportion,-1,0.9999911779753221,True,3,0.05,0.0
+mimic-iv,PLS03,duplicate_records,Duplicate records,plausibility,0.010405402505141999,0.010309826299182857,0.010499240414945911,0.009021861391124346,72582,198554702.0,True,,proportion,-1,0.79189194989716,True,2,0.05,0.0
+mimic-iv,STD01,coded_entry_share,Entries coded,standardisation,0.9176220475078104,0.9168943796258588,0.9183832357895299,0.9038640725626381,72582,25606015.0,True,,proportion,1,0.8352440950156208,True,3,0.5,1.0
+mimic-iv,STD02,standard_terminology_share,Standard terminology used,standardisation,0.21703051678765,0.2162937095711259,0.21784853114744027,0.17157124995826176,72582,25606015.0,True,,proportion,1,0.024329309696642855,True,3,0.2,0.9
+mimic-iv,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9836168016295929,0.983428480963468,0.9838206067635072,0.984221011394553,71820,10402251.0,True,,proportion,1,0.9453893387653095,True,3,0.7,1.0
+mimic-iv,STD04,structured_value_share,Values structured,standardisation,0.993105917373049,0.9930248720427961,0.9931931365858235,0.9924672788748836,72582,200667458.0,True,,proportion,1,1.0,True,3,0.5,0.95
+mimic-iv,STD05,label_synonyms,Local labels per core concept,standardisation,2.0384615384615383,,,,72582,,True,,count,-1,,False,0,4.0,1.0
+mimic-iv,TML01,documentation_latency_median,Median documentation delay,timeliness,18.26184267625442,,,,72582,,True,,minutes,-1,,False,0,120.0,5.0
+mimic-iv,TML02,late_documentation,Documentation entered late,timeliness,0.2506052466069385,0.24978353127863012,0.2514244450364488,0.2490542822550497,72580,183456693.0,True,,proportion,-1,0.5542105630956922,True,4,0.5,0.05
+mimic-iv,TML03,retrospective_documentation,Retrospective documentation,timeliness,0.001441061001087087,0.0014189209807605294,0.0014637247153889425,0.00174083046400493,72580,183456693.0,True,,proportion,-1,0.9855893899891291,True,4,0.1,0.0
+mimic-iv,TML04,predated_documentation,Documentation entered before event,timeliness,0.054044279061024866,0.053630435156004366,0.05445682452996026,0.059954498362182945,72580,183456693.0,True,,proportion,-1,0.45955720938975136,True,4,0.1,0.0
+mimic-iv,TML05,lab_latency_median,Median laboratory result delay,timeliness,47.85606307083429,,,,72582,,True,,minutes,-1,,False,0,240.0,30.0
+mimic-iv,TML06,slow_lab_results,Slow laboratory results,timeliness,0.09078008225965753,0.08988058961205238,0.09176051508226968,0.08263431577941709,71402,11723120.0,True,,proportion,-1,1.0,True,4,0.6,0.1
+mimic-iv,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+mimic-iv,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,0.7861801711235831,0.7854580828103753,0.7868526309357565,,72582,,True,,proportion,1,0.7479694940362818,True,4,0.3,0.95
+mimic-iv,CNT02,longest_vital_gap,Longest vital sign gap,continuity,1.1566641867129592,1.1453919945899502,1.1692428282744998,,72582,,True,,hours,-1,0.9776194018981487,True,4,8.0,1.0
+mimic-iv,CNT03,vital_density,Vital sign observations per hour,continuity,4.96957891047118,4.957738814825336,4.9815662535391425,,72582,,True,,per hour,1,,False,0,1.0,12.0
+mimic-iv,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9127492583100904,0.9111776677127261,0.9142611234221798,,72582,,True,,proportion,1,0.8545820971834839,True,4,0.4,1.0
+mimic-iv,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,60541534.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+mimic-iv,AUT02,digit_heaping,Terminal digit preference,automation,0.036752086436122794,0.036467982077882745,0.037052924322655646,,72536,,True,,index,-1,1.0,True,4,0.5,0.05
+mimic-iv,AUT03,on_the_hour,Vital signs timed on the hour,automation,0.7749475100403028,0.7739348668960406,0.7758981500189485,,72537,,True,,proportion,-1,,False,0,0.8,0.1
+mimic-iv,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+mimic-iv,AUT05,barcode_verification,Administrations verified by scanning,automation,0.9339732751102179,0.9327547763854152,0.9350875195388507,0.9483423302907433,34259,2094597.0,True,,proportion,1,0.9041109898129539,True,4,0.5,0.98
+mimic-iv,AUT06,order_linked_administration,Administrations linked to orders,automation,1.0,1.0,1.0,1.0,72407,7440751.0,True,,proportion,1,1.0,True,4,0.5,0.98
+mimic-iv,AUT07,administration_status,Administration status documented,automation,0.9957801936776246,0.995688136378049,0.9958726780991192,0.9939519545809288,72407,7440751.0,True,,proportion,1,0.9859339789254153,True,4,0.7,1.0
+mimic-iv,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.9451103579399851,0.9435141331798992,0.9467406249642735,,72582,,True,,proportion,1,1.0,True,5,0.2,0.9
+mimic-iv,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.9988515302376509,0.9988374086603458,0.9988661706629643,0.9990628110080477,72582,199632093.0,True,,proportion,1,0.9977030604753019,True,5,0.5,1.0
+mimic-iv,AIR03,feature_availability,Model features available,ai_readiness,0.9716056781754605,0.9708657322488322,0.9723753809827488,,72582,,True,,proportion,1,,False,0,0.4,1.0
+mimic-iv,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+mimic-iv,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.0032512468570105035,0.001857446744264945,0.004784176122533519,,72582,,True,,absolute difference,-1,0.967487531429895,True,5,0.1,0.0
+mimic-iv,EQT02,group_completeness_gap,Completeness gap across population groups,equity,0.004811316653432263,0.0,0.026018873968456868,,72582,,True,,absolute difference,-1,0.9679245556437849,True,5,0.15,0.0
+mimic-iv,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,0.8290376258260111,,,,72582,,True,,ratio,1,,False,0,0.5,1.0
+mimic-iv,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,1038.932447243563,1036.0128373161524,1041.9517430114827,,72582,,True,,per patient-day,-1,,False,0,2000.0,200.0
+mimic-iv,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,7.760215361841312,7.727560748994385,7.791474794233358,,72582,,True,,per patient-day,-1,,False,0,30.0,5.0

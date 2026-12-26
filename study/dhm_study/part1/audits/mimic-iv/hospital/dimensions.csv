@@ -1,0 +1,10 @@
+site_id,dimension,score,n_indicators,n_assessable
+mimic-iv,completeness,0.9982876510114764,7,7
+mimic-iv,conformance,0.8892077065900683,5,5
+mimic-iv,plausibility,0.9256106489154807,3,3
+mimic-iv,standardisation,0.7012406858693933,4,4
+mimic-iv,timeliness,0.7498392906186431,4,4
+mimic-iv,continuity,0.8600569977059713,3,3
+mimic-iv,automation,0.9725112421845923,5,4
+mimic-iv,ai_readiness,0.9988515302376509,2,2
+mimic-iv,equity,0.9677060435368399,2,2

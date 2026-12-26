@@ -1,0 +1,209 @@
+site_id,n_encounters,n_events,bed_size,teaching,region,country
+102,30,87480,,non-teaching,,United States
+108,341,627671,250 - 499,non-teaching,Midwest,United States
+110,1869,5677544,100 - 249,non-teaching,South,United States
+112,356,639199,250 - 499,non-teaching,South,United States
+115,62,92784,<100,non-teaching,South,United States
+120,103,275310,100 - 249,non-teaching,South,United States
+122,2862,12826813,>= 500,non-teaching,South,United States
+123,204,15610,100 - 249,non-teaching,South,United States
+125,233,252563,<100,non-teaching,South,United States
+131,127,430763,<100,non-teaching,South,United States
+133,219,267472,,non-teaching,South,United States
+135,20,42279,<100,non-teaching,South,United States
+136,3,217,<100,non-teaching,South,United States
+138,171,421656,<100,non-teaching,Midwest,United States
+140,536,1243455,100 - 249,teaching,South,United States
+141,1540,6177871,250 - 499,non-teaching,South,United States
+142,1726,6576342,>= 500,non-teaching,South,United States
+143,725,1465884,250 - 499,non-teaching,,United States
+144,787,1738773,100 - 249,non-teaching,South,United States
+146,1425,2728632,250 - 499,non-teaching,West,United States
+148,2464,9619497,250 - 499,non-teaching,West,United States
+151,10,8839,<100,non-teaching,West,United States
+152,1490,5497496,100 - 249,non-teaching,West,United States
+154,1498,4398823,250 - 499,non-teaching,West,United States
+155,745,2476494,100 - 249,non-teaching,West,United States
+156,17,25816,<100,non-teaching,West,United States
+157,1814,5686302,250 - 499,non-teaching,West,United States
+158,457,908989,100 - 249,non-teaching,West,United States
+164,143,275270,<100,non-teaching,West,United States
+165,2578,8397563,>= 500,non-teaching,West,United States
+167,5251,13902438,>= 500,teaching,West,United States
+171,2354,5983153,100 - 249,non-teaching,West,United States
+174,113,298630,<100,non-teaching,West,United States
+175,649,1051487,100 - 249,non-teaching,West,United States
+176,3691,11679701,,non-teaching,,United States
+179,68,50616,250 - 499,non-teaching,West,United States
+180,372,1844833,100 - 249,non-teaching,South,United States
+181,896,4046686,,non-teaching,South,United States
+182,532,1435597,100 - 249,non-teaching,South,United States
+183,2018,7072389,>= 500,non-teaching,South,United States
+184,812,3748401,250 - 499,non-teaching,South,United States
+188,3461,16864361,>= 500,teaching,South,United States
+194,366,1218643,100 - 249,non-teaching,South,United States
+195,1151,6412341,250 - 499,teaching,South,United States
+196,360,786169,<100,non-teaching,South,United States
+197,1751,6358324,,non-teaching,South,United States
+198,619,4186631,>= 500,teaching,South,United States
+199,3738,12932468,>= 500,teaching,Northeast,United States
+200,385,1339752,100 - 249,non-teaching,Northeast,United States
+201,129,181554,100 - 249,non-teaching,,United States
+202,955,2409298,100 - 249,non-teaching,Northeast,United States
+203,119,188938,100 - 249,non-teaching,,United States
+204,149,538453,100 - 249,non-teaching,Northeast,United States
+205,334,236505,<100,non-teaching,Northeast,United States
+206,1011,3505433,250 - 499,non-teaching,Northeast,United States
+207,662,1772994,<100,non-teaching,South,United States
+208,3479,9702128,>= 500,non-teaching,South,United States
+209,120,269536,,non-teaching,,United States
+210,595,1282891,100 - 249,non-teaching,South,United States
+212,14,49401,,teaching,,United States
+215,630,2107514,100 - 249,teaching,South,United States
+217,1225,5075302,250 - 499,non-teaching,South,United States
+220,709,2220590,250 - 499,teaching,South,United States
+224,476,1721465,100 - 249,non-teaching,South,United States
+226,1125,3644367,250 - 499,non-teaching,West,United States
+227,1497,6847953,250 - 499,non-teaching,West,United States
+243,4033,11991627,>= 500,non-teaching,South,United States
+244,1095,2664608,100 - 249,non-teaching,South,United States
+245,583,1214349,100 - 249,non-teaching,South,United States
+246,208,246081,100 - 249,non-teaching,South,United States
+248,1647,5991209,100 - 249,non-teaching,Midwest,United States
+249,350,716454,<100,non-teaching,Midwest,United States
+250,209,344206,100 - 249,non-teaching,Midwest,United States
+251,298,458485,<100,non-teaching,Midwest,United States
+252,3268,11942728,>= 500,teaching,Midwest,United States
+253,452,1421046,100 - 249,non-teaching,Midwest,United States
+254,540,1824817,,non-teaching,Midwest,United States
+256,739,1924574,100 - 249,non-teaching,Midwest,United States
+258,332,689082,<100,non-teaching,Midwest,United States
+259,565,2039305,250 - 499,teaching,Midwest,United States
+262,181,386941,<100,non-teaching,Midwest,United States
+263,64,116926,,non-teaching,,United States
+264,5026,19389456,>= 500,teaching,Midwest,United States
+265,25,28003,,non-teaching,Midwest,United States
+266,217,589193,,non-teaching,Midwest,United States
+267,240,709478,<100,non-teaching,Midwest,United States
+268,561,2152597,,non-teaching,,United States
+269,701,2181663,,non-teaching,,United States
+271,926,2897010,,non-teaching,Midwest,United States
+272,1071,3224536,100 - 249,non-teaching,Midwest,United States
+273,166,824311,100 - 249,non-teaching,Midwest,United States
+275,572,1526084,100 - 249,non-teaching,Midwest,United States
+277,1432,4331568,100 - 249,non-teaching,Midwest,United States
+279,695,1983510,100 - 249,non-teaching,Midwest,United States
+280,1005,2993653,250 - 499,non-teaching,Midwest,United States
+281,2468,6856661,250 - 499,non-teaching,Midwest,United States
+282,887,2677261,100 - 249,non-teaching,Midwest,United States
+283,2054,7874881,250 - 499,non-teaching,Midwest,United States
+300,3504,14987000,>= 500,teaching,Midwest,United States
+301,1012,3588214,100 - 249,non-teaching,South,United States
+303,145,440104,,non-teaching,,United States
+307,1808,5590174,250 - 499,non-teaching,South,United States
+310,1191,4516027,100 - 249,non-teaching,Midwest,United States
+312,596,1733899,100 - 249,non-teaching,South,United States
+318,1218,4086132,250 - 499,non-teaching,South,United States
+323,10,47984,,non-teaching,,United States
+328,452,1523353,<100,non-teaching,Midwest,United States
+331,1926,5807551,,non-teaching,,United States
+336,957,4889697,100 - 249,non-teaching,Midwest,United States
+337,526,2265689,,non-teaching,,United States
+338,4157,20708164,>= 500,non-teaching,Midwest,United States
+342,225,295018,<100,non-teaching,Midwest,United States
+345,1725,8122776,250 - 499,non-teaching,South,United States
+350,58,165437,,non-teaching,,United States
+351,26,38613,,non-teaching,,United States
+352,59,356344,,non-teaching,,United States
+353,677,2407237,100 - 249,non-teaching,Midwest,United States
+355,82,263263,<100,non-teaching,Midwest,United States
+356,63,191313,<100,non-teaching,Midwest,United States
+357,719,1840194,,non-teaching,Midwest,United States
+358,350,836942,100 - 249,non-teaching,Midwest,United States
+360,280,737038,100 - 249,non-teaching,Midwest,United States
+361,11,25966,<100,non-teaching,Midwest,United States
+363,68,196295,<100,non-teaching,Midwest,United States
+364,317,838039,100 - 249,non-teaching,Midwest,United States
+365,1578,5898677,,teaching,Midwest,United States
+381,219,445662,<100,non-teaching,West,United States
+382,1223,3677672,>= 500,non-teaching,,United States
+383,488,1406313,100 - 249,non-teaching,West,United States
+384,956,2976758,250 - 499,non-teaching,West,United States
+385,3,3079,,non-teaching,,United States
+386,504,1387857,100 - 249,non-teaching,West,United States
+387,583,2018854,>= 500,non-teaching,West,United States
+388,974,3703658,100 - 249,non-teaching,West,United States
+389,424,1054627,<100,non-teaching,West,United States
+390,1164,4366644,250 - 499,non-teaching,,United States
+391,958,2212179,250 - 499,non-teaching,,United States
+392,702,2013296,250 - 499,non-teaching,West,United States
+393,122,250370,<100,non-teaching,West,United States
+394,1890,7826369,250 - 499,non-teaching,West,United States
+396,567,2010954,100 - 249,non-teaching,West,United States
+397,444,1161118,100 - 249,non-teaching,,United States
+398,303,573246,<100,non-teaching,West,United States
+399,245,589059,<100,non-teaching,West,United States
+400,1486,7025522,250 - 499,non-teaching,West,United States
+401,39,117954,,non-teaching,,United States
+402,398,1360275,<100,non-teaching,West,United States
+403,1105,4019203,250 - 499,non-teaching,West,United States
+404,403,862512,<100,non-teaching,West,United States
+405,353,929156,100 - 249,non-teaching,West,United States
+407,659,1605686,100 - 249,non-teaching,West,United States
+408,207,465741,<100,non-teaching,West,United States
+409,33,33484,,non-teaching,West,United States
+411,2846,6147043,,non-teaching,West,United States
+412,291,489642,<100,non-teaching,West,United States
+413,2328,6742754,,non-teaching,West,United States
+414,52,450132,,non-teaching,West,United States
+416,1949,5418290,>= 500,teaching,Midwest,United States
+417,1765,4914750,250 - 499,non-teaching,South,United States
+419,484,1789135,250 - 499,non-teaching,Northeast,United States
+420,4413,22653428,>= 500,teaching,Northeast,United States
+421,559,1544347,<100,non-teaching,Northeast,United States
+422,342,1627649,100 - 249,non-teaching,Northeast,United States
+423,211,761821,<100,non-teaching,Northeast,United States
+424,406,1308719,<100,non-teaching,Northeast,United States
+425,286,727451,100 - 249,non-teaching,Northeast,United States
+428,246,1011155,100 - 249,non-teaching,South,United States
+429,304,891197,,non-teaching,South,United States
+433,136,457185,,non-teaching,South,United States
+434,371,1141614,<100,non-teaching,South,United States
+435,1440,5033542,250 - 499,non-teaching,South,United States
+436,295,1036121,100 - 249,non-teaching,South,United States
+437,66,206167,<100,non-teaching,South,United States
+438,192,363203,,non-teaching,South,United States
+439,342,1063013,100 - 249,non-teaching,South,United States
+440,1855,6362881,250 - 499,non-teaching,South,United States
+443,3540,13244827,>= 500,teaching,South,United States
+444,1310,3278205,,non-teaching,Midwest,United States
+445,317,1276484,100 - 249,non-teaching,Midwest,United States
+447,38,127427,,non-teaching,Midwest,United States
+449,2080,9686314,>= 500,teaching,Midwest,United States
+452,853,3853520,,non-teaching,Midwest,United States
+458,3617,14947286,>= 500,non-teaching,South,United States
+459,583,2166094,100 - 249,non-teaching,South,United States
+56,274,883702,<100,non-teaching,Midwest,United States
+58,249,749631,100 - 249,non-teaching,Midwest,United States
+59,666,1311662,<100,non-teaching,Midwest,United States
+60,377,1095550,<100,non-teaching,Midwest,United States
+61,183,502420,<100,non-teaching,Midwest,United States
+63,1496,5057866,100 - 249,non-teaching,Midwest,United States
+66,904,3020267,100 - 249,non-teaching,Midwest,United States
+67,429,1356148,,non-teaching,Midwest,United States
+68,558,1698481,<100,non-teaching,Midwest,United States
+69,549,1495614,<100,non-teaching,Midwest,United States
+71,902,2535058,100 - 249,non-teaching,Midwest,United States
+73,6676,27832359,>= 500,teaching,Midwest,United States
+79,1286,4394736,>= 500,non-teaching,Midwest,United States
+83,55,148020,,non-teaching,,United States
+84,40,353523,<100,non-teaching,Midwest,United States
+85,51,162931,,non-teaching,,United States
+86,11,30374,,non-teaching,Midwest,United States
+90,14,36112,<100,non-teaching,Midwest,United States
+91,15,41576,,non-teaching,Midwest,United States
+92,562,1291333,250 - 499,non-teaching,Midwest,United States
+93,53,132380,,non-teaching,Midwest,United States
+94,7,21878,100 - 249,non-teaching,Midwest,United States
+95,239,377214,100 - 249,non-teaching,Midwest,United States
+96,19,27548,,non-teaching,,United States

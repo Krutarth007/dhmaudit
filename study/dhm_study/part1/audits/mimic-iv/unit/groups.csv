@@ -1,0 +1,10 @@
+site_id,unit_id,n_encounters,n_events,country,setting
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),11516,36987170,United States,academic
+mimic-iv,Coronary Care Unit (CCU),8214,19361928,United States,academic
+mimic-iv,Medical Intensive Care Unit (MICU),15764,40930892,United States,academic
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),12616,29109502,United States,academic
+mimic-iv,Neuro Intermediate,2025,4848460,United States,academic
+mimic-iv,Neuro Stepdown,1001,2138636,United States,academic
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),1756,6939255,United States,academic
+mimic-iv,Surgical Intensive Care Unit (SICU),11079,32835425,United States,academic
+mimic-iv,Trauma SICU (TSICU),8611,27768056,United States,academic

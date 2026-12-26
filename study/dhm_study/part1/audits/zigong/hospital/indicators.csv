@@ -1,0 +1,48 @@
+site_id,indicator,key,name,dimension,value,ci_low,ci_high,pooled,n_encounters,denominator,assessable,reason,unit,direction,score,scored,stage,floor,target
+zigong,CMP01,core_vital_presence,Core vital signs present,completeness,0.8276016411786645,0.8119396758114527,0.8409577862898273,,2681,,True,,proportion,1,0.7126694019644408,True,2,0.4,1.0
+zigong,CMP02,core_lab_presence,Core laboratory tests present,completeness,0.9033942558746768,0.8970060022182172,0.9094443064912902,,2681,,True,,proportion,1,1.0,True,2,0.2,0.9
+zigong,CMP03,demographic_completeness,Demographics recorded,completeness,0.9998135024244685,0.9994255424207722,1.0,,2681,,True,,proportion,1,0.9990675121223427,True,2,0.8,1.0
+zigong,CMP04,outcome_completeness,Outcome recorded,completeness,1.0,1.0,1.0,,2681,,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,CMP05,diagnosis_coding_presence,Classified diagnosis present,completeness,1.0,1.0,1.0,,2681,,True,,proportion,1,1.0,True,2,0.5,0.98
+zigong,CMP06,medication_record_presence,Medication record present,completeness,1.0,1.0,1.0,,2681,,True,,proportion,1,1.0,True,2,0.5,0.95
+zigong,CMP07,domain_breadth,Breadth of documented domains,completeness,0.9421857515852294,0.9359156686576202,0.9477180916677233,,2681,,True,,proportion,1,1.0,True,2,0.4,0.9
+zigong,CNF01,numeric_value_conformance,Numeric values conform,conformance,0.9935861184630576,0.9928678295680933,0.9943889120557761,0.9909480912196738,2671,2369445.0,True,,proportion,1,0.9358611846305755,True,2,0.9,1.0
+zigong,CNF02,temporal_conformance,Timestamps within encounter,conformance,0.9999577661313627,0.9998786874303647,1.0,0.9999860331928156,2681,5727866.0,True,,proportion,1,0.9991553226272534,True,2,0.95,1.0
+zigong,CNF03,timestamp_completeness,Events carry a timestamp,conformance,1.0,1.0,1.0,1.0,2681,5727866.0,True,,proportion,1,1.0,True,2,0.8,1.0
+zigong,CNF04,lab_unit_completeness,Laboratory units recorded,conformance,0.7555651598886753,0.7522994149216654,0.7588012135462636,0.741049107722118,2671,693618.0,True,,proportion,1,0.18521719962891792,True,3,0.7,1.0
+zigong,CNF05,lab_unit_consistency,Laboratory units consistent,conformance,0.999983086108621,,,,2681,,True,,proportion,1,0.9999154305431048,True,3,0.8,1.0
+zigong,PLS01,value_plausibility,Values physiologically plausible,plausibility,0.997178984070302,0.9964907444023124,0.9978341800573851,0.9985971021257694,2671,2347997.0,True,,proportion,1,0.9435796814060406,True,2,0.95,1.0
+zigong,PLS02,unit_ambiguity,Values implausible unless unit differs,plausibility,0.0,0.0,0.0,0.0,2671,2347997.0,True,,proportion,-1,1.0,True,3,0.05,0.0
+zigong,PLS03,duplicate_records,Duplicate records,plausibility,0.0019393239342550014,0.0018031480688630672,0.00210174659374936,0.0015007139144616966,2681,836935.0,True,,proportion,-1,0.9612135213149,True,2,0.05,0.0
+zigong,STD01,coded_entry_share,Entries coded,standardisation,0.6749252497509188,0.6707918753553916,0.6785880786607957,0.6752469645969034,2681,947403.0,True,,proportion,1,0.34985049950183766,True,3,0.5,1.0
+zigong,STD02,standard_terminology_share,Standard terminology used,standardisation,0.04586933003984589,0.04428216538513762,0.04784039159707945,0.03649344576700728,2681,947403.0,True,,proportion,1,0.0,True,3,0.2,0.9
+zigong,STD03,recognised_unit_share,Units in recognised notation,standardisation,0.9901472650663998,0.9899040500768185,0.9903718722055556,0.9907043705800527,2669,514005.0,True,,proportion,1,0.9671575502213328,True,3,0.7,1.0
+zigong,STD04,structured_value_share,Values structured,standardisation,0.9547874674540497,0.9539545228630546,0.9557156268262827,0.9427738060262376,2681,5762501.0,True,,proportion,1,1.0,True,3,0.5,0.95
+zigong,STD05,label_synonyms,Local labels per core concept,standardisation,2.3333333333333335,,,,2681,,True,,count,-1,,False,0,4.0,1.0
+zigong,TML01,documentation_latency_median,Median documentation delay,timeliness,,,,,0,,False,Source has no entry or storage timestamps.,minutes,-1,,False,0,120.0,5.0
+zigong,TML02,late_documentation,Documentation entered late,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.5,0.05
+zigong,TML03,retrospective_documentation,Retrospective documentation,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,TML04,predated_documentation,Documentation entered before event,timeliness,,,,,0,0.0,False,Source has no entry or storage timestamps.,proportion,-1,,True,4,0.1,0.0
+zigong,TML05,lab_latency_median,Median laboratory result delay,timeliness,,,,,0,,False,Source has no result availability timestamps.,minutes,-1,,False,0,240.0,30.0
+zigong,TML06,slow_lab_results,Slow laboratory results,timeliness,,,,,0,0.0,False,Source has no result availability timestamps.,proportion,-1,,True,4,0.6,0.1
+zigong,TML07,post_entry_revision,Entries revised after entry,timeliness,,,,,0,0.0,False,Source has no update timestamps.,proportion,-1,,False,0,0.2,0.0
+zigong,CNT01,vital_hourly_coverage,Hourly vital sign coverage,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,proportion,1,,True,4,0.3,0.95
+zigong,CNT02,longest_vital_gap,Longest vital sign gap,continuity,,,,,0,,False,No vital signs mapped to core concepts and timed to the hour or better.,hours,-1,,True,4,8.0,1.0
+zigong,CNT03,vital_density,Vital sign observations per hour,continuity,6.776138533060789,6.551739181529295,6.99458678964074,,2681,,True,,per hour,1,,False,0,1.0,12.0
+zigong,CNT04,lab_daily_coverage,Daily laboratory coverage,continuity,0.9357826681586473,0.9289938092808129,0.941612671461891,,2681,,True,,proportion,1,0.8929711135977455,True,4,0.4,1.0
+zigong,AUT01,device_capture,Vital signs captured from devices,automation,,,,,0,1982289.0,False,Source does not distinguish device capture from manual documentation.,proportion,1,,True,4,0.0,0.8
+zigong,AUT02,digit_heaping,Terminal digit preference,automation,0.11723626123422405,0.11377284536911145,0.12045992962610778,,2376,,True,,index,-1,0.8505860861461688,True,4,0.5,0.05
+zigong,AUT03,on_the_hour,Vital signs timed on the hour,automation,,,,,0,,False,No clock time available.,proportion,-1,,False,0,0.8,0.1
+zigong,AUT04,redundant_capture,Device values re-documented,workforce,,,,,0,,False,Source has no device stream.,proportion,-1,,False,0,0.8,0.0
+zigong,AUT05,barcode_verification,Administrations verified by scanning,automation,,,,,0,0.0,False,Source does not record point-of-care verification.,proportion,1,,True,4,0.5,0.98
+zigong,AUT06,order_linked_administration,Administrations linked to orders,automation,,,,,0,0.0,False,Source does not record order links.,proportion,1,,True,4,0.5,0.98
+zigong,AUT07,administration_status,Administration status documented,automation,,,,,0,0.0,False,Source does not record administration status.,proportion,1,,True,4,0.7,1.0
+zigong,AIR01,model_ready_encounters,Model-ready encounters,ai_readiness,0.762775083923909,0.745631743926061,0.7786975823414101,,2681,,True,,proportion,1,0.8039644056055842,True,5,0.2,0.9
+zigong,AIR02,fine_time_resolution,Sub-hourly time resolution,ai_readiness,0.29498993283137837,0.2850723545383974,0.3058474831061771,0.14623491541177813,2681,5727866.0,True,,proportion,1,0.0,True,5,0.5,1.0
+zigong,AIR03,feature_availability,Model features available,ai_readiness,0.8718139997513361,0.8633690529191355,0.8789378271173559,,2681,,True,,proportion,1,,False,0,0.4,1.0
+zigong,AIR04,external_risk_score,External severity score available,ai_readiness,,,,,0,,False,No external risk score.,proportion,1,,False,0,0.5,1.0
+zigong,EQT01,sex_completeness_gap,Completeness gap by sex,equity,0.0032735992947876547,0.0,0.01737183357459042,,2681,,True,,absolute difference,-1,0.9672640070521235,True,5,0.1,0.0
+zigong,EQT02,group_completeness_gap,Completeness gap across population groups,equity,,,,,0,,False,Population group not recorded or groups too small.,absolute difference,-1,,True,5,0.15,0.0
+zigong,EQT03,lab_intensity_ratio,Laboratory intensity ratio across groups,equity,,,,,0,,False,Population group not recorded or groups too small.,ratio,1,,False,0,0.5,1.0
+zigong,WRK01,charted_entries_per_day,Staff-documented entries per patient-day,workforce,486.4849841287473,469.11328046713857,503.0918482405572,,2681,,True,,per patient-day,-1,,False,0,2000.0,200.0
+zigong,WRK02,documenters_per_day,Documenting staff per patient-day,workforce,,,,,0,,False,Source has no user identifiers.,per patient-day,-1,,False,0,30.0,5.0

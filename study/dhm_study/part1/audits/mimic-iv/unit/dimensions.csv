@@ -1,0 +1,82 @@
+site_id,unit_id,dimension,score,n_indicators,n_assessable
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),completeness,0.9934501066838648,7,7
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),conformance,0.883712385239537,5,5
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),plausibility,0.9439406714947475,3,3
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),standardisation,0.7025425947884862,4,4
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),timeliness,0.7982788883573537,4,4
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),continuity,0.8214151914107263,3,3
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),automation,0.9798847080327217,5,4
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),ai_readiness,0.9986009889046106,2,2
+mimic-iv,Cardiac Vascular Intensive Care Unit (CVICU),equity,0.946036794170753,2,2
+mimic-iv,Coronary Care Unit (CCU),completeness,0.9983419713149451,7,7
+mimic-iv,Coronary Care Unit (CCU),conformance,0.9045164611496765,5,5
+mimic-iv,Coronary Care Unit (CCU),plausibility,0.9341883597297445,3,3
+mimic-iv,Coronary Care Unit (CCU),standardisation,0.713115960954119,4,4
+mimic-iv,Coronary Care Unit (CCU),timeliness,0.784508008864579,4,4
+mimic-iv,Coronary Care Unit (CCU),continuity,0.8656219433119475,3,3
+mimic-iv,Coronary Care Unit (CCU),automation,0.9698657330958309,5,4
+mimic-iv,Coronary Care Unit (CCU),ai_readiness,0.9981499771927648,2,2
+mimic-iv,Coronary Care Unit (CCU),equity,0.9796358780589922,2,2
+mimic-iv,Medical Intensive Care Unit (MICU),completeness,0.9993324150264006,7,7
+mimic-iv,Medical Intensive Care Unit (MICU),conformance,0.8886266486268172,5,5
+mimic-iv,Medical Intensive Care Unit (MICU),plausibility,0.9402006049393178,3,3
+mimic-iv,Medical Intensive Care Unit (MICU),standardisation,0.7104473375733092,4,4
+mimic-iv,Medical Intensive Care Unit (MICU),timeliness,0.7652912224637992,4,4
+mimic-iv,Medical Intensive Care Unit (MICU),continuity,0.8727086351152672,3,3
+mimic-iv,Medical Intensive Care Unit (MICU),automation,0.9690850982203814,5,4
+mimic-iv,Medical Intensive Care Unit (MICU),ai_readiness,0.9990396884874014,2,2
+mimic-iv,Medical Intensive Care Unit (MICU),equity,0.9654278705170324,2,2
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),completeness,0.9996112268623365,7,7
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),conformance,0.8888759735385199,5,5
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),plausibility,0.9348061277440151,3,3
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),standardisation,0.7055366373324773,4,4
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),timeliness,0.726840254887359,4,4
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),continuity,0.8560680835314584,3,3
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),automation,0.9693378937210828,5,4
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),ai_readiness,0.9990502489641603,2,2
+mimic-iv,Medical/Surgical Intensive Care Unit (MICU/SICU),equity,0.970185079813962,2,2
+mimic-iv,Neuro Intermediate,completeness,0.9986125808348029,7,7
+mimic-iv,Neuro Intermediate,conformance,0.8369481039495813,5,5
+mimic-iv,Neuro Intermediate,plausibility,0.6947565680555566,3,3
+mimic-iv,Neuro Intermediate,standardisation,0.6018074297663019,4,4
+mimic-iv,Neuro Intermediate,timeliness,0.6921683456815859,4,4
+mimic-iv,Neuro Intermediate,continuity,0.7540726246629532,3,3
+mimic-iv,Neuro Intermediate,automation,0.9725179896816576,5,4
+mimic-iv,Neuro Intermediate,ai_readiness,0.9959718070287462,2,2
+mimic-iv,Neuro Intermediate,equity,0.8222409222962821,2,2
+mimic-iv,Neuro Stepdown,completeness,0.9992864278578564,7,7
+mimic-iv,Neuro Stepdown,conformance,0.8367502354747998,5,5
+mimic-iv,Neuro Stepdown,plausibility,0.6882043349601883,3,3
+mimic-iv,Neuro Stepdown,standardisation,0.61279436742035,4,4
+mimic-iv,Neuro Stepdown,timeliness,0.67108060685266,4,4
+mimic-iv,Neuro Stepdown,continuity,0.7544260688254057,3,3
+mimic-iv,Neuro Stepdown,automation,0.9664402932200462,5,4
+mimic-iv,Neuro Stepdown,ai_readiness,0.9922179788195721,2,2
+mimic-iv,Neuro Stepdown,equity,0.8302178572592243,2,2
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),completeness,0.9996474671873304,7,7
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),conformance,0.8427814884189022,5,5
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),plausibility,0.8244224322439155,3,3
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),standardisation,0.6325725055574152,4,4
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),timeliness,0.6735860299875827,4,4
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),continuity,0.8884134469313959,3,3
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),automation,0.9756651017375126,5,4
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),ai_readiness,0.9993280158549579,2,2
+mimic-iv,Neuro Surgical Intensive Care Unit (Neuro SICU),equity,0.8871014245280682,2,2
+mimic-iv,Surgical Intensive Care Unit (SICU),completeness,0.9990587082382368,7,7
+mimic-iv,Surgical Intensive Care Unit (SICU),conformance,0.9011416498136576,5,5
+mimic-iv,Surgical Intensive Care Unit (SICU),plausibility,0.9468668181103967,3,3
+mimic-iv,Surgical Intensive Care Unit (SICU),standardisation,0.7153982021577363,4,4
+mimic-iv,Surgical Intensive Care Unit (SICU),timeliness,0.7184640179498891,4,4
+mimic-iv,Surgical Intensive Care Unit (SICU),continuity,0.8743894023444089,3,3
+mimic-iv,Surgical Intensive Care Unit (SICU),automation,0.971171108731072,5,4
+mimic-iv,Surgical Intensive Care Unit (SICU),ai_readiness,0.9989635062350601,2,2
+mimic-iv,Surgical Intensive Care Unit (SICU),equity,0.9335141649709784,2,2
+mimic-iv,Trauma SICU (TSICU),completeness,0.9993916972200566,7,7
+mimic-iv,Trauma SICU (TSICU),conformance,0.8961063442500692,5,5
+mimic-iv,Trauma SICU (TSICU),plausibility,0.9279054531967845,3,3
+mimic-iv,Trauma SICU (TSICU),standardisation,0.7087396807441504,4,4
+mimic-iv,Trauma SICU (TSICU),timeliness,0.7025495726946404,4,4
+mimic-iv,Trauma SICU (TSICU),continuity,0.8753189622943851,3,3
+mimic-iv,Trauma SICU (TSICU),automation,0.9722368778110272,5,4
+mimic-iv,Trauma SICU (TSICU),ai_readiness,0.9988180636705444,2,2
+mimic-iv,Trauma SICU (TSICU),equity,0.9316700682394603,2,2

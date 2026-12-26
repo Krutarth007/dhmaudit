@@ -1,0 +1,8 @@
+site_id,profile,profile_title,score,score_equal_weights,assessable_weight,verdict,failed_gates
+mimic-iv,general,General digital data maturity,0.8946627956510157,0.8946627956510157,0.9714285714285714,ready,
+mimic-iv,ai_risk_prediction,Clinical risk prediction models,0.9720871673745726,0.9600620099222662,1.0,ready,
+mimic-iv,early_warning,Continuous deterioration monitoring,0.8817337288706233,0.9147337801127176,0.8823529411764706,ready,
+mimic-iv,medication_safety,Medication safety and pharmacovigilance,0.8641417782212607,0.7879786170682906,1.0,ready,
+mimic-iv,interoperability_exchange,Data exchange and interoperability,0.7207836482461125,0.8252145779312927,1.0,not ready,STD02<0.3
+mimic-iv,quality_registry,Quality reporting and research registries,0.9077533990571354,0.8755774697257337,1.0,ready,
+mimic-iv,essential_foundations,Essential digital foundations,0.9940053231219442,0.9943876876886292,1.0,ready,
