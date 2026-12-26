@@ -1,0 +1,208 @@
+node,site_id,n_encounters,n_events,country,setting,bed_size,teaching,region
+MIMIC-IV,mimic-iv,72582,200919324,United States,academic,,,
+eICU-CRD,102,30,87480,United States,,,non-teaching,
+eICU-CRD,108,341,627671,United States,,250 - 499,non-teaching,Midwest
+eICU-CRD,110,1869,5677544,United States,,100 - 249,non-teaching,South
+eICU-CRD,112,356,639199,United States,,250 - 499,non-teaching,South
+eICU-CRD,115,62,92784,United States,,<100,non-teaching,South
+eICU-CRD,120,103,275310,United States,,100 - 249,non-teaching,South
+eICU-CRD,122,2862,12826813,United States,,>= 500,non-teaching,South
+eICU-CRD,123,204,15610,United States,,100 - 249,non-teaching,South
+eICU-CRD,125,233,252563,United States,,<100,non-teaching,South
+eICU-CRD,131,127,430763,United States,,<100,non-teaching,South
+eICU-CRD,133,219,267472,United States,,,non-teaching,South
+eICU-CRD,135,20,42279,United States,,<100,non-teaching,South
+eICU-CRD,138,171,421656,United States,,<100,non-teaching,Midwest
+eICU-CRD,140,536,1243455,United States,,100 - 249,teaching,South
+eICU-CRD,141,1540,6177871,United States,,250 - 499,non-teaching,South
+eICU-CRD,142,1726,6576342,United States,,>= 500,non-teaching,South
+eICU-CRD,143,725,1465884,United States,,250 - 499,non-teaching,
+eICU-CRD,144,787,1738773,United States,,100 - 249,non-teaching,South
+eICU-CRD,146,1425,2728632,United States,,250 - 499,non-teaching,West
+eICU-CRD,148,2464,9619497,United States,,250 - 499,non-teaching,West
+eICU-CRD,151,10,8839,United States,,<100,non-teaching,West
+eICU-CRD,152,1490,5497496,United States,,100 - 249,non-teaching,West
+eICU-CRD,154,1498,4398823,United States,,250 - 499,non-teaching,West
+eICU-CRD,155,745,2476494,United States,,100 - 249,non-teaching,West
+eICU-CRD,156,17,25816,United States,,<100,non-teaching,West
+eICU-CRD,157,1814,5686302,United States,,250 - 499,non-teaching,West
+eICU-CRD,158,457,908989,United States,,100 - 249,non-teaching,West
+eICU-CRD,164,143,275270,United States,,<100,non-teaching,West
+eICU-CRD,165,2578,8397563,United States,,>= 500,non-teaching,West
+eICU-CRD,167,5251,13902438,United States,,>= 500,teaching,West
+eICU-CRD,171,2354,5983153,United States,,100 - 249,non-teaching,West
+eICU-CRD,174,113,298630,United States,,<100,non-teaching,West
+eICU-CRD,175,649,1051487,United States,,100 - 249,non-teaching,West
+eICU-CRD,176,3691,11679701,United States,,,non-teaching,
+eICU-CRD,179,68,50616,United States,,250 - 499,non-teaching,West
+eICU-CRD,180,372,1844833,United States,,100 - 249,non-teaching,South
+eICU-CRD,181,896,4046686,United States,,,non-teaching,South
+eICU-CRD,182,532,1435597,United States,,100 - 249,non-teaching,South
+eICU-CRD,183,2018,7072389,United States,,>= 500,non-teaching,South
+eICU-CRD,184,812,3748401,United States,,250 - 499,non-teaching,South
+eICU-CRD,188,3461,16864361,United States,,>= 500,teaching,South
+eICU-CRD,194,366,1218643,United States,,100 - 249,non-teaching,South
+eICU-CRD,195,1151,6412341,United States,,250 - 499,teaching,South
+eICU-CRD,196,360,786169,United States,,<100,non-teaching,South
+eICU-CRD,197,1751,6358324,United States,,,non-teaching,South
+eICU-CRD,198,619,4186631,United States,,>= 500,teaching,South
+eICU-CRD,199,3738,12932468,United States,,>= 500,teaching,Northeast
+eICU-CRD,200,385,1339752,United States,,100 - 249,non-teaching,Northeast
+eICU-CRD,201,129,181554,United States,,100 - 249,non-teaching,
+eICU-CRD,202,955,2409298,United States,,100 - 249,non-teaching,Northeast
+eICU-CRD,203,119,188938,United States,,100 - 249,non-teaching,
+eICU-CRD,204,149,538453,United States,,100 - 249,non-teaching,Northeast
+eICU-CRD,205,334,236505,United States,,<100,non-teaching,Northeast
+eICU-CRD,206,1011,3505433,United States,,250 - 499,non-teaching,Northeast
+eICU-CRD,207,662,1772994,United States,,<100,non-teaching,South
+eICU-CRD,208,3479,9702128,United States,,>= 500,non-teaching,South
+eICU-CRD,209,120,269536,United States,,,non-teaching,
+eICU-CRD,210,595,1282891,United States,,100 - 249,non-teaching,South
+eICU-CRD,212,14,49401,United States,,,teaching,
+eICU-CRD,215,630,2107514,United States,,100 - 249,teaching,South
+eICU-CRD,217,1225,5075302,United States,,250 - 499,non-teaching,South
+eICU-CRD,220,709,2220590,United States,,250 - 499,teaching,South
+eICU-CRD,224,476,1721465,United States,,100 - 249,non-teaching,South
+eICU-CRD,226,1125,3644367,United States,,250 - 499,non-teaching,West
+eICU-CRD,227,1497,6847953,United States,,250 - 499,non-teaching,West
+eICU-CRD,243,4033,11991627,United States,,>= 500,non-teaching,South
+eICU-CRD,244,1095,2664608,United States,,100 - 249,non-teaching,South
+eICU-CRD,245,583,1214349,United States,,100 - 249,non-teaching,South
+eICU-CRD,246,208,246081,United States,,100 - 249,non-teaching,South
+eICU-CRD,248,1647,5991209,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,249,350,716454,United States,,<100,non-teaching,Midwest
+eICU-CRD,250,209,344206,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,251,298,458485,United States,,<100,non-teaching,Midwest
+eICU-CRD,252,3268,11942728,United States,,>= 500,teaching,Midwest
+eICU-CRD,253,452,1421046,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,254,540,1824817,United States,,,non-teaching,Midwest
+eICU-CRD,256,739,1924574,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,258,332,689082,United States,,<100,non-teaching,Midwest
+eICU-CRD,259,565,2039305,United States,,250 - 499,teaching,Midwest
+eICU-CRD,262,181,386941,United States,,<100,non-teaching,Midwest
+eICU-CRD,263,64,116926,United States,,,non-teaching,
+eICU-CRD,264,5026,19389456,United States,,>= 500,teaching,Midwest
+eICU-CRD,265,25,28003,United States,,,non-teaching,Midwest
+eICU-CRD,266,217,589193,United States,,,non-teaching,Midwest
+eICU-CRD,267,240,709478,United States,,<100,non-teaching,Midwest
+eICU-CRD,268,561,2152597,United States,,,non-teaching,
+eICU-CRD,269,701,2181663,United States,,,non-teaching,
+eICU-CRD,271,926,2897010,United States,,,non-teaching,Midwest
+eICU-CRD,272,1071,3224536,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,273,166,824311,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,275,572,1526084,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,277,1432,4331568,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,279,695,1983510,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,280,1005,2993653,United States,,250 - 499,non-teaching,Midwest
+eICU-CRD,281,2468,6856661,United States,,250 - 499,non-teaching,Midwest
+eICU-CRD,282,887,2677261,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,283,2054,7874881,United States,,250 - 499,non-teaching,Midwest
+eICU-CRD,300,3504,14987000,United States,,>= 500,teaching,Midwest
+eICU-CRD,301,1012,3588214,United States,,100 - 249,non-teaching,South
+eICU-CRD,303,145,440104,United States,,,non-teaching,
+eICU-CRD,307,1808,5590174,United States,,250 - 499,non-teaching,South
+eICU-CRD,310,1191,4516027,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,312,596,1733899,United States,,100 - 249,non-teaching,South
+eICU-CRD,318,1218,4086132,United States,,250 - 499,non-teaching,South
+eICU-CRD,323,10,47984,United States,,,non-teaching,
+eICU-CRD,328,452,1523353,United States,,<100,non-teaching,Midwest
+eICU-CRD,331,1926,5807551,United States,,,non-teaching,
+eICU-CRD,336,957,4889697,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,337,526,2265689,United States,,,non-teaching,
+eICU-CRD,338,4157,20708164,United States,,>= 500,non-teaching,Midwest
+eICU-CRD,342,225,295018,United States,,<100,non-teaching,Midwest
+eICU-CRD,345,1725,8122776,United States,,250 - 499,non-teaching,South
+eICU-CRD,350,58,165437,United States,,,non-teaching,
+eICU-CRD,351,26,38613,United States,,,non-teaching,
+eICU-CRD,352,59,356344,United States,,,non-teaching,
+eICU-CRD,353,677,2407237,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,355,82,263263,United States,,<100,non-teaching,Midwest
+eICU-CRD,356,63,191313,United States,,<100,non-teaching,Midwest
+eICU-CRD,357,719,1840194,United States,,,non-teaching,Midwest
+eICU-CRD,358,350,836942,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,360,280,737038,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,361,11,25966,United States,,<100,non-teaching,Midwest
+eICU-CRD,363,68,196295,United States,,<100,non-teaching,Midwest
+eICU-CRD,364,317,838039,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,365,1578,5898677,United States,,,teaching,Midwest
+eICU-CRD,381,219,445662,United States,,<100,non-teaching,West
+eICU-CRD,382,1223,3677672,United States,,>= 500,non-teaching,
+eICU-CRD,383,488,1406313,United States,,100 - 249,non-teaching,West
+eICU-CRD,384,956,2976758,United States,,250 - 499,non-teaching,West
+eICU-CRD,386,504,1387857,United States,,100 - 249,non-teaching,West
+eICU-CRD,387,583,2018854,United States,,>= 500,non-teaching,West
+eICU-CRD,388,974,3703658,United States,,100 - 249,non-teaching,West
+eICU-CRD,389,424,1054627,United States,,<100,non-teaching,West
+eICU-CRD,390,1164,4366644,United States,,250 - 499,non-teaching,
+eICU-CRD,391,958,2212179,United States,,250 - 499,non-teaching,
+eICU-CRD,392,702,2013296,United States,,250 - 499,non-teaching,West
+eICU-CRD,393,122,250370,United States,,<100,non-teaching,West
+eICU-CRD,394,1890,7826369,United States,,250 - 499,non-teaching,West
+eICU-CRD,396,567,2010954,United States,,100 - 249,non-teaching,West
+eICU-CRD,397,444,1161118,United States,,100 - 249,non-teaching,
+eICU-CRD,398,303,573246,United States,,<100,non-teaching,West
+eICU-CRD,399,245,589059,United States,,<100,non-teaching,West
+eICU-CRD,400,1486,7025522,United States,,250 - 499,non-teaching,West
+eICU-CRD,401,39,117954,United States,,,non-teaching,
+eICU-CRD,402,398,1360275,United States,,<100,non-teaching,West
+eICU-CRD,403,1105,4019203,United States,,250 - 499,non-teaching,West
+eICU-CRD,404,403,862512,United States,,<100,non-teaching,West
+eICU-CRD,405,353,929156,United States,,100 - 249,non-teaching,West
+eICU-CRD,407,659,1605686,United States,,100 - 249,non-teaching,West
+eICU-CRD,408,207,465741,United States,,<100,non-teaching,West
+eICU-CRD,409,33,33484,United States,,,non-teaching,West
+eICU-CRD,411,2846,6147043,United States,,,non-teaching,West
+eICU-CRD,412,291,489642,United States,,<100,non-teaching,West
+eICU-CRD,413,2328,6742754,United States,,,non-teaching,West
+eICU-CRD,414,52,450132,United States,,,non-teaching,West
+eICU-CRD,416,1949,5418290,United States,,>= 500,teaching,Midwest
+eICU-CRD,417,1765,4914750,United States,,250 - 499,non-teaching,South
+eICU-CRD,419,484,1789135,United States,,250 - 499,non-teaching,Northeast
+eICU-CRD,420,4413,22653428,United States,,>= 500,teaching,Northeast
+eICU-CRD,421,559,1544347,United States,,<100,non-teaching,Northeast
+eICU-CRD,422,342,1627649,United States,,100 - 249,non-teaching,Northeast
+eICU-CRD,423,211,761821,United States,,<100,non-teaching,Northeast
+eICU-CRD,424,406,1308719,United States,,<100,non-teaching,Northeast
+eICU-CRD,425,286,727451,United States,,100 - 249,non-teaching,Northeast
+eICU-CRD,428,246,1011155,United States,,100 - 249,non-teaching,South
+eICU-CRD,429,304,891197,United States,,,non-teaching,South
+eICU-CRD,433,136,457185,United States,,,non-teaching,South
+eICU-CRD,434,371,1141614,United States,,<100,non-teaching,South
+eICU-CRD,435,1440,5033542,United States,,250 - 499,non-teaching,South
+eICU-CRD,436,295,1036121,United States,,100 - 249,non-teaching,South
+eICU-CRD,437,66,206167,United States,,<100,non-teaching,South
+eICU-CRD,438,192,363203,United States,,,non-teaching,South
+eICU-CRD,439,342,1063013,United States,,100 - 249,non-teaching,South
+eICU-CRD,440,1855,6362881,United States,,250 - 499,non-teaching,South
+eICU-CRD,443,3540,13244827,United States,,>= 500,teaching,South
+eICU-CRD,444,1310,3278205,United States,,,non-teaching,Midwest
+eICU-CRD,445,317,1276484,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,447,38,127427,United States,,,non-teaching,Midwest
+eICU-CRD,449,2080,9686314,United States,,>= 500,teaching,Midwest
+eICU-CRD,452,853,3853520,United States,,,non-teaching,Midwest
+eICU-CRD,458,3617,14947286,United States,,>= 500,non-teaching,South
+eICU-CRD,459,583,2166094,United States,,100 - 249,non-teaching,South
+eICU-CRD,56,274,883702,United States,,<100,non-teaching,Midwest
+eICU-CRD,58,249,749631,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,59,666,1311662,United States,,<100,non-teaching,Midwest
+eICU-CRD,60,377,1095550,United States,,<100,non-teaching,Midwest
+eICU-CRD,61,183,502420,United States,,<100,non-teaching,Midwest
+eICU-CRD,63,1496,5057866,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,66,904,3020267,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,67,429,1356148,United States,,,non-teaching,Midwest
+eICU-CRD,68,558,1698481,United States,,<100,non-teaching,Midwest
+eICU-CRD,69,549,1495614,United States,,<100,non-teaching,Midwest
+eICU-CRD,71,902,2535058,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,73,6676,27832359,United States,,>= 500,teaching,Midwest
+eICU-CRD,79,1286,4394736,United States,,>= 500,non-teaching,Midwest
+eICU-CRD,83,55,148020,United States,,,non-teaching,
+eICU-CRD,84,40,353523,United States,,<100,non-teaching,Midwest
+eICU-CRD,85,51,162931,United States,,,non-teaching,
+eICU-CRD,86,11,30374,United States,,,non-teaching,Midwest
+eICU-CRD,90,14,36112,United States,,<100,non-teaching,Midwest
+eICU-CRD,91,15,41576,United States,,,non-teaching,Midwest
+eICU-CRD,92,562,1291333,United States,,250 - 499,non-teaching,Midwest
+eICU-CRD,93,53,132380,United States,,,non-teaching,Midwest
+eICU-CRD,95,239,377214,United States,,100 - 249,non-teaching,Midwest
+eICU-CRD,96,19,27548,United States,,,non-teaching,
+Zigong,zigong,2681,5762501,China,tertiary hospital,,,

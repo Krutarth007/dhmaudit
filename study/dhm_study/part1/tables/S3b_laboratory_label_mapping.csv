@@ -1,0 +1,42 @@
+database,concept,category,label,rows,outside_range,unit,median
+Zigong,bicarbonate,Blood gas analysis combination,Measured bicarbonate (hco3act),13820,7.23589001447178e-05,mmol/L,24.6
+Zigong,bicarbonate,Blood gas analysis in emergency department,HCO3 - measured bicarbonate (HCO3 -),2558,0.00039093041438623924,mmol/L,24.9
+Zigong,bicarbonate,EICU blood gas analysis,HCO3 - measured bicarbonate (HCO3 -),3359,0.0,mmol/L,24.7
+Zigong,bilirubin,Biochemical 1,Total bilirubin (TBIL),341,0.0,umol/L,8.7
+Zigong,bilirubin,Biochemistry 2,Total bilirubin (TBIL),1926,0.0,umol/L,11.7
+Zigong,bilirubin,Liver function 1,Total bilirubin (TBIL),5308,0.00037678975131876413,umol/L,13.7
+Zigong,bilirubin,Liver function 2,Total bilirubin (TBIL),5139,0.0,umol/L,15.0
+Zigong,bilirubin,Liver function 3,Total bilirubin (TBIL),6,0.0,umol/L,392.54999999999995
+Zigong,bun,Biochemical 1,Urea (urea),349,0.0,mmol/L,4.29
+Zigong,bun,Biochemistry 2,Urea (urea),1948,0.0,mmol/L,5.1
+Zigong,bun,Renal function (hospitalized),Urea (urea),14237,0.0,mmol/L,7.7
+Zigong,bun,Renal function (outpatient),Urea (urea),52,0.0,mmol/L,6.51
+Zigong,chloride,Blood gas analysis combination,Chloride ion (Cl -),8738,0.00022888532845044633,mmol/L,103.0
+Zigong,creatinine,Biochemical 1,Creatinine (enzymatic method) (CRE),344,0.0,umol/L,44.8
+Zigong,creatinine,Biochemistry 2,Creatinine (enzymatic method) (CRE),1930,0.0,umol/L,51.2
+Zigong,creatinine,Renal function (hospitalized),Creatinine (enzymatic method) (CRE),14176,0.00014108352144469525,umol/L,71.0
+Zigong,creatinine,Renal function (outpatient),Creatinine (enzymatic method) (CRE),52,0.0,umol/L,88.15
+Zigong,glucose,Biochemical 1,Glucose (Glu),347,0.0,mmol/L,5.73
+Zigong,glucose,Biochemistry 2,Glucose (Glu),1951,0.0,mmol/L,5.97
+Zigong,glucose,Blood gas analysis combination,Glucose (Glu),12897,0.0,mmol/L,8.1
+Zigong,glucose,blood sugar,Glucose (Glu),866,0.0,mmol/L,7.48
+Zigong,haemoglobin,Blood analysis (five categories),Hemoglobin (Hgb),13346,7.49288176232579e-05,g/L,99.0
+Zigong,haemoglobin,Blood analysis + CRP,Hemoglobin (Hgb),1676,0.0,g/L,96.0
+Zigong,haemoglobin,Blood gas analysis combination,Total hemoglobin (THB),11818,0.0,g/L,105.0
+Zigong,lactate,Blood gas analysis combination,Lactic acid (LAC),10178,0.0,mmol/L,1.8
+Zigong,paco2,Blood gas analysis combination,Carbon dioxide partial pressure (PCO2),10343,0.0,mmHg,39.0
+Zigong,paco2,Blood gas analysis in emergency department,Arterial partial pressure of carbon dioxide (PCO2),2699,0.0,mmHg,40.1
+Zigong,paco2,EICU blood gas analysis,Arterial partial pressure of carbon dioxide (PCO2),3494,0.0,mmHg,38.6
+Zigong,pao2,Blood gas analysis combination,Oxygen partial pressure (PO2),13180,0.0,mmHg,110.0
+Zigong,pao2,Blood gas analysis in emergency department,Arterial oxygen partial pressure (PO2),2749,0.0,mmHg,93.0
+Zigong,pao2,EICU blood gas analysis,Arterial oxygen partial pressure (PO2),3619,0.0,mmHg,98.6
+Zigong,platelets,Blood analysis (five categories),Platelet (PLT),14979,0.0,10^9/L,164.0
+Zigong,platelets,Blood analysis + CRP,Platelet (PLT),1776,0.0,10^9/L,173.5
+Zigong,potassium,Blood gas analysis combination,Potassium ion (K +),14053,0.0,mmol/L,3.79
+Zigong,potassium,Electrolyte 1,Potassium (k),4673,0.0,mmol/L,3.9
+Zigong,potassium,Electrolyte 2,Potassium (k),11451,0.0,mmol/L,3.91
+Zigong,sodium,Blood gas analysis combination,Sodium ion (Na +),13823,7.234319612240469e-05,mmol/L,135.8
+Zigong,sodium,Electrolyte 1,Sodium (NA),4623,0.00021630975556997622,mmol/L,138.6
+Zigong,sodium,Electrolyte 2,Sodium (NA),11266,8.876264867743653e-05,mmol/L,138.1
+Zigong,wbc,Blood analysis (five categories),White blood cell (WBC),15455,0.0,10^9/L,10.09
+Zigong,wbc,Blood analysis + CRP,White blood cell (WBC),1807,0.0,10^9/L,9.23

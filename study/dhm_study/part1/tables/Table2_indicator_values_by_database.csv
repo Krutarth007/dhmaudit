@@ -1,0 +1,36 @@
+ID,Indicator,Dimension,Stage,MIMIC-IV,eICU-CRD,Zigong
+CMP01,Core vital signs present,completeness,2,99.3% (99.2% to 99.3%),99.3% (97.9% to 99.7%); 188/188 hosp.,82.8% (81.2% to 84.1%)
+CMP02,Core laboratory tests present,completeness,2,95.6% (95.5% to 95.8%),85.0% (77.0% to 89.6%); 188/188 hosp.,90.3% (89.7% to 90.9%)
+CMP03,Demographics recorded,completeness,2,100.0% (100.0% to 100.0%),100.0% (100.0% to 100.0%); 188/188 hosp.,100.0% (99.9% to 100.0%)
+CMP04,Outcome recorded,completeness,2,100.0% (100.0% to 100.0%),99.8% (99.2% to 100.0%); 188/188 hosp.,100.0% (100.0% to 100.0%)
+CMP05,Classified diagnosis present,completeness,2,100.0% (100.0% to 100.0%),88.5% (77.6% to 94.9%); 188/188 hosp.,100.0% (100.0% to 100.0%)
+CMP06,Medication record present,completeness,2,100.0% (100.0% to 100.0%),98.7% (75.8% to 99.9%); 188/188 hosp.,100.0% (100.0% to 100.0%)
+CMP07,Breadth of documented domains,completeness,2,99.4% (99.4% to 99.4%),96.1% (88.7% to 99.4%); 188/188 hosp.,94.2% (93.6% to 94.8%)
+CNF01,Numeric values conform,conformance,2,100.0% (100.0% to 100.0%),100.0% (100.0% to 100.0%); 188/188 hosp.,99.4% (99.3% to 99.4%)
+CNF02,Timestamps within encounter,conformance,2,100.0% (100.0% to 100.0%),99.2% (98.6% to 99.6%); 188/188 hosp.,100.0% (100.0% to 100.0%)
+CNF03,Events carry a timestamp,conformance,2,100.0% (100.0% to 100.0%),100.0% (100.0% to 100.0%); 188/188 hosp.,100.0% (100.0% to 100.0%)
+CNF04,Laboratory units recorded,conformance,3,83.5% (83.5% to 83.6%),98.4% (96.3% to 98.8%); 188/188 hosp.,75.6% (75.2% to 75.9%)
+CNF05,Laboratory units consistent,conformance,3,100.0%,100.0% (100.0% to 100.0%); 188/188 hosp.,100.0%
+PLS01,Values physiologically plausible,plausibility,2,99.9% (99.9% to 99.9%),99.8% (99.8% to 99.9%); 188/188 hosp.,99.7% (99.6% to 99.8%)
+PLS03,Duplicate records,plausibility,2,1.0% (1.0% to 1.0%),0.0% (0.0% to 0.1%); 188/188 hosp.,0.2% (0.2% to 0.2%)
+PLS02,Values implausible unless unit differs,plausibility,3,0.0% (0.0% to 0.0%),0.0% (0.0% to 0.0%); 188/188 hosp.,0.0% (0.0% to 0.0%)
+STD01,Entries coded,standardisation,3,91.8% (91.7% to 91.8%),97.3% (92.9% to 99.3%); 188/188 hosp.,67.5% (67.1% to 67.9%)
+STD02,Standard terminology used,standardisation,3,21.7% (21.6% to 21.8%),2.9% (1.8% to 5.1%); 188/188 hosp.,4.6% (4.4% to 4.8%)
+STD03,Units in recognised notation,standardisation,3,98.4% (98.3% to 98.4%),93.6% (92.5% to 95.0%); 188/188 hosp.,99.0% (99.0% to 99.0%)
+STD04,Values structured,standardisation,3,99.3% (99.3% to 99.3%),99.6% (99.4% to 99.7%); 188/188 hosp.,95.5% (95.4% to 95.6%)
+TML02,Documentation entered late,timeliness,4,25.1% (25.0% to 25.1%),16.7% (0.3% to 34.9%); 188/188 hosp.,not assessable
+TML03,Retrospective documentation,timeliness,4,0.1% (0.1% to 0.1%),0.0% (0.0% to 0.1%); 188/188 hosp.,not assessable
+TML04,Documentation entered before event,timeliness,4,5.4% (5.4% to 5.4%),0.1% (0.0% to 0.6%); 188/188 hosp.,not assessable
+TML06,Slow laboratory results,timeliness,4,9.1% (9.0% to 9.2%),4.5% (2.2% to 6.9%); 188/188 hosp.,not assessable
+CNT01,Hourly vital sign coverage,continuity,4,78.6% (78.5% to 78.7%),78.6% (72.6% to 82.0%); 188/188 hosp.,not assessable
+CNT02,Longest vital sign gap,continuity,4,1.2 h (1.1 h to 1.2 h),0.4 h (0.3 h to 0.7 h); 188/188 hosp.,not assessable
+CNT04,Daily laboratory coverage,continuity,4,91.3% (91.1% to 91.4%),91.2% (86.3% to 94.1%); 188/188 hosp.,93.6% (92.9% to 94.2%)
+AUT01,Vital signs captured from devices,automation,4,not assessable,83.2% (76.0% to 92.6%); 188/188 hosp.,not assessable
+AUT02,Terminal digit preference,automation,4,0.04 (0.04 to 0.04),0.04 (0.03 to 0.05); 188/188 hosp.,0.12 (0.11 to 0.12)
+AUT05,Administrations verified by scanning,automation,4,93.4% (93.3% to 93.5%),not assessable,not assessable
+AUT06,Administrations linked to orders,automation,4,100.0% (100.0% to 100.0%),not assessable,not assessable
+AUT07,Administration status documented,automation,4,99.6% (99.6% to 99.6%),not assessable,not assessable
+AIR01,Model-ready encounters,ai_readiness,5,94.5% (94.4% to 94.7%),77.5% (69.3% to 85.0%); 188/188 hosp.,76.3% (74.6% to 77.9%)
+AIR02,Sub-hourly time resolution,ai_readiness,5,99.9% (99.9% to 99.9%),100.0% (100.0% to 100.0%); 188/188 hosp.,29.5% (28.5% to 30.6%)
+EQT01,Completeness gap by sex,equity,5,0.3 pts (0.2 pts to 0.5 pts),0.9 pts (0.4 pts to 1.7 pts); 179/188 hosp.,0.3 pts (0.0 pts to 1.7 pts)
+EQT02,Completeness gap across population groups,equity,5,0.5 pts (0.0 pts to 2.6 pts),2.3 pts (0.9 pts to 3.8 pts); 116/188 hosp.,not assessable

@@ -1,0 +1,527 @@
+{
+  "format": "dhmaudit-federated-summary",
+  "format_version": 1,
+  "node": "Zigong",
+  "package_version": "0.1.6",
+  "catalogue_version": "2026.3",
+  "created_utc": "2026-11-27T23:48:29+00:00",
+  "group_cols": [
+    "site_id"
+  ],
+  "min_cell": 10,
+  "groups_suppressed": 0,
+  "config": {
+    "window_hours": 24,
+    "lab_window_days": 3,
+    "min_window_hours": 4.0,
+    "temporal_pre_hours": 72.0,
+    "temporal_post_hours": 24.0,
+    "late_minutes": 60.0,
+    "retrospective_minutes": 1440.0,
+    "early_minutes": 5.0,
+    "lab_slow_minutes": 120.0,
+    "value_label_max_chars": 60,
+    "coarse_time_minutes": 60.0,
+    "group_by": [
+      "site_id"
+    ],
+    "bootstrap": 500,
+    "ci_level": 0.95,
+    "seed": 2026,
+    "min_encounters": 30,
+    "min_group_n": 30,
+    "ai_features": [
+      "heart_rate",
+      "resp_rate",
+      "spo2",
+      "sbp",
+      "temperature",
+      "creatinine",
+      "sodium",
+      "potassium",
+      "haemoglobin",
+      "wbc",
+      "platelets",
+      "glucose"
+    ],
+    "model_ready_threshold": 0.8,
+    "stage_threshold": 0.6,
+    "stage_min_assessable": 0.5,
+    "max_chunks": null,
+    "verbose": false
+  },
+  "indicator_overrides": {},
+  "source": {
+    "adapter": "zigong",
+    "title": "Zigong Fourth People's Hospital critical care database"
+  },
+  "groups": [
+    {
+      "keys": {
+        "site_id": "zigong"
+      },
+      "n_encounters": 2681,
+      "n_events": 5762501,
+      "attributes": {
+        "country": "China",
+        "setting": "tertiary hospital"
+      },
+      "indicators": {
+        "CMP01": {
+          "value": 0.8276016411786645,
+          "ci_low": 0.8119396758114527,
+          "ci_high": 0.8409577862898273,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.8276016411786647,
+            "ss": 379.31747855277877
+          }
+        },
+        "CMP02": {
+          "value": 0.9033942558746768,
+          "ci_low": 0.8970060022182172,
+          "ci_high": 0.9094443064912902,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9033942558746736,
+            "ss": 83.04033676133639
+          }
+        },
+        "CMP03": {
+          "value": 0.9998135024244685,
+          "ci_low": 0.9994255424207722,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9998135024244685,
+            "ss": 0.24990675121223424
+          }
+        },
+        "CMP04": {
+          "value": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 1.0,
+            "ss": 0.0
+          }
+        },
+        "CMP05": {
+          "value": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 1.0,
+            "ss": 0.0
+          }
+        },
+        "CMP06": {
+          "value": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 1.0,
+            "ss": 0.0
+          }
+        },
+        "CMP07": {
+          "value": 0.9421857515852294,
+          "ci_low": 0.9359156686576202,
+          "ci_high": 0.9477180916677233,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9421857515852294,
+            "ss": 69.37212482904388
+          }
+        },
+        "CNF01": {
+          "value": 0.9935861184630576,
+          "ci_low": 0.9928678295680933,
+          "ci_high": 0.9943889120557761,
+          "n": 2671,
+          "reason": "",
+          "moments": {
+            "n": 2671,
+            "mean": 0.9935861184630573,
+            "ss": 0.9985491006774563
+          }
+        },
+        "CNF02": {
+          "value": 0.9999577661313627,
+          "ci_low": 0.9998786874303647,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9999577661313627,
+            "ss": 0.011081073695719205
+          }
+        },
+        "CNF03": {
+          "value": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 1.0,
+            "ss": 0.0
+          }
+        },
+        "CNF04": {
+          "value": 0.7555651598886753,
+          "ci_low": 0.7522994149216654,
+          "ci_high": 0.7588012135462636,
+          "n": 2671,
+          "reason": "",
+          "moments": {
+            "n": 2671,
+            "mean": 0.7555651598886745,
+            "ss": 20.787751505434098
+          }
+        },
+        "CNF05": {
+          "value": 0.999983086108621,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 2681,
+          "reason": ""
+        },
+        "PLS01": {
+          "value": 0.997178984070302,
+          "ci_low": 0.9964907444023124,
+          "ci_high": 0.9978341800573851,
+          "n": 2671,
+          "reason": "",
+          "moments": {
+            "n": 2671,
+            "mean": 0.997178984070302,
+            "ss": 0.8468437078818132
+          }
+        },
+        "PLS02": {
+          "value": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 2671,
+          "reason": "",
+          "moments": {
+            "n": 2671,
+            "mean": 0.0,
+            "ss": 0.0
+          }
+        },
+        "PLS03": {
+          "value": 0.0019393239342550014,
+          "ci_low": 0.0018031480688630672,
+          "ci_high": 0.00210174659374936,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.001939323934255002,
+            "ss": 0.03963165559705775
+          }
+        },
+        "STD01": {
+          "value": 0.6749252497509188,
+          "ci_low": 0.6707918753553916,
+          "ci_high": 0.6785880786607957,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.6749252497509197,
+            "ss": 30.742243615825277
+          }
+        },
+        "STD02": {
+          "value": 0.04586933003984589,
+          "ci_low": 0.04428216538513762,
+          "ci_high": 0.04784039159707945,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.04586933003984592,
+            "ss": 6.050974133964996
+          }
+        },
+        "STD03": {
+          "value": 0.9901472650663998,
+          "ci_low": 0.9899040500768185,
+          "ci_high": 0.9903718722055556,
+          "n": 2669,
+          "reason": "",
+          "moments": {
+            "n": 2669,
+            "mean": 0.9901472650663959,
+            "ss": 0.11126184705884652
+          }
+        },
+        "STD04": {
+          "value": 0.9547874674540497,
+          "ci_low": 0.9539545228630546,
+          "ci_high": 0.9557156268262827,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9547874674540517,
+            "ss": 1.6226504872602097
+          }
+        },
+        "STD05": {
+          "value": 2.3333333333333335,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 2681,
+          "reason": ""
+        },
+        "TML01": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no entry or storage timestamps."
+        },
+        "TML02": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no entry or storage timestamps."
+        },
+        "TML03": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no entry or storage timestamps."
+        },
+        "TML04": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no entry or storage timestamps."
+        },
+        "TML05": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no result availability timestamps."
+        },
+        "TML06": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no result availability timestamps."
+        },
+        "TML07": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no update timestamps."
+        },
+        "CNT01": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "No vital signs mapped to core concepts and timed to the hour or better."
+        },
+        "CNT02": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "No vital signs mapped to core concepts and timed to the hour or better."
+        },
+        "CNT03": {
+          "value": 6.776138533060789,
+          "ci_low": 6.551739181529295,
+          "ci_high": 6.99458678964074,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 6.776138533060792,
+            "ss": 90118.04818437091
+          }
+        },
+        "CNT04": {
+          "value": 0.9357826681586473,
+          "ci_low": 0.9289938092808129,
+          "ci_high": 0.941612671461891,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.9357826681586473,
+            "ss": 80.69391603464709
+          }
+        },
+        "AUT01": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source does not distinguish device capture from manual documentation."
+        },
+        "AUT02": {
+          "value": 0.11723626123422405,
+          "ci_low": 0.11377284536911145,
+          "ci_high": 0.12045992962610778,
+          "n": 2376,
+          "reason": "",
+          "moments": {
+            "n": 2376,
+            "mean": 0.11723626123422413,
+            "ss": 16.754715111115996
+          }
+        },
+        "AUT03": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "No clock time available."
+        },
+        "AUT04": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no device stream."
+        },
+        "AUT05": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source does not record point-of-care verification."
+        },
+        "AUT06": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source does not record order links."
+        },
+        "AUT07": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source does not record administration status."
+        },
+        "AIR01": {
+          "value": 0.762775083923909,
+          "ci_low": 0.745631743926061,
+          "ci_high": 0.7786975823414101,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.762775083923909,
+            "ss": 485.12495337560614
+          }
+        },
+        "AIR02": {
+          "value": 0.29498993283137837,
+          "ci_low": 0.2850723545383974,
+          "ci_high": 0.3058474831061771,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.29498993283137787,
+            "ss": 207.33406222692983
+          }
+        },
+        "AIR03": {
+          "value": 0.8718139997513361,
+          "ci_low": 0.8633690529191355,
+          "ci_high": 0.8789378271173559,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 0.8718139997513367,
+            "ss": 118.44674458120932
+          }
+        },
+        "AIR04": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "No external risk score."
+        },
+        "EQT01": {
+          "value": 0.0032735992947876547,
+          "ci_low": 0.0,
+          "ci_high": 0.01737183357459042,
+          "n": 2681,
+          "reason": ""
+        },
+        "EQT02": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Population group not recorded or groups too small."
+        },
+        "EQT03": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Population group not recorded or groups too small."
+        },
+        "WRK01": {
+          "value": 486.4849841287473,
+          "ci_low": 469.11328046713857,
+          "ci_high": 503.0918482405572,
+          "n": 2681,
+          "reason": "",
+          "moments": {
+            "n": 2681,
+            "mean": 486.4849841287481,
+            "ss": 539616196.212658
+          }
+        },
+        "WRK02": {
+          "value": null,
+          "ci_low": null,
+          "ci_high": null,
+          "n": 0,
+          "reason": "Source has no user identifiers."
+        }
+      }
+    }
+  ]
+}

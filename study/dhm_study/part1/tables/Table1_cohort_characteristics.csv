@@ -1,0 +1,23 @@
+characteristic,MIMIC-IV,eICU-CRD,Zigong
+Encounter definition,ICU stay,ICU unit stay,ICU episode of a patient with infection
+Time origin of event times,ICU admission,ICU unit admission,ICU entry (admitting ICU or first transfer to an ICU)
+"Encounters, n","72,582","188,305","2,681"
+"Patients, n","50,827","136,929","2,681"
+"Hospitals, n",1,208,1
+"Hospitals with >= 50 encounters, n",1,188,1
+"Encounters per hospital, median (IQR)",72582 (72582 to 72582),534 (209 to 1171),2681 (2681 to 2681)
+"Care unit types, n",9,8,14
+Calendar period,2008-2010 to 2020-2022,2014 to 2015,not available
+"Age, years, median (IQR)",66.0 (54.0 to 77.0),65.0 (53.0 to 76.0),69.0 (56.0 to 79.0)
+Age recorded,"72,582 (100.0%)","188,230 (100.0%)","2,680 (100.0%)"
+Female,"32,068 (44.2%)","86,442 (45.9%)","1,071 (39.9%)"
+Population group recorded,"64,966 (89.5%)","177,235 (94.1%)",0 (0.0%)
+  White,"49,484 (76.2%)","145,271 (82.0%)",n/a
+  Black,"7,889 (12.1%)","20,276 (11.4%)",n/a
+  Hispanic,"2,789 (4.3%)","7,082 (4.0%)",n/a
+  Asian,"2,278 (3.5%)","3,092 (1.7%)",n/a
+"Length of stay, hours, median (IQR)",46.6 (26.3 to 89.7),40.8 (21.9 to 74.3),86.4 (39.0 to 213.2)
+In-hospital death,"8,231 (11.3%)","16,282 (8.7%)",149 (5.6%)
+Death in hospital or within 24 h of discharge,n/a,n/a,779 (29.1%)
+Outcome recorded,"72,582 (100.0%)","186,668 (99.1%)","2,681 (100.0%)"
+External severity score available,0 (0.0%),"135,978 (72.2%)",0 (0.0%)

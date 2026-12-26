@@ -1,0 +1,1450 @@
+node,site_id,profile,profile_title,score,score_equal_weights,assessable_weight,verdict,failed_gates
+MIMIC-IV,mimic-iv,general,General digital data maturity,0.8946627956510157,0.8946627956510157,0.9714285714285714,ready,
+MIMIC-IV,mimic-iv,ai_risk_prediction,Clinical risk prediction models,0.9720871673745726,0.9600620099222662,1.0,ready,
+MIMIC-IV,mimic-iv,early_warning,Continuous deterioration monitoring,0.8817337288706233,0.9147337801127176,0.8823529411764706,ready,
+MIMIC-IV,mimic-iv,medication_safety,Medication safety and pharmacovigilance,0.8641417782212607,0.7879786170682906,1.0,ready,
+MIMIC-IV,mimic-iv,interoperability_exchange,Data exchange and interoperability,0.7207836482461125,0.8252145779312927,1.0,not ready,STD02<0.3
+MIMIC-IV,mimic-iv,quality_registry,Quality reporting and research registries,0.9077533990571354,0.8755774697257337,1.0,ready,
+MIMIC-IV,mimic-iv,essential_foundations,Essential digital foundations,0.9940053231219442,0.9943876876886292,1.0,ready,
+eICU-CRD,102,general,General digital data maturity,0.8869896474506681,0.8869896474506681,0.8571428571428571,ready,
+eICU-CRD,102,ai_risk_prediction,Clinical risk prediction models,0.9478658563205768,0.9493865791061435,0.9047619047619048,ready,
+eICU-CRD,102,early_warning,Continuous deterioration monitoring,0.8353323450528995,0.8649432017901869,1.0,ready,
+eICU-CRD,102,medication_safety,Medication safety and pharmacovigilance,0.6709129921666221,0.6050955905999467,0.42857142857142855,insufficient evidence,
+eICU-CRD,102,interoperability_exchange,Data exchange and interoperability,0.7513056359383543,0.8510103015804571,1.0,not ready,STD02<0.3
+eICU-CRD,102,quality_registry,Quality reporting and research registries,0.890922000276111,0.8724561530294934,1.0,ready,
+eICU-CRD,102,essential_foundations,Essential digital foundations,0.9528361673882473,0.956319377646883,1.0,ready,
+eICU-CRD,108,general,General digital data maturity,0.884498869708366,0.884498869708366,0.9142857142857143,ready,
+eICU-CRD,108,ai_risk_prediction,Clinical risk prediction models,0.9146409474336805,0.9294925545022416,1.0,ready,
+eICU-CRD,108,early_warning,Continuous deterioration monitoring,0.8186560398086586,0.8556186199979049,1.0,ready,
+eICU-CRD,108,medication_safety,Medication safety and pharmacovigilance,0.6566496920059159,0.5879796304070991,0.42857142857142855,insufficient evidence,
+eICU-CRD,108,interoperability_exchange,Data exchange and interoperability,0.7697984410405815,0.865829049634646,1.0,not ready,STD02<0.3
+eICU-CRD,108,quality_registry,Quality reporting and research registries,0.9012540355880853,0.8804284831621565,1.0,ready,
+eICU-CRD,108,essential_foundations,Essential digital foundations,0.9703657789969603,0.9693064330267918,1.0,ready,
+eICU-CRD,110,general,General digital data maturity,0.8789342865622292,0.8789342865622292,0.9142857142857143,ready,
+eICU-CRD,110,ai_risk_prediction,Clinical risk prediction models,0.8020838558339838,0.8525260833227607,1.0,not ready,AIR01<0.3
+eICU-CRD,110,early_warning,Continuous deterioration monitoring,0.8964253504733193,0.9222266808521677,1.0,ready,
+eICU-CRD,110,medication_safety,Medication safety and pharmacovigilance,0.8281655355538381,0.7937986426646058,0.42857142857142855,insufficient evidence,
+eICU-CRD,110,interoperability_exchange,Data exchange and interoperability,0.782163953502919,0.8756268098332292,1.0,not ready,STD02<0.3
+eICU-CRD,110,quality_registry,Quality reporting and research registries,0.8835339545370738,0.8640990357415682,1.0,ready,
+eICU-CRD,110,essential_foundations,Essential digital foundations,0.9523999468089931,0.941280230118343,1.0,ready,
+eICU-CRD,112,general,General digital data maturity,0.7680084963010733,0.7680084963010733,0.8857142857142857,ready,
+eICU-CRD,112,ai_risk_prediction,Clinical risk prediction models,0.7506586613090276,0.8294549219596479,0.9523809523809523,not ready,AIR01<0.3
+eICU-CRD,112,early_warning,Continuous deterioration monitoring,0.820405221633405,0.8429769785344616,1.0,ready,
+eICU-CRD,112,medication_safety,Medication safety and pharmacovigilance,0.4106293179622315,0.4927551815546778,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,112,interoperability_exchange,Data exchange and interoperability,0.7912528602267079,0.8829359054126524,1.0,not ready,STD02<0.3
+eICU-CRD,112,quality_registry,Quality reporting and research registries,0.8771169349790141,0.8570504836867514,1.0,ready,
+eICU-CRD,112,essential_foundations,Essential digital foundations,0.917952596394732,0.9018254048903365,1.0,ready,
+eICU-CRD,115,general,General digital data maturity,0.8113439735801193,0.8113439735801193,0.8857142857142857,ready,
+eICU-CRD,115,ai_risk_prediction,Clinical risk prediction models,0.757906013635459,0.7921273878793083,0.9523809523809523,ready,
+eICU-CRD,115,early_warning,Continuous deterioration monitoring,0.708178479270806,0.7943435280741051,1.0,not ready,CNT01<0.5
+eICU-CRD,115,medication_safety,Medication safety and pharmacovigilance,0.8314620103308302,0.7977544123969962,0.42857142857142855,insufficient evidence,
+eICU-CRD,115,interoperability_exchange,Data exchange and interoperability,0.7955202157921537,0.886205034985925,1.0,not ready,STD02<0.3
+eICU-CRD,115,quality_registry,Quality reporting and research registries,0.8333461672563175,0.8260940564052901,1.0,ready,
+eICU-CRD,115,essential_foundations,Essential digital foundations,0.9153241484953759,0.8961062716409786,1.0,ready,
+eICU-CRD,120,general,General digital data maturity,0.7649943919476114,0.7649943919476114,0.9142857142857143,ready,
+eICU-CRD,120,ai_risk_prediction,Clinical risk prediction models,0.747452619820056,0.8017205485589279,1.0,not ready,AIR01<0.3
+eICU-CRD,120,early_warning,Continuous deterioration monitoring,0.825551210146183,0.8571404409170146,1.0,ready,
+eICU-CRD,120,medication_safety,Medication safety and pharmacovigilance,0.4235411330355226,0.5082493596426272,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,120,interoperability_exchange,Data exchange and interoperability,0.7957061277825545,0.8865614372946146,1.0,not ready,STD02<0.3
+eICU-CRD,120,quality_registry,Quality reporting and research registries,0.8861853995120241,0.8640311443329594,1.0,ready,
+eICU-CRD,120,essential_foundations,Essential digital foundations,0.9330018002819664,0.9271109256856913,1.0,ready,
+eICU-CRD,122,general,General digital data maturity,0.9175411370811083,0.9175411370811083,0.9142857142857143,ready,
+eICU-CRD,122,ai_risk_prediction,Clinical risk prediction models,0.9018761114345663,0.9210943401198516,1.0,ready,
+eICU-CRD,122,early_warning,Continuous deterioration monitoring,0.9577927932222515,0.9591547701628158,1.0,ready,
+eICU-CRD,122,medication_safety,Medication safety and pharmacovigilance,0.8277517692472748,0.7933021230967296,0.42857142857142855,insufficient evidence,
+eICU-CRD,122,interoperability_exchange,Data exchange and interoperability,0.7744534474565865,0.867530395309019,1.0,not ready,STD02<0.3
+eICU-CRD,122,quality_registry,Quality reporting and research registries,0.9016770629402013,0.8780726236238654,1.0,ready,
+eICU-CRD,122,essential_foundations,Essential digital foundations,0.9662037903991464,0.9628372788131249,1.0,ready,
+eICU-CRD,123,general,General digital data maturity,0.6218231293982197,0.6218231293982197,0.8857142857142857,conditional,
+eICU-CRD,123,ai_risk_prediction,Clinical risk prediction models,0.6447609976821931,0.7137866648260964,0.9523809523809523,not ready,AIR01<0.3
+eICU-CRD,123,early_warning,Continuous deterioration monitoring,0.3565396832961271,0.519875690432216,1.0,not ready,"CNT01<0.5, CMP01<0.6"
+eICU-CRD,123,medication_safety,Medication safety and pharmacovigilance,0.4130314811898523,0.4956377774278227,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,123,interoperability_exchange,Data exchange and interoperability,0.7794232938150247,0.8660336631392355,1.0,not ready,STD02<0.3
+eICU-CRD,123,quality_registry,Quality reporting and research registries,0.7868616474009595,0.7766074576087775,1.0,not ready,CMP05<0.5
+eICU-CRD,123,essential_foundations,Essential digital foundations,0.779941167580284,0.7718279036338003,1.0,ready,
+eICU-CRD,125,general,General digital data maturity,0.8041687905714967,0.8041687905714967,0.9142857142857143,ready,
+eICU-CRD,125,ai_risk_prediction,Clinical risk prediction models,0.7764759060822554,0.8130611184420138,1.0,not ready,AIR01<0.3
+eICU-CRD,125,early_warning,Continuous deterioration monitoring,0.7349989516169322,0.8216562036618834,1.0,not ready,CNT01<0.5
+eICU-CRD,125,medication_safety,Medication safety and pharmacovigilance,0.6192712742478347,0.6620573364412261,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,125,interoperability_exchange,Data exchange and interoperability,0.7737304391109298,0.8685185395424782,1.0,not ready,STD02<0.3
+eICU-CRD,125,quality_registry,Quality reporting and research registries,0.9057306535010733,0.8807391739083738,1.0,ready,
+eICU-CRD,125,essential_foundations,Essential digital foundations,0.9633511250985701,0.9559427474158689,1.0,ready,
+eICU-CRD,131,general,General digital data maturity,0.9004384845753703,0.9004384845753703,0.8857142857142857,ready,
+eICU-CRD,131,ai_risk_prediction,Clinical risk prediction models,0.9108709845277352,0.9056251855295425,0.9523809523809523,ready,
+eICU-CRD,131,early_warning,Continuous deterioration monitoring,0.913152375841169,0.9370674540087428,1.0,ready,
+eICU-CRD,131,medication_safety,Medication safety and pharmacovigilance,0.8253094020069746,0.7903712824083695,0.42857142857142855,insufficient evidence,
+eICU-CRD,131,interoperability_exchange,Data exchange and interoperability,0.7716282011286358,0.8672822246903301,1.0,not ready,STD02<0.3
+eICU-CRD,131,quality_registry,Quality reporting and research registries,0.890881072318846,0.8732318210368462,1.0,ready,
+eICU-CRD,131,essential_foundations,Essential digital foundations,0.9644579033926961,0.956432338574352,1.0,ready,
+eICU-CRD,133,general,General digital data maturity,0.8032189536308971,0.8032189536308971,0.9142857142857143,ready,
+eICU-CRD,133,ai_risk_prediction,Clinical risk prediction models,0.7555753039090832,0.8245991952318191,1.0,not ready,AIR01<0.3
+eICU-CRD,133,early_warning,Continuous deterioration monitoring,0.8558681219860779,0.8923315399248135,1.0,ready,
+eICU-CRD,133,medication_safety,Medication safety and pharmacovigilance,0.4344601332480198,0.5213521598976237,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,133,interoperability_exchange,Data exchange and interoperability,0.8046482317663103,0.8936874444323925,1.0,not ready,STD02<0.3
+eICU-CRD,133,quality_registry,Quality reporting and research registries,0.9076007762397971,0.8794198834812783,1.0,ready,
+eICU-CRD,133,essential_foundations,Essential digital foundations,0.9683944955953706,0.9646326201198441,1.0,ready,
+eICU-CRD,135,general,General digital data maturity,0.8120777962705747,0.8120777962705747,0.8571428571428571,ready,
+eICU-CRD,135,ai_risk_prediction,Clinical risk prediction models,0.7930721474134316,0.8196019738876821,0.9047619047619048,ready,
+eICU-CRD,135,early_warning,Continuous deterioration monitoring,0.799987653560565,0.8158953350180157,1.0,ready,
+eICU-CRD,135,medication_safety,Medication safety and pharmacovigilance,0.8290379188712521,0.7948455026455027,0.42857142857142855,insufficient evidence,
+eICU-CRD,135,interoperability_exchange,Data exchange and interoperability,0.775834409148812,0.8705331187168991,1.0,not ready,STD02<0.3
+eICU-CRD,135,quality_registry,Quality reporting and research registries,0.7530920922676568,0.7556248841449226,1.0,not ready,CMP05<0.5
+eICU-CRD,135,essential_foundations,Essential digital foundations,0.8581052603281173,0.7911777665229212,1.0,ready,
+eICU-CRD,138,general,General digital data maturity,0.7700519377991714,0.7700519377991714,0.8857142857142857,ready,
+eICU-CRD,138,ai_risk_prediction,Clinical risk prediction models,0.7488130868360424,0.8247413328863685,0.9523809523809523,not ready,AIR01<0.3
+eICU-CRD,138,early_warning,Continuous deterioration monitoring,0.8171137904426523,0.8534463339793114,1.0,ready,
+eICU-CRD,138,medication_safety,Medication safety and pharmacovigilance,0.41957086954374967,0.5034850434524996,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,138,interoperability_exchange,Data exchange and interoperability,0.8054176463621053,0.8943231651468097,1.0,not ready,STD02<0.3
+eICU-CRD,138,quality_registry,Quality reporting and research registries,0.8717970674941617,0.8522653115834302,1.0,ready,
+eICU-CRD,138,essential_foundations,Essential digital foundations,0.9231108787556958,0.9130483159156397,1.0,ready,
+eICU-CRD,140,general,General digital data maturity,0.8997195670786285,0.8997195670786285,0.9142857142857143,ready,
+eICU-CRD,140,ai_risk_prediction,Clinical risk prediction models,0.9599783069365453,0.95330530789202,1.0,ready,
+eICU-CRD,140,early_warning,Continuous deterioration monitoring,0.8358271189211801,0.8578080249610617,1.0,ready,
+eICU-CRD,140,medication_safety,Medication safety and pharmacovigilance,0.646410536585062,0.5756926439020743,0.42857142857142855,insufficient evidence,
+eICU-CRD,140,interoperability_exchange,Data exchange and interoperability,0.7487340881516804,0.8488886683595485,1.0,not ready,STD02<0.3
+eICU-CRD,140,quality_registry,Quality reporting and research registries,0.8996405974411326,0.8676677475478463,1.0,ready,
+eICU-CRD,140,essential_foundations,Essential digital foundations,0.9737138898119163,0.967487494259711,1.0,ready,
+eICU-CRD,141,general,General digital data maturity,0.8932939231918999,0.8932939231918999,0.9142857142857143,ready,
+eICU-CRD,141,ai_risk_prediction,Clinical risk prediction models,0.9546399593983366,0.9555329426832218,1.0,ready,
+eICU-CRD,141,early_warning,Continuous deterioration monitoring,0.8395183524766521,0.8689283698009884,1.0,ready,
+eICU-CRD,141,medication_safety,Medication safety and pharmacovigilance,0.6336981577633651,0.5604377893160382,0.42857142857142855,insufficient evidence,
+eICU-CRD,141,interoperability_exchange,Data exchange and interoperability,0.7447696482679718,0.8452869237322908,1.0,not ready,STD02<0.3
+eICU-CRD,141,quality_registry,Quality reporting and research registries,0.9110513499090946,0.8810445271468716,1.0,ready,
+eICU-CRD,141,essential_foundations,Essential digital foundations,0.991157663038399,0.9900055508591075,1.0,ready,
+eICU-CRD,142,general,General digital data maturity,0.8987465324013946,0.8987465324013946,0.9142857142857143,ready,
+eICU-CRD,142,ai_risk_prediction,Clinical risk prediction models,0.9731095942467552,0.9669830820969011,1.0,ready,
+eICU-CRD,142,early_warning,Continuous deterioration monitoring,0.8580548772503427,0.8809156676736958,1.0,ready,
+eICU-CRD,142,medication_safety,Medication safety and pharmacovigilance,0.635734334937638,0.5628812019251657,0.42857142857142855,insufficient evidence,
+eICU-CRD,142,interoperability_exchange,Data exchange and interoperability,0.7220649082731292,0.8275169819496139,1.0,not ready,STD02<0.3
+eICU-CRD,142,quality_registry,Quality reporting and research registries,0.8940376805828119,0.8615199476637504,1.0,ready,
+eICU-CRD,142,essential_foundations,Essential digital foundations,0.9823385113608496,0.9826943865894809,1.0,ready,
+eICU-CRD,143,general,General digital data maturity,0.8661681167556374,0.8661681167556374,0.9142857142857143,ready,
+eICU-CRD,143,ai_risk_prediction,Clinical risk prediction models,0.8809719365887008,0.8791274315672677,1.0,ready,
+eICU-CRD,143,early_warning,Continuous deterioration monitoring,0.8557240620730703,0.8813708264359457,1.0,ready,
+eICU-CRD,143,medication_safety,Medication safety and pharmacovigilance,0.6863762901074054,0.6236515481288866,0.42857142857142855,insufficient evidence,
+eICU-CRD,143,interoperability_exchange,Data exchange and interoperability,0.74749070227881,0.8476497912538452,1.0,not ready,STD02<0.3
+eICU-CRD,143,quality_registry,Quality reporting and research registries,0.9068457912797078,0.879685066320097,1.0,ready,
+eICU-CRD,143,essential_foundations,Essential digital foundations,0.9810158512584174,0.9772132177616409,1.0,ready,
+eICU-CRD,144,general,General digital data maturity,0.869019481504282,0.869019481504282,0.9142857142857143,ready,
+eICU-CRD,144,ai_risk_prediction,Clinical risk prediction models,0.856859371735668,0.897164833255144,1.0,not ready,CMP04<0.8
+eICU-CRD,144,early_warning,Continuous deterioration monitoring,0.8421558083951509,0.8635694448989492,1.0,ready,
+eICU-CRD,144,medication_safety,Medication safety and pharmacovigilance,0.6560976555144298,0.5873171866173157,0.42857142857142855,insufficient evidence,
+eICU-CRD,144,interoperability_exchange,Data exchange and interoperability,0.7322367488186187,0.8351973123958032,1.0,not ready,STD02<0.3
+eICU-CRD,144,quality_registry,Quality reporting and research registries,0.8415592701417641,0.8280997946552137,1.0,not ready,CMP04<0.6
+eICU-CRD,144,essential_foundations,Essential digital foundations,0.9045234428233521,0.9191400040761961,1.0,ready,
+eICU-CRD,146,general,General digital data maturity,0.8504851700638374,0.8504851700638374,0.9142857142857143,ready,
+eICU-CRD,146,ai_risk_prediction,Clinical risk prediction models,0.8824794300686782,0.8855117213410325,1.0,ready,
+eICU-CRD,146,early_warning,Continuous deterioration monitoring,0.8051483756980381,0.8243537338297227,1.0,ready,
+eICU-CRD,146,medication_safety,Medication safety and pharmacovigilance,0.7199256932523413,0.6639108319028095,0.42857142857142855,insufficient evidence,
+eICU-CRD,146,interoperability_exchange,Data exchange and interoperability,0.7669699510222007,0.863537161147281,1.0,not ready,STD02<0.3
+eICU-CRD,146,quality_registry,Quality reporting and research registries,0.7660175545038577,0.7656100346753675,1.0,not ready,CMP05<0.5
+eICU-CRD,146,essential_foundations,Essential digital foundations,0.8621379671671053,0.8030625413368943,1.0,ready,
+eICU-CRD,148,general,General digital data maturity,0.8481611617484489,0.8481611617484489,0.9142857142857143,ready,
+eICU-CRD,148,ai_risk_prediction,Clinical risk prediction models,0.870625967573376,0.8798072020083165,1.0,ready,
+eICU-CRD,148,early_warning,Continuous deterioration monitoring,0.8407369375327508,0.8541278470549166,1.0,ready,
+eICU-CRD,148,medication_safety,Medication safety and pharmacovigilance,0.6943363783934986,0.6332036540721984,0.42857142857142855,insufficient evidence,
+eICU-CRD,148,interoperability_exchange,Data exchange and interoperability,0.7382330140430247,0.8405247533091564,1.0,not ready,STD02<0.3
+eICU-CRD,148,quality_registry,Quality reporting and research registries,0.7703419625989621,0.766617830454753,1.0,not ready,CMP05<0.5
+eICU-CRD,148,essential_foundations,Essential digital foundations,0.8710978750779436,0.827263902324774,1.0,ready,
+eICU-CRD,151,general,General digital data maturity,0.7388419777229641,0.7388419777229641,0.8571428571428571,conditional,
+eICU-CRD,151,ai_risk_prediction,Clinical risk prediction models,0.7137991558692479,0.761417824457375,0.9047619047619048,not ready,AIR01<0.3
+eICU-CRD,151,early_warning,Continuous deterioration monitoring,0.6104529790807447,0.7219835864197246,1.0,not ready,CNT01<0.5
+eICU-CRD,151,medication_safety,Medication safety and pharmacovigilance,0.7715133613985659,0.725816033678279,0.42857142857142855,insufficient evidence,
+eICU-CRD,151,interoperability_exchange,Data exchange and interoperability,0.7618809956401833,0.8595047965121466,1.0,not ready,STD02<0.3
+eICU-CRD,151,quality_registry,Quality reporting and research registries,0.7650750952540151,0.770556948073657,1.0,not ready,CMP05<0.5
+eICU-CRD,151,essential_foundations,Essential digital foundations,0.862719584869844,0.8149127106380993,1.0,ready,
+eICU-CRD,152,general,General digital data maturity,0.8588489635179376,0.8588489635179376,0.8857142857142857,ready,
+eICU-CRD,152,ai_risk_prediction,Clinical risk prediction models,0.9095032075095126,0.9103387598703409,0.9523809523809523,ready,
+eICU-CRD,152,early_warning,Continuous deterioration monitoring,0.8464447681933092,0.8606868998251807,1.0,ready,
+eICU-CRD,152,medication_safety,Medication safety and pharmacovigilance,0.7126615503139133,0.6551938603766961,0.42857142857142855,insufficient evidence,
+eICU-CRD,152,interoperability_exchange,Data exchange and interoperability,0.7655056945951484,0.8623762719228807,1.0,not ready,STD02<0.3
+eICU-CRD,152,quality_registry,Quality reporting and research registries,0.758276052646096,0.7675045709044238,1.0,not ready,CMP05<0.5
+eICU-CRD,152,essential_foundations,Essential digital foundations,0.8651721633877166,0.8108955611176429,1.0,ready,
+eICU-CRD,154,general,General digital data maturity,0.8565217290936137,0.8565217290936137,0.9142857142857143,ready,
+eICU-CRD,154,ai_risk_prediction,Clinical risk prediction models,0.8754042671686081,0.8874993169327254,1.0,ready,
+eICU-CRD,154,early_warning,Continuous deterioration monitoring,0.8291744607366764,0.8495601722326074,1.0,ready,
+eICU-CRD,154,medication_safety,Medication safety and pharmacovigilance,0.6688440210472867,0.602612825256744,0.42857142857142855,insufficient evidence,
+eICU-CRD,154,interoperability_exchange,Data exchange and interoperability,0.7393351212945528,0.8414310059816227,1.0,not ready,STD02<0.3
+eICU-CRD,154,quality_registry,Quality reporting and research registries,0.8311771884339895,0.8122782718118127,1.0,ready,
+eICU-CRD,154,essential_foundations,Essential digital foundations,0.9184847747696517,0.8888325197537745,1.0,ready,
+eICU-CRD,155,general,General digital data maturity,0.846961157263257,0.846961157263257,0.8857142857142857,ready,
+eICU-CRD,155,ai_risk_prediction,Clinical risk prediction models,0.9135381593550063,0.9156736924335754,0.9523809523809523,ready,
+eICU-CRD,155,early_warning,Continuous deterioration monitoring,0.8288084095644027,0.8566652180804695,1.0,ready,
+eICU-CRD,155,medication_safety,Medication safety and pharmacovigilance,0.6660378819030367,0.5992454582836441,0.42857142857142855,insufficient evidence,
+eICU-CRD,155,interoperability_exchange,Data exchange and interoperability,0.7389852228596823,0.8411453083310004,1.0,not ready,STD02<0.3
+eICU-CRD,155,quality_registry,Quality reporting and research registries,0.767972165999043,0.7743815737194382,1.0,not ready,CMP05<0.5
+eICU-CRD,155,essential_foundations,Essential digital foundations,0.8880826121431583,0.8385013860432871,1.0,ready,
+eICU-CRD,156,general,General digital data maturity,0.8440391119072497,0.8440391119072497,0.8571428571428571,ready,
+eICU-CRD,156,ai_risk_prediction,Clinical risk prediction models,0.8210821541101982,0.8274112902077911,0.9047619047619048,ready,
+eICU-CRD,156,early_warning,Continuous deterioration monitoring,0.8186357532409011,0.8304759026225472,1.0,ready,
+eICU-CRD,156,medication_safety,Medication safety and pharmacovigilance,0.772063153750793,0.7264757845009517,0.42857142857142855,insufficient evidence,
+eICU-CRD,156,interoperability_exchange,Data exchange and interoperability,0.748406252507166,0.8486147078880857,1.0,not ready,STD02<0.3
+eICU-CRD,156,quality_registry,Quality reporting and research registries,0.8171572114512979,0.7916483350684572,1.0,ready,
+eICU-CRD,156,essential_foundations,Essential digital foundations,0.8824003111688623,0.8361358814914345,1.0,ready,
+eICU-CRD,157,general,General digital data maturity,0.8421527564856505,0.8421527564856505,0.9142857142857143,ready,
+eICU-CRD,157,ai_risk_prediction,Clinical risk prediction models,0.8547646363601028,0.8661926827540213,1.0,ready,
+eICU-CRD,157,early_warning,Continuous deterioration monitoring,0.8144482540345559,0.8282408307297862,1.0,ready,
+eICU-CRD,157,medication_safety,Medication safety and pharmacovigilance,0.6682095595214116,0.6018514714256942,0.42857142857142855,insufficient evidence,
+eICU-CRD,157,interoperability_exchange,Data exchange and interoperability,0.73404425481328,0.8372040553276495,1.0,not ready,STD02<0.3
+eICU-CRD,157,quality_registry,Quality reporting and research registries,0.792476389231039,0.7765230970382561,1.0,not ready,CMP05<0.5
+eICU-CRD,157,essential_foundations,Essential digital foundations,0.8844524482672855,0.8407217168233462,1.0,ready,
+eICU-CRD,158,general,General digital data maturity,0.8320686188841245,0.8320686188841245,0.8857142857142857,ready,
+eICU-CRD,158,ai_risk_prediction,Clinical risk prediction models,0.8501018202257367,0.8676519838298508,0.9523809523809523,ready,
+eICU-CRD,158,early_warning,Continuous deterioration monitoring,0.8228126660171151,0.8710742257901896,1.0,not ready,CNT01<0.5
+eICU-CRD,158,medication_safety,Medication safety and pharmacovigilance,0.7196511071879064,0.6666447859559035,0.42857142857142855,insufficient evidence,
+eICU-CRD,158,interoperability_exchange,Data exchange and interoperability,0.7531997702547177,0.8525417530050362,1.0,not ready,STD02<0.3
+eICU-CRD,158,quality_registry,Quality reporting and research registries,0.7792259976707647,0.7908944081905219,1.0,not ready,CMP05<0.5
+eICU-CRD,158,essential_foundations,Essential digital foundations,0.8985998871161719,0.8521573003881513,1.0,ready,
+eICU-CRD,164,general,General digital data maturity,0.8726887704089078,0.8726887704089078,0.8857142857142857,ready,
+eICU-CRD,164,ai_risk_prediction,Clinical risk prediction models,0.90113827956738,0.8893065573583756,0.9523809523809523,ready,
+eICU-CRD,164,early_warning,Continuous deterioration monitoring,0.8553094337149886,0.8730747291495433,1.0,ready,
+eICU-CRD,164,medication_safety,Medication safety and pharmacovigilance,0.7414668664010403,0.6897602396812486,0.42857142857142855,insufficient evidence,
+eICU-CRD,164,interoperability_exchange,Data exchange and interoperability,0.762597062260615,0.8599959748532264,1.0,not ready,STD02<0.3
+eICU-CRD,164,quality_registry,Quality reporting and research registries,0.8639429787721468,0.8459861381251517,1.0,ready,
+eICU-CRD,164,essential_foundations,Essential digital foundations,0.9333444842775006,0.91097550188648,1.0,ready,
+eICU-CRD,165,general,General digital data maturity,0.8498277918992935,0.8498277918992935,0.9142857142857143,ready,
+eICU-CRD,165,ai_risk_prediction,Clinical risk prediction models,0.8793068584243364,0.8859254711186395,1.0,ready,
+eICU-CRD,165,early_warning,Continuous deterioration monitoring,0.8408990728595233,0.8536078371723266,1.0,ready,
+eICU-CRD,165,medication_safety,Medication safety and pharmacovigilance,0.6968046207097628,0.6361655448517153,0.42857142857142855,insufficient evidence,
+eICU-CRD,165,interoperability_exchange,Data exchange and interoperability,0.741050171556685,0.8427971116946826,1.0,not ready,STD02<0.3
+eICU-CRD,165,quality_registry,Quality reporting and research registries,0.7803226210885778,0.773689825971598,1.0,not ready,CMP05<0.5
+eICU-CRD,165,essential_foundations,Essential digital foundations,0.8828232383938425,0.832617663742526,1.0,ready,
+eICU-CRD,167,general,General digital data maturity,0.8248379955270972,0.8248379955270972,0.9142857142857143,ready,
+eICU-CRD,167,ai_risk_prediction,Clinical risk prediction models,0.8416677422747215,0.8434966442016972,1.0,ready,
+eICU-CRD,167,early_warning,Continuous deterioration monitoring,0.7970909814050465,0.8075600412362679,1.0,ready,
+eICU-CRD,167,medication_safety,Medication safety and pharmacovigilance,0.6779339073555456,0.6135206888266547,0.42857142857142855,insufficient evidence,
+eICU-CRD,167,interoperability_exchange,Data exchange and interoperability,0.7475898031349741,0.848033303969625,1.0,not ready,STD02<0.3
+eICU-CRD,167,quality_registry,Quality reporting and research registries,0.7481836418642078,0.7414116252204427,1.0,not ready,CMP05<0.5
+eICU-CRD,167,essential_foundations,Essential digital foundations,0.844839588252882,0.7859233035274442,1.0,ready,
+eICU-CRD,171,general,General digital data maturity,0.8530097817780811,0.8530097817780811,0.9142857142857143,ready,
+eICU-CRD,171,ai_risk_prediction,Clinical risk prediction models,0.8710415034573296,0.8699492508292953,1.0,ready,
+eICU-CRD,171,early_warning,Continuous deterioration monitoring,0.8455955889646377,0.8662483176532401,1.0,ready,
+eICU-CRD,171,medication_safety,Medication safety and pharmacovigilance,0.7235146841494604,0.6682176209793524,0.42857142857142855,insufficient evidence,
+eICU-CRD,171,interoperability_exchange,Data exchange and interoperability,0.7483071991152528,0.8486146183576977,1.0,not ready,STD02<0.3
+eICU-CRD,171,quality_registry,Quality reporting and research registries,0.8054207856953929,0.7957300791412731,1.0,not ready,CMP05<0.5
+eICU-CRD,171,essential_foundations,Essential digital foundations,0.9002793665577355,0.858767962664758,1.0,ready,
+eICU-CRD,174,general,General digital data maturity,0.8426582869424485,0.8426582869424485,0.8857142857142857,ready,
+eICU-CRD,174,ai_risk_prediction,Clinical risk prediction models,0.8382451684434518,0.8482077409183847,0.9523809523809523,ready,
+eICU-CRD,174,early_warning,Continuous deterioration monitoring,0.8343813036096098,0.8641119625574103,1.0,ready,
+eICU-CRD,174,medication_safety,Medication safety and pharmacovigilance,0.7198222663308487,0.6637867195970184,0.42857142857142855,insufficient evidence,
+eICU-CRD,174,interoperability_exchange,Data exchange and interoperability,0.7654124073084054,0.8622014939420749,1.0,not ready,STD02<0.3
+eICU-CRD,174,quality_registry,Quality reporting and research registries,0.8333609907974694,0.8263608485554846,1.0,not ready,CMP05<0.5
+eICU-CRD,174,essential_foundations,Essential digital foundations,0.9249737120176754,0.8894826794049313,1.0,ready,
+eICU-CRD,175,general,General digital data maturity,0.8253389041657888,0.8253389041657888,0.9142857142857143,ready,
+eICU-CRD,175,ai_risk_prediction,Clinical risk prediction models,0.8674224107889403,0.8741414446719645,1.0,ready,
+eICU-CRD,175,early_warning,Continuous deterioration monitoring,0.7377800168158596,0.7926415979214865,1.0,not ready,CNT01<0.5
+eICU-CRD,175,medication_safety,Medication safety and pharmacovigilance,0.6679419292786367,0.606700662677593,0.42857142857142855,insufficient evidence,
+eICU-CRD,175,interoperability_exchange,Data exchange and interoperability,0.7447699348106933,0.8452483869882567,1.0,not ready,STD02<0.3
+eICU-CRD,175,quality_registry,Quality reporting and research registries,0.7933314045368848,0.790491043128619,1.0,not ready,CMP05<0.5
+eICU-CRD,175,essential_foundations,Essential digital foundations,0.8933854072842308,0.8516072584087492,1.0,ready,
+eICU-CRD,176,general,General digital data maturity,0.8333969777024289,0.8333969777024289,0.9142857142857143,ready,
+eICU-CRD,176,ai_risk_prediction,Clinical risk prediction models,0.8446254335130666,0.8438703700597328,1.0,ready,
+eICU-CRD,176,early_warning,Continuous deterioration monitoring,0.8011259590359705,0.8087410814920908,1.0,ready,
+eICU-CRD,176,medication_safety,Medication safety and pharmacovigilance,0.6756942613877323,0.6108331136652787,0.42857142857142855,insufficient evidence,
+eICU-CRD,176,interoperability_exchange,Data exchange and interoperability,0.7381322831253976,0.840459936366534,1.0,not ready,STD02<0.3
+eICU-CRD,176,quality_registry,Quality reporting and research registries,0.7813421076796632,0.7636683354062065,1.0,not ready,CMP05<0.5
+eICU-CRD,176,essential_foundations,Essential digital foundations,0.8659215609011625,0.8139409510603645,1.0,ready,
+eICU-CRD,179,general,General digital data maturity,0.775891850834351,0.775891850834351,0.8857142857142857,ready,
+eICU-CRD,179,ai_risk_prediction,Clinical risk prediction models,0.7930515218753638,0.8014544816387807,0.9523809523809523,ready,
+eICU-CRD,179,early_warning,Continuous deterioration monitoring,0.6850590783764462,0.7761207879925485,1.0,not ready,CNT01<0.5
+eICU-CRD,179,medication_safety,Medication safety and pharmacovigilance,0.7821643228455794,0.7385971874146952,0.42857142857142855,insufficient evidence,
+eICU-CRD,179,interoperability_exchange,Data exchange and interoperability,0.7494537642161672,0.8494844764679031,1.0,not ready,STD02<0.3
+eICU-CRD,179,quality_registry,Quality reporting and research registries,0.7689072943950888,0.7768698974887517,1.0,not ready,CMP05<0.5
+eICU-CRD,179,essential_foundations,Essential digital foundations,0.8873247257267058,0.8343202559404183,1.0,ready,
+eICU-CRD,180,general,General digital data maturity,0.8959835318377611,0.8959835318377611,0.8857142857142857,ready,
+eICU-CRD,180,ai_risk_prediction,Clinical risk prediction models,0.9558804752811833,0.9545214318017282,0.9523809523809523,ready,
+eICU-CRD,180,early_warning,Continuous deterioration monitoring,0.8675425548305079,0.8863725829013573,1.0,ready,
+eICU-CRD,180,medication_safety,Medication safety and pharmacovigilance,0.6877883338972857,0.6253460006767428,0.42857142857142855,insufficient evidence,
+eICU-CRD,180,interoperability_exchange,Data exchange and interoperability,0.7494930897033311,0.8494982792154626,1.0,not ready,STD02<0.3
+eICU-CRD,180,quality_registry,Quality reporting and research registries,0.8946152786506194,0.8684697866699026,1.0,ready,
+eICU-CRD,180,essential_foundations,Essential digital foundations,0.9716550336741133,0.9614560425080736,1.0,ready,
+eICU-CRD,181,general,General digital data maturity,0.8853775153138408,0.8853775153138408,0.9142857142857143,ready,
+eICU-CRD,181,ai_risk_prediction,Clinical risk prediction models,0.9397631526510919,0.9326236603675595,1.0,ready,
+eICU-CRD,181,early_warning,Continuous deterioration monitoring,0.8581040544942183,0.8777436512967952,1.0,ready,
+eICU-CRD,181,medication_safety,Medication safety and pharmacovigilance,0.6855776494287454,0.6226931793144946,0.42857142857142855,insufficient evidence,
+eICU-CRD,181,interoperability_exchange,Data exchange and interoperability,0.7456558956724264,0.8464340458061261,1.0,not ready,STD02<0.3
+eICU-CRD,181,quality_registry,Quality reporting and research registries,0.8801824485421521,0.8577431849205531,1.0,ready,
+eICU-CRD,181,essential_foundations,Essential digital foundations,0.9599625259038892,0.9443287482360112,1.0,ready,
+eICU-CRD,182,general,General digital data maturity,0.808167362608746,0.808167362608746,0.9142857142857143,ready,
+eICU-CRD,182,ai_risk_prediction,Clinical risk prediction models,0.8505781213096927,0.8446880193275387,1.0,ready,
+eICU-CRD,182,early_warning,Continuous deterioration monitoring,0.6865399996859847,0.7499233577477984,1.0,not ready,CNT01<0.5
+eICU-CRD,182,medication_safety,Medication safety and pharmacovigilance,0.6836534696215487,0.6203841635458586,0.42857142857142855,insufficient evidence,
+eICU-CRD,182,interoperability_exchange,Data exchange and interoperability,0.7611293937276676,0.858703669998995,1.0,not ready,STD02<0.3
+eICU-CRD,182,quality_registry,Quality reporting and research registries,0.789747536587727,0.7853645616609982,1.0,not ready,CMP05<0.5
+eICU-CRD,182,essential_foundations,Essential digital foundations,0.8794603764848555,0.8317457196936289,1.0,ready,
+eICU-CRD,183,general,General digital data maturity,0.8727369851185356,0.8727369851185356,0.9142857142857143,ready,
+eICU-CRD,183,ai_risk_prediction,Clinical risk prediction models,0.9421929154687858,0.9292146760693262,1.0,ready,
+eICU-CRD,183,early_warning,Continuous deterioration monitoring,0.8022513569543497,0.8489187058994698,1.0,ready,
+eICU-CRD,183,medication_safety,Medication safety and pharmacovigilance,0.7032728846403659,0.643927461568439,0.42857142857142855,insufficient evidence,
+eICU-CRD,183,interoperability_exchange,Data exchange and interoperability,0.7590619201021734,0.8571300947649123,1.0,not ready,STD02<0.3
+eICU-CRD,183,quality_registry,Quality reporting and research registries,0.8414576811229926,0.8334515681171873,1.0,not ready,CMP05<0.5
+eICU-CRD,183,essential_foundations,Essential digital foundations,0.9340728952603435,0.9111771019014389,1.0,ready,
+eICU-CRD,184,general,General digital data maturity,0.9049134728717262,0.9049134728717262,0.9142857142857143,ready,
+eICU-CRD,184,ai_risk_prediction,Clinical risk prediction models,0.9686485466854026,0.9647678701770241,1.0,ready,
+eICU-CRD,184,early_warning,Continuous deterioration monitoring,0.869421915321792,0.8886880086040966,1.0,ready,
+eICU-CRD,184,medication_safety,Medication safety and pharmacovigilance,0.6944721191661875,0.6333665429994252,0.42857142857142855,insufficient evidence,
+eICU-CRD,184,interoperability_exchange,Data exchange and interoperability,0.7562506855016734,0.8548490811990265,1.0,not ready,STD02<0.3
+eICU-CRD,184,quality_registry,Quality reporting and research registries,0.8899211792061155,0.8664184843648929,1.0,ready,
+eICU-CRD,184,essential_foundations,Essential digital foundations,0.9685269566237853,0.9572459880375979,1.0,ready,
+eICU-CRD,188,general,General digital data maturity,0.8833432613661152,0.8833432613661152,0.9142857142857143,ready,
+eICU-CRD,188,ai_risk_prediction,Clinical risk prediction models,0.9596275390736801,0.9506045727825582,1.0,ready,
+eICU-CRD,188,early_warning,Continuous deterioration monitoring,0.8920089360097689,0.9108566242003142,1.0,ready,
+eICU-CRD,188,medication_safety,Medication safety and pharmacovigilance,0.6536692903754157,0.5844031484504988,0.42857142857142855,insufficient evidence,
+eICU-CRD,188,interoperability_exchange,Data exchange and interoperability,0.7028038239386204,0.8119132473777964,1.0,not ready,STD02<0.3
+eICU-CRD,188,quality_registry,Quality reporting and research registries,0.8363381071999199,0.811565390213262,1.0,ready,
+eICU-CRD,188,essential_foundations,Essential digital foundations,0.9502795856029538,0.9348785232394468,1.0,ready,
+eICU-CRD,194,general,General digital data maturity,0.8328829241348852,0.8328829241348852,0.9142857142857143,ready,
+eICU-CRD,194,ai_risk_prediction,Clinical risk prediction models,0.823631544920366,0.8746220435404416,1.0,not ready,CMP04<0.8
+eICU-CRD,194,early_warning,Continuous deterioration monitoring,0.8385427291257603,0.8692500750770227,1.0,ready,
+eICU-CRD,194,medication_safety,Medication safety and pharmacovigilance,0.5782866514052556,0.4939439816863067,0.42857142857142855,insufficient evidence,
+eICU-CRD,194,interoperability_exchange,Data exchange and interoperability,0.6894335831240936,0.80152029756927,1.0,not ready,STD02<0.3
+eICU-CRD,194,quality_registry,Quality reporting and research registries,0.8076983354966998,0.7974996507934228,1.0,not ready,CMP04<0.6
+eICU-CRD,194,essential_foundations,Essential digital foundations,0.8964272152920508,0.9112003853984948,1.0,ready,
+eICU-CRD,195,general,General digital data maturity,0.939098477561272,0.939098477561272,0.9142857142857143,ready,
+eICU-CRD,195,ai_risk_prediction,Clinical risk prediction models,0.9806425156011217,0.9752900791124851,1.0,ready,
+eICU-CRD,195,early_warning,Continuous deterioration monitoring,0.9666098929878373,0.9710371548014928,1.0,ready,
+eICU-CRD,195,medication_safety,Medication safety and pharmacovigilance,0.8327730942584352,0.7993277131101222,0.42857142857142855,insufficient evidence,
+eICU-CRD,195,interoperability_exchange,Data exchange and interoperability,0.788172340022757,0.8803313474447947,1.0,not ready,STD02<0.3
+eICU-CRD,195,quality_registry,Quality reporting and research registries,0.8766000659524505,0.8669804303682905,1.0,ready,
+eICU-CRD,195,essential_foundations,Essential digital foundations,0.9565522855619482,0.9418564572551585,1.0,ready,
+eICU-CRD,196,general,General digital data maturity,0.9184701722144939,0.9184701722144939,0.9142857142857143,ready,
+eICU-CRD,196,ai_risk_prediction,Clinical risk prediction models,0.9300266715011768,0.9297395720498219,1.0,ready,
+eICU-CRD,196,early_warning,Continuous deterioration monitoring,0.9524626059981209,0.9651497342437514,1.0,ready,
+eICU-CRD,196,medication_safety,Medication safety and pharmacovigilance,0.8329073430315255,0.7994888116378306,0.42857142857142855,insufficient evidence,
+eICU-CRD,196,interoperability_exchange,Data exchange and interoperability,0.779405413142695,0.8734452656876662,1.0,not ready,STD02<0.3
+eICU-CRD,196,quality_registry,Quality reporting and research registries,0.9009909227244023,0.8830912149148197,1.0,ready,
+eICU-CRD,196,essential_foundations,Essential digital foundations,0.9718941579192345,0.9645334457969931,1.0,ready,
+eICU-CRD,197,general,General digital data maturity,0.9249794760971546,0.9249794760971546,0.9142857142857143,ready,
+eICU-CRD,197,ai_risk_prediction,Clinical risk prediction models,0.9536139296331706,0.9479857072494051,1.0,ready,
+eICU-CRD,197,early_warning,Continuous deterioration monitoring,0.9523798454070984,0.9600887611235045,1.0,ready,
+eICU-CRD,197,medication_safety,Medication safety and pharmacovigilance,0.8195503080897346,0.7914431097292566,0.42857142857142855,insufficient evidence,
+eICU-CRD,197,interoperability_exchange,Data exchange and interoperability,0.7863635449969963,0.8788747402661032,1.0,not ready,STD02<0.3
+eICU-CRD,197,quality_registry,Quality reporting and research registries,0.8937261410478132,0.8760200848536898,1.0,ready,
+eICU-CRD,197,essential_foundations,Essential digital foundations,0.9631724786810483,0.9516783896196669,1.0,ready,
+eICU-CRD,198,general,General digital data maturity,0.941363845397246,0.941363845397246,0.9142857142857143,ready,
+eICU-CRD,198,ai_risk_prediction,Clinical risk prediction models,0.9813745797375834,0.9772416601907038,1.0,ready,
+eICU-CRD,198,early_warning,Continuous deterioration monitoring,0.9674389461559825,0.9712648811541136,1.0,ready,
+eICU-CRD,198,medication_safety,Medication safety and pharmacovigilance,0.8327242829039142,0.799269139484697,0.42857142857142855,insufficient evidence,
+eICU-CRD,198,interoperability_exchange,Data exchange and interoperability,0.7844818046779742,0.8771819751207832,1.0,not ready,STD02<0.3
+eICU-CRD,198,quality_registry,Quality reporting and research registries,0.886603729489984,0.8733727948575359,1.0,ready,
+eICU-CRD,198,essential_foundations,Essential digital foundations,0.9590635210523932,0.9486696081544771,1.0,ready,
+eICU-CRD,199,general,General digital data maturity,0.9120904913179345,0.9120904913179345,0.9142857142857143,ready,
+eICU-CRD,199,ai_risk_prediction,Clinical risk prediction models,0.953384046501684,0.933423777922373,1.0,ready,
+eICU-CRD,199,early_warning,Continuous deterioration monitoring,0.9280098104784444,0.9317269030563142,1.0,ready,
+eICU-CRD,199,medication_safety,Medication safety and pharmacovigilance,0.8203158075342225,0.784378969041067,0.42857142857142855,insufficient evidence,
+eICU-CRD,199,interoperability_exchange,Data exchange and interoperability,0.7853228602838045,0.8781186480144845,1.0,not ready,STD02<0.3
+eICU-CRD,199,quality_registry,Quality reporting and research registries,0.8275526941983864,0.8147989970567951,1.0,not ready,CMP05<0.5
+eICU-CRD,199,essential_foundations,Essential digital foundations,0.91870086830654,0.8805824776853461,1.0,ready,
+eICU-CRD,200,general,General digital data maturity,0.9335658522864091,0.9335658522864091,0.8857142857142857,ready,
+eICU-CRD,200,ai_risk_prediction,Clinical risk prediction models,0.9733308030479748,0.9654216612776559,0.9523809523809523,ready,
+eICU-CRD,200,early_warning,Continuous deterioration monitoring,0.9423460246603179,0.9489707742161343,1.0,ready,
+eICU-CRD,200,medication_safety,Medication safety and pharmacovigilance,0.8129905096620845,0.7755886115945014,0.42857142857142855,insufficient evidence,
+eICU-CRD,200,interoperability_exchange,Data exchange and interoperability,0.7822111597774272,0.8756177558311616,1.0,not ready,STD02<0.3
+eICU-CRD,200,quality_registry,Quality reporting and research registries,0.9129735240810426,0.8862151232772135,1.0,ready,
+eICU-CRD,200,essential_foundations,Essential digital foundations,0.9769879440460572,0.9708630672090137,1.0,ready,
+eICU-CRD,201,general,General digital data maturity,0.8477803090279626,0.8477803090279626,0.8857142857142857,ready,
+eICU-CRD,201,ai_risk_prediction,Clinical risk prediction models,0.8518446032150587,0.8733269046530459,0.9523809523809523,ready,
+eICU-CRD,201,early_warning,Continuous deterioration monitoring,0.7910788384108073,0.8372134863879095,1.0,ready,
+eICU-CRD,201,medication_safety,Medication safety and pharmacovigilance,0.6665032947396359,0.599803953687563,0.42857142857142855,insufficient evidence,
+eICU-CRD,201,interoperability_exchange,Data exchange and interoperability,0.7507150395166047,0.850565561571749,1.0,not ready,STD02<0.3
+eICU-CRD,201,quality_registry,Quality reporting and research registries,0.8976024880449248,0.8786656585060846,1.0,ready,
+eICU-CRD,201,essential_foundations,Essential digital foundations,0.9684266116214152,0.9597530521735996,1.0,ready,
+eICU-CRD,202,general,General digital data maturity,0.8876339237696499,0.8876339237696499,0.8857142857142857,ready,
+eICU-CRD,202,ai_risk_prediction,Clinical risk prediction models,0.9172023565327393,0.8905738844171084,0.9523809523809523,ready,
+eICU-CRD,202,early_warning,Continuous deterioration monitoring,0.8877705881842115,0.8643988025817821,1.0,ready,
+eICU-CRD,202,medication_safety,Medication safety and pharmacovigilance,0.8156806569203887,0.7788167883044665,0.42857142857142855,insufficient evidence,
+eICU-CRD,202,interoperability_exchange,Data exchange and interoperability,0.7772667939979441,0.871696856010512,1.0,not ready,STD02<0.3
+eICU-CRD,202,quality_registry,Quality reporting and research registries,0.7905990318108878,0.7640990760507596,1.0,not ready,CMP05<0.5
+eICU-CRD,202,essential_foundations,Essential digital foundations,0.8731269029597509,0.8139645250184562,1.0,ready,
+eICU-CRD,203,general,General digital data maturity,0.8686073589659924,0.8686073589659924,0.8857142857142857,ready,
+eICU-CRD,203,ai_risk_prediction,Clinical risk prediction models,0.9105708277884352,0.9199484407010251,0.9523809523809523,ready,
+eICU-CRD,203,early_warning,Continuous deterioration monitoring,0.8030204767718457,0.846871955498975,1.0,ready,
+eICU-CRD,203,medication_safety,Medication safety and pharmacovigilance,0.6665775346701429,0.5998930416041715,0.42857142857142855,insufficient evidence,
+eICU-CRD,203,interoperability_exchange,Data exchange and interoperability,0.7553998568178097,0.8543141239516612,1.0,not ready,STD02<0.3
+eICU-CRD,203,quality_registry,Quality reporting and research registries,0.8759608607753597,0.8644541983259173,1.0,ready,
+eICU-CRD,203,essential_foundations,Essential digital foundations,0.9589851674974369,0.9395513602706043,1.0,ready,
+eICU-CRD,204,general,General digital data maturity,0.8871698969474887,0.8871698969474887,0.8857142857142857,ready,
+eICU-CRD,204,ai_risk_prediction,Clinical risk prediction models,0.9325841980560042,0.9295703327376352,0.9523809523809523,ready,
+eICU-CRD,204,early_warning,Continuous deterioration monitoring,0.8200058342523612,0.8579048322586995,1.0,ready,
+eICU-CRD,204,medication_safety,Medication safety and pharmacovigilance,0.663801011548195,0.5982017805990718,0.42857142857142855,insufficient evidence,
+eICU-CRD,204,interoperability_exchange,Data exchange and interoperability,0.7807744822032474,0.8743138254342175,1.0,not ready,STD02<0.3
+eICU-CRD,204,quality_registry,Quality reporting and research registries,0.9104281492738238,0.8920138979556012,1.0,ready,
+eICU-CRD,204,essential_foundations,Essential digital foundations,0.9768881688452709,0.974207140115418,1.0,ready,
+eICU-CRD,205,general,General digital data maturity,0.8417046026312636,0.8417046026312636,0.8857142857142857,ready,
+eICU-CRD,205,ai_risk_prediction,Clinical risk prediction models,0.8395311457646194,0.8405053082594225,0.9523809523809523,ready,
+eICU-CRD,205,early_warning,Continuous deterioration monitoring,0.7773990079145903,0.8382526102522343,1.0,not ready,CNT01<0.5
+eICU-CRD,205,medication_safety,Medication safety and pharmacovigilance,0.7778619175453739,0.7631082864170567,0.42857142857142855,insufficient evidence,
+eICU-CRD,205,interoperability_exchange,Data exchange and interoperability,0.7836935333045348,0.8768606014026374,1.0,not ready,STD02<0.3
+eICU-CRD,205,quality_registry,Quality reporting and research registries,0.8466505626447101,0.837043299486183,1.0,ready,
+eICU-CRD,205,essential_foundations,Essential digital foundations,0.9199250443113054,0.8932337853275764,1.0,ready,
+eICU-CRD,206,general,General digital data maturity,0.8802451519070327,0.8802451519070327,0.9142857142857143,ready,
+eICU-CRD,206,ai_risk_prediction,Clinical risk prediction models,0.9134679468126056,0.8808506966604978,1.0,ready,
+eICU-CRD,206,early_warning,Continuous deterioration monitoring,0.8943695284588966,0.8686120741292781,1.0,ready,
+eICU-CRD,206,medication_safety,Medication safety and pharmacovigilance,0.81289889947575,0.7754786793709,0.42857142857142855,insufficient evidence,
+eICU-CRD,206,interoperability_exchange,Data exchange and interoperability,0.7749775226005622,0.8697994764684914,1.0,not ready,STD02<0.3
+eICU-CRD,206,quality_registry,Quality reporting and research registries,0.7646294685865644,0.7440048397202917,1.0,not ready,CMP05<0.5
+eICU-CRD,206,essential_foundations,Essential digital foundations,0.8555969205147761,0.7894863300897681,1.0,ready,
+eICU-CRD,207,general,General digital data maturity,0.7825778299642374,0.7825778299642374,0.9142857142857143,ready,
+eICU-CRD,207,ai_risk_prediction,Clinical risk prediction models,0.8277521940006646,0.8525892794420374,1.0,ready,
+eICU-CRD,207,early_warning,Continuous deterioration monitoring,0.8045914046385553,0.8572577225746556,1.0,not ready,CNT01<0.5
+eICU-CRD,207,medication_safety,Medication safety and pharmacovigilance,0.3940327869498789,0.4728393443398547,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,207,interoperability_exchange,Data exchange and interoperability,0.7800156382973883,0.8739760076648544,1.0,not ready,STD02<0.3
+eICU-CRD,207,quality_registry,Quality reporting and research registries,0.7619210406983001,0.7671750202491986,1.0,not ready,CMP05<0.5
+eICU-CRD,207,essential_foundations,Essential digital foundations,0.8798479796242464,0.842750172480279,1.0,ready,
+eICU-CRD,208,general,General digital data maturity,0.8581781029677923,0.8581781029677923,0.9142857142857143,ready,
+eICU-CRD,208,ai_risk_prediction,Clinical risk prediction models,0.9162065335501675,0.9257001756383388,1.0,ready,
+eICU-CRD,208,early_warning,Continuous deterioration monitoring,0.8977591297406539,0.9103061168921679,1.0,ready,
+eICU-CRD,208,medication_safety,Medication safety and pharmacovigilance,0.4057245780011611,0.48686949360139326,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,208,interoperability_exchange,Data exchange and interoperability,0.7684288156341618,0.8634673171453244,1.0,not ready,STD02<0.3
+eICU-CRD,208,quality_registry,Quality reporting and research registries,0.8789302581887216,0.8614794004962586,1.0,ready,
+eICU-CRD,208,essential_foundations,Essential digital foundations,0.9593456951227496,0.9465615862076303,1.0,ready,
+eICU-CRD,209,general,General digital data maturity,0.8096724164431065,0.8096724164431065,0.8857142857142857,ready,
+eICU-CRD,209,ai_risk_prediction,Clinical risk prediction models,0.8746123004727439,0.8600922487148454,0.9523809523809523,ready,
+eICU-CRD,209,early_warning,Continuous deterioration monitoring,0.8629085551929024,0.8733875936371271,1.0,ready,
+eICU-CRD,209,medication_safety,Medication safety and pharmacovigilance,0.35495630342267187,0.42594756410720624,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,209,interoperability_exchange,Data exchange and interoperability,0.7446943961319683,0.8456624699367097,1.0,not ready,STD02<0.3
+eICU-CRD,209,quality_registry,Quality reporting and research registries,0.8503052477566104,0.8249891951396792,1.0,ready,
+eICU-CRD,209,essential_foundations,Essential digital foundations,0.9374740728632251,0.9104850241793632,1.0,ready,
+eICU-CRD,210,general,General digital data maturity,0.8461561928968595,0.8461561928968595,0.9142857142857143,ready,
+eICU-CRD,210,ai_risk_prediction,Clinical risk prediction models,0.9038760826194644,0.9197933597981746,1.0,ready,
+eICU-CRD,210,early_warning,Continuous deterioration monitoring,0.8970628326089766,0.9151444427255871,1.0,ready,
+eICU-CRD,210,medication_safety,Medication safety and pharmacovigilance,0.40037180285041174,0.48044616342049407,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,210,interoperability_exchange,Data exchange and interoperability,0.7667599074295268,0.8633602707863013,1.0,not ready,STD02<0.3
+eICU-CRD,210,quality_registry,Quality reporting and research registries,0.861329861730119,0.8483046043947922,1.0,ready,
+eICU-CRD,210,essential_foundations,Essential digital foundations,0.9546240978890493,0.9356636580007872,1.0,ready,
+eICU-CRD,212,general,General digital data maturity,0.853128977858367,0.853128977858367,0.8571428571428571,ready,
+eICU-CRD,212,ai_risk_prediction,Clinical risk prediction models,0.9005904846146685,0.8701676766337587,0.9047619047619048,ready,
+eICU-CRD,212,early_warning,Continuous deterioration monitoring,0.8116244692156449,0.8231158624494326,1.0,ready,
+eICU-CRD,212,medication_safety,Medication safety and pharmacovigilance,0.8318031264963769,0.7981637517956524,0.42857142857142855,insufficient evidence,
+eICU-CRD,212,interoperability_exchange,Data exchange and interoperability,0.7747308997953033,0.8697847198362426,1.0,not ready,STD02<0.3
+eICU-CRD,212,quality_registry,Quality reporting and research registries,0.7176938620017952,0.7078797302208655,1.0,not ready,CMP05<0.5
+eICU-CRD,212,essential_foundations,Essential digital foundations,0.7908898365922323,0.727683868879149,1.0,ready,
+eICU-CRD,215,general,General digital data maturity,0.918589208173324,0.918589208173324,0.9142857142857143,ready,
+eICU-CRD,215,ai_risk_prediction,Clinical risk prediction models,0.9339836263384333,0.9354383585892075,1.0,ready,
+eICU-CRD,215,early_warning,Continuous deterioration monitoring,0.9191066806755697,0.9346624131754462,1.0,ready,
+eICU-CRD,215,medication_safety,Medication safety and pharmacovigilance,0.8316730912085385,0.7980077094502462,0.42857142857142855,insufficient evidence,
+eICU-CRD,215,interoperability_exchange,Data exchange and interoperability,0.7590944925264572,0.85719257299002,1.0,not ready,STD02<0.3
+eICU-CRD,215,quality_registry,Quality reporting and research registries,0.9002124994203615,0.8804856108959356,1.0,ready,
+eICU-CRD,215,essential_foundations,Essential digital foundations,0.9328024292994548,0.9344894569094494,1.0,ready,
+eICU-CRD,217,general,General digital data maturity,0.9051998812528712,0.9051998812528712,0.9142857142857143,ready,
+eICU-CRD,217,ai_risk_prediction,Clinical risk prediction models,0.9242877854753327,0.9242284521574761,1.0,ready,
+eICU-CRD,217,early_warning,Continuous deterioration monitoring,0.909589240396752,0.9309751139930137,1.0,ready,
+eICU-CRD,217,medication_safety,Medication safety and pharmacovigilance,0.832104644752051,0.7985255737024612,0.42857142857142855,insufficient evidence,
+eICU-CRD,217,interoperability_exchange,Data exchange and interoperability,0.7581795707650573,0.8564736743416981,1.0,not ready,STD02<0.3
+eICU-CRD,217,quality_registry,Quality reporting and research registries,0.8839639933184371,0.8726791480342708,1.0,ready,
+eICU-CRD,217,essential_foundations,Essential digital foundations,0.9211979443612807,0.9182140739435067,1.0,ready,
+eICU-CRD,220,general,General digital data maturity,0.90797760968981,0.90797760968981,0.9142857142857143,ready,
+eICU-CRD,220,ai_risk_prediction,Clinical risk prediction models,0.9258099039978853,0.918403567991762,1.0,ready,
+eICU-CRD,220,early_warning,Continuous deterioration monitoring,0.9162715380139188,0.934504967954758,1.0,ready,
+eICU-CRD,220,medication_safety,Medication safety and pharmacovigilance,0.8318547115269862,0.7982256538323835,0.42857142857142855,insufficient evidence,
+eICU-CRD,220,interoperability_exchange,Data exchange and interoperability,0.7534652052851604,0.8527551218895187,1.0,not ready,STD02<0.3
+eICU-CRD,220,quality_registry,Quality reporting and research registries,0.90292234954636,0.8843153346670346,1.0,ready,
+eICU-CRD,220,essential_foundations,Essential digital foundations,0.9336839748463596,0.9348003700579737,1.0,ready,
+eICU-CRD,224,general,General digital data maturity,0.9098549151197196,0.9098549151197196,0.9142857142857143,ready,
+eICU-CRD,224,ai_risk_prediction,Clinical risk prediction models,0.8851399558730632,0.9086211114729477,1.0,ready,
+eICU-CRD,224,early_warning,Continuous deterioration monitoring,0.912925003849908,0.93241198818935,1.0,ready,
+eICU-CRD,224,medication_safety,Medication safety and pharmacovigilance,0.83093507387774,0.7971220886532879,0.42857142857142855,insufficient evidence,
+eICU-CRD,224,interoperability_exchange,Data exchange and interoperability,0.7716154438606593,0.8672197536356159,1.0,not ready,STD02<0.3
+eICU-CRD,224,quality_registry,Quality reporting and research registries,0.9031743056001891,0.8861186352466816,1.0,ready,
+eICU-CRD,224,essential_foundations,Essential digital foundations,0.929127170505771,0.9377784567827119,1.0,ready,
+eICU-CRD,226,general,General digital data maturity,0.9132060697768607,0.9132060697768607,0.9142857142857143,ready,
+eICU-CRD,226,ai_risk_prediction,Clinical risk prediction models,0.872573255323044,0.9045581640215306,1.0,not ready,CMP04<0.8
+eICU-CRD,226,early_warning,Continuous deterioration monitoring,0.9526630919702974,0.9604974337139657,1.0,ready,
+eICU-CRD,226,medication_safety,Medication safety and pharmacovigilance,0.8332219293263371,0.7998663151916044,0.42857142857142855,insufficient evidence,
+eICU-CRD,226,interoperability_exchange,Data exchange and interoperability,0.779380311182938,0.8734791082494503,1.0,not ready,STD02<0.3
+eICU-CRD,226,quality_registry,Quality reporting and research registries,0.8521787752392965,0.8443671652573692,1.0,not ready,CMP04<0.6
+eICU-CRD,226,essential_foundations,Essential digital foundations,0.90121552382463,0.9154744158736283,1.0,ready,
+eICU-CRD,227,general,General digital data maturity,0.9205822210559367,0.9205822210559367,0.9142857142857143,ready,
+eICU-CRD,227,ai_risk_prediction,Clinical risk prediction models,0.9070278046988536,0.9161790800098427,1.0,not ready,CMP04<0.8
+eICU-CRD,227,early_warning,Continuous deterioration monitoring,0.9562092338362871,0.9583679935651105,1.0,ready,
+eICU-CRD,227,medication_safety,Medication safety and pharmacovigilance,0.8329513783941115,0.7995416540729338,0.42857142857142855,insufficient evidence,
+eICU-CRD,227,interoperability_exchange,Data exchange and interoperability,0.7809211312504719,0.8746741318920233,1.0,not ready,STD02<0.3
+eICU-CRD,227,quality_registry,Quality reporting and research registries,0.8759051019738976,0.8590164054023482,1.0,ready,
+eICU-CRD,227,essential_foundations,Essential digital foundations,0.9314125371085571,0.9352449815927454,1.0,ready,
+eICU-CRD,243,general,General digital data maturity,0.8987221864973554,0.8987221864973554,0.9142857142857143,ready,
+eICU-CRD,243,ai_risk_prediction,Clinical risk prediction models,0.9162198540380336,0.908459692541604,1.0,ready,
+eICU-CRD,243,early_warning,Continuous deterioration monitoring,0.93606644447717,0.9476741729800724,1.0,ready,
+eICU-CRD,243,medication_safety,Medication safety and pharmacovigilance,0.7777015837802069,0.7332419005362484,0.42857142857142855,insufficient evidence,
+eICU-CRD,243,interoperability_exchange,Data exchange and interoperability,0.743300793541746,0.8442890652165126,1.0,not ready,STD02<0.3
+eICU-CRD,243,quality_registry,Quality reporting and research registries,0.8887714729708948,0.8554273874707174,1.0,ready,
+eICU-CRD,243,essential_foundations,Essential digital foundations,0.9764042386540309,0.9693966278273919,1.0,ready,
+eICU-CRD,244,general,General digital data maturity,0.9182736150386789,0.9182736150386789,0.9142857142857143,ready,
+eICU-CRD,244,ai_risk_prediction,Clinical risk prediction models,0.9482781803799664,0.9374900464342039,1.0,ready,
+eICU-CRD,244,early_warning,Continuous deterioration monitoring,0.9236224411215619,0.9324212113121831,1.0,ready,
+eICU-CRD,244,medication_safety,Medication safety and pharmacovigilance,0.7971250276271521,0.7565500331525825,0.42857142857142855,insufficient evidence,
+eICU-CRD,244,interoperability_exchange,Data exchange and interoperability,0.7508869454607935,0.8505486792245607,1.0,not ready,STD02<0.3
+eICU-CRD,244,quality_registry,Quality reporting and research registries,0.8903850184390811,0.855265765586283,1.0,ready,
+eICU-CRD,244,essential_foundations,Essential digital foundations,0.9683066059458313,0.954550154576076,1.0,ready,
+eICU-CRD,245,general,General digital data maturity,0.9070219552464085,0.9070219552464085,0.9142857142857143,ready,
+eICU-CRD,245,ai_risk_prediction,Clinical risk prediction models,0.9214085948497754,0.9158956566828342,1.0,ready,
+eICU-CRD,245,early_warning,Continuous deterioration monitoring,0.9199786289073544,0.9354951498670155,1.0,ready,
+eICU-CRD,245,medication_safety,Medication safety and pharmacovigilance,0.8024935806664845,0.7629922967997815,0.42857142857142855,insufficient evidence,
+eICU-CRD,245,interoperability_exchange,Data exchange and interoperability,0.7510105411582567,0.8496816529251893,1.0,not ready,STD02<0.3
+eICU-CRD,245,quality_registry,Quality reporting and research registries,0.9011492868612802,0.8683212131767895,1.0,ready,
+eICU-CRD,245,essential_foundations,Essential digital foundations,0.9742751853510924,0.9672718603238487,1.0,ready,
+eICU-CRD,246,general,General digital data maturity,0.8212086732307828,0.8212086732307828,0.8857142857142857,ready,
+eICU-CRD,246,ai_risk_prediction,Clinical risk prediction models,0.838941776326903,0.8636729714259211,0.9523809523809523,ready,
+eICU-CRD,246,early_warning,Continuous deterioration monitoring,0.8490274405099015,0.8794377545603205,1.0,ready,
+eICU-CRD,246,medication_safety,Medication safety and pharmacovigilance,0.7655613714385036,0.7186736457262043,0.42857142857142855,insufficient evidence,
+eICU-CRD,246,interoperability_exchange,Data exchange and interoperability,0.7191387337428672,0.8250225591107258,1.0,not ready,STD02<0.3
+eICU-CRD,246,quality_registry,Quality reporting and research registries,0.7492716067229319,0.7512395245056264,1.0,not ready,CMP05<0.5
+eICU-CRD,246,essential_foundations,Essential digital foundations,0.8918559830895639,0.8408540582240847,1.0,ready,
+eICU-CRD,248,general,General digital data maturity,0.9106601473756017,0.9106601473756017,0.9142857142857143,ready,
+eICU-CRD,248,ai_risk_prediction,Clinical risk prediction models,0.944652848472297,0.9344265116813809,1.0,ready,
+eICU-CRD,248,early_warning,Continuous deterioration monitoring,0.9386053615563631,0.9399460834607927,1.0,ready,
+eICU-CRD,248,medication_safety,Medication safety and pharmacovigilance,0.805515271623794,0.7666183259485528,0.42857142857142855,insufficient evidence,
+eICU-CRD,248,interoperability_exchange,Data exchange and interoperability,0.7527936785193716,0.8464631793071711,1.0,not ready,STD02<0.3
+eICU-CRD,248,quality_registry,Quality reporting and research registries,0.8552313029058596,0.8351176265294099,1.0,ready,
+eICU-CRD,248,essential_foundations,Essential digital foundations,0.9428104936714009,0.9254833256273245,1.0,ready,
+eICU-CRD,249,general,General digital data maturity,0.8809349378774814,0.8809349378774814,0.8857142857142857,ready,
+eICU-CRD,249,ai_risk_prediction,Clinical risk prediction models,0.8392086028685982,0.8669127092908991,0.9523809523809523,ready,
+eICU-CRD,249,early_warning,Continuous deterioration monitoring,0.9086898325640024,0.9108577746243537,1.0,ready,
+eICU-CRD,249,medication_safety,Medication safety and pharmacovigilance,0.8255974065640798,0.7907168878768956,0.42857142857142855,insufficient evidence,
+eICU-CRD,249,interoperability_exchange,Data exchange and interoperability,0.7721209100343427,0.8674329415287343,1.0,not ready,STD02<0.3
+eICU-CRD,249,quality_registry,Quality reporting and research registries,0.8689867515997945,0.8414019591917516,1.0,ready,
+eICU-CRD,249,essential_foundations,Essential digital foundations,0.9397376120506801,0.9136125241436351,1.0,ready,
+eICU-CRD,250,general,General digital data maturity,0.9022371627565471,0.9022371627565471,0.8857142857142857,ready,
+eICU-CRD,250,ai_risk_prediction,Clinical risk prediction models,0.9012324947878954,0.8989810511191832,0.9523809523809523,ready,
+eICU-CRD,250,early_warning,Continuous deterioration monitoring,0.9112255423076026,0.9407570989287711,1.0,ready,
+eICU-CRD,250,medication_safety,Medication safety and pharmacovigilance,0.8282901138304455,0.7939481365965346,0.42857142857142855,insufficient evidence,
+eICU-CRD,250,interoperability_exchange,Data exchange and interoperability,0.7694494401914481,0.8634482745750548,1.0,not ready,STD02<0.3
+eICU-CRD,250,quality_registry,Quality reporting and research registries,0.913152176441521,0.887911348148332,1.0,ready,
+eICU-CRD,250,essential_foundations,Essential digital foundations,0.9835322845360142,0.980053879105963,1.0,ready,
+eICU-CRD,251,general,General digital data maturity,0.8782027655895996,0.8782027655895996,0.8857142857142857,ready,
+eICU-CRD,251,ai_risk_prediction,Clinical risk prediction models,0.8245606031079941,0.8526831043438945,0.9523809523809523,ready,
+eICU-CRD,251,early_warning,Continuous deterioration monitoring,0.9113503739097734,0.9331859053243186,1.0,ready,
+eICU-CRD,251,medication_safety,Medication safety and pharmacovigilance,0.8291107292512332,0.7949328751014798,0.42857142857142855,insufficient evidence,
+eICU-CRD,251,interoperability_exchange,Data exchange and interoperability,0.7711596964783299,0.8663577318657965,1.0,not ready,STD02<0.3
+eICU-CRD,251,quality_registry,Quality reporting and research registries,0.9032448095343161,0.8766671962692537,1.0,ready,
+eICU-CRD,251,essential_foundations,Essential digital foundations,0.9717409726068867,0.9608108873578503,1.0,ready,
+eICU-CRD,252,general,General digital data maturity,0.9203239999948454,0.9203239999948454,0.9142857142857143,ready,
+eICU-CRD,252,ai_risk_prediction,Clinical risk prediction models,0.9530489599145662,0.9460574283655172,1.0,ready,
+eICU-CRD,252,early_warning,Continuous deterioration monitoring,0.9494210229023559,0.9485770318622526,1.0,ready,
+eICU-CRD,252,medication_safety,Medication safety and pharmacovigilance,0.8075593985633166,0.76907127827598,0.42857142857142855,insufficient evidence,
+eICU-CRD,252,interoperability_exchange,Data exchange and interoperability,0.7601885666913758,0.8544446942892417,1.0,not ready,STD02<0.3
+eICU-CRD,252,quality_registry,Quality reporting and research registries,0.862128294578056,0.838477631511097,1.0,ready,
+eICU-CRD,252,essential_foundations,Essential digital foundations,0.9496932559773726,0.929569013556454,1.0,ready,
+eICU-CRD,253,general,General digital data maturity,0.9034229415847319,0.9034229415847319,0.8857142857142857,ready,
+eICU-CRD,253,ai_risk_prediction,Clinical risk prediction models,0.9387917654701272,0.921091621104913,0.9523809523809523,ready,
+eICU-CRD,253,early_warning,Continuous deterioration monitoring,0.9197120099930154,0.9108915222517036,1.0,ready,
+eICU-CRD,253,medication_safety,Medication safety and pharmacovigilance,0.8052998851605415,0.7663598621926498,0.42857142857142855,insufficient evidence,
+eICU-CRD,253,interoperability_exchange,Data exchange and interoperability,0.7556952284744123,0.8492937724640198,1.0,not ready,STD02<0.3
+eICU-CRD,253,quality_registry,Quality reporting and research registries,0.8235065596911116,0.8040134935623621,1.0,ready,
+eICU-CRD,253,essential_foundations,Essential digital foundations,0.9083633110317816,0.8803862134004545,1.0,ready,
+eICU-CRD,254,general,General digital data maturity,0.8945409607670533,0.8945409607670533,0.9142857142857143,ready,
+eICU-CRD,254,ai_risk_prediction,Clinical risk prediction models,0.8849963765690949,0.9128056350830323,1.0,not ready,CMP04<0.8
+eICU-CRD,254,early_warning,Continuous deterioration monitoring,0.915041914583027,0.9458571857413102,1.0,ready,
+eICU-CRD,254,medication_safety,Medication safety and pharmacovigilance,0.8305624561382401,0.7966749473658881,0.42857142857142855,insufficient evidence,
+eICU-CRD,254,interoperability_exchange,Data exchange and interoperability,0.7809486869363617,0.8743257500836334,1.0,not ready,STD02<0.3
+eICU-CRD,254,quality_registry,Quality reporting and research registries,0.7881084484914039,0.8076726770952617,1.0,not ready,CMP05<0.5
+eICU-CRD,254,essential_foundations,Essential digital foundations,0.8730241411105043,0.8629074931083837,1.0,ready,
+eICU-CRD,256,general,General digital data maturity,0.864067297413899,0.864067297413899,0.8857142857142857,ready,
+eICU-CRD,256,ai_risk_prediction,Clinical risk prediction models,0.8898250419005403,0.890210067596085,0.9523809523809523,ready,
+eICU-CRD,256,early_warning,Continuous deterioration monitoring,0.7888686472413527,0.8295836457606962,1.0,ready,
+eICU-CRD,256,medication_safety,Medication safety and pharmacovigilance,0.6614986423437159,0.5937983708124591,0.42857142857142855,insufficient evidence,
+eICU-CRD,256,interoperability_exchange,Data exchange and interoperability,0.7684121533500208,0.864103126389448,1.0,not ready,STD02<0.3
+eICU-CRD,256,quality_registry,Quality reporting and research registries,0.8818958497883552,0.8637905113098892,1.0,ready,
+eICU-CRD,256,essential_foundations,Essential digital foundations,0.9435857841764309,0.9316274197582475,1.0,ready,
+eICU-CRD,258,general,General digital data maturity,0.9113060596518987,0.9113060596518987,0.8857142857142857,ready,
+eICU-CRD,258,ai_risk_prediction,Clinical risk prediction models,0.9271812473090943,0.9188436606754429,0.9523809523809523,ready,
+eICU-CRD,258,early_warning,Continuous deterioration monitoring,0.9309652387678966,0.9413971312945575,1.0,ready,
+eICU-CRD,258,medication_safety,Medication safety and pharmacovigilance,0.8263119455206615,0.7915743346247938,0.42857142857142855,insufficient evidence,
+eICU-CRD,258,interoperability_exchange,Data exchange and interoperability,0.7613284904494498,0.8589679939351218,1.0,not ready,STD02<0.3
+eICU-CRD,258,quality_registry,Quality reporting and research registries,0.8916860244583573,0.8663374227790203,1.0,ready,
+eICU-CRD,258,essential_foundations,Essential digital foundations,0.9583290281110864,0.9462226584516557,1.0,ready,
+eICU-CRD,259,general,General digital data maturity,0.9174021786094434,0.9174021786094434,0.9142857142857143,ready,
+eICU-CRD,259,ai_risk_prediction,Clinical risk prediction models,0.9353194319075843,0.9221526765590953,1.0,ready,
+eICU-CRD,259,early_warning,Continuous deterioration monitoring,0.9220517040482598,0.9190836220829048,1.0,ready,
+eICU-CRD,259,medication_safety,Medication safety and pharmacovigilance,0.8291923487029452,0.7950308184435343,0.42857142857142855,insufficient evidence,
+eICU-CRD,259,interoperability_exchange,Data exchange and interoperability,0.7726775183394818,0.8680618578211753,1.0,not ready,STD02<0.3
+eICU-CRD,259,quality_registry,Quality reporting and research registries,0.8728193407241082,0.8451140636505478,1.0,ready,
+eICU-CRD,259,essential_foundations,Essential digital foundations,0.9324262614639646,0.9154421192500773,1.0,ready,
+eICU-CRD,262,general,General digital data maturity,0.8991346302915904,0.8991346302915904,0.8857142857142857,ready,
+eICU-CRD,262,ai_risk_prediction,Clinical risk prediction models,0.8834341225664877,0.8902763034490566,0.9523809523809523,ready,
+eICU-CRD,262,early_warning,Continuous deterioration monitoring,0.902743763232346,0.8966651221258116,1.0,ready,
+eICU-CRD,262,medication_safety,Medication safety and pharmacovigilance,0.830953048783833,0.7971436585405995,0.42857142857142855,insufficient evidence,
+eICU-CRD,262,interoperability_exchange,Data exchange and interoperability,0.7668381479822955,0.863364219083878,1.0,not ready,STD02<0.3
+eICU-CRD,262,quality_registry,Quality reporting and research registries,0.848533972650087,0.821149092850753,1.0,ready,
+eICU-CRD,262,essential_foundations,Essential digital foundations,0.9035766106064839,0.882307670136841,1.0,ready,
+eICU-CRD,263,general,General digital data maturity,0.7953377425455723,0.7953377425455723,0.8571428571428571,ready,
+eICU-CRD,263,ai_risk_prediction,Clinical risk prediction models,0.6305607404518184,0.7477939561255916,0.9047619047619048,not ready,"CMP04<0.8, AIR01<0.3"
+eICU-CRD,263,early_warning,Continuous deterioration monitoring,0.7540643071679699,0.8172272332460493,1.0,not ready,CNT01<0.5
+eICU-CRD,263,medication_safety,Medication safety and pharmacovigilance,0.6848222637542754,0.6217867165051304,0.42857142857142855,insufficient evidence,
+eICU-CRD,263,interoperability_exchange,Data exchange and interoperability,0.756232409876834,0.8539536167743418,1.0,not ready,STD02<0.3
+eICU-CRD,263,quality_registry,Quality reporting and research registries,0.7833138539787978,0.8029477240549557,1.0,not ready,CMP04<0.6
+eICU-CRD,263,essential_foundations,Essential digital foundations,0.7947350395332848,0.8318367349152458,1.0,ready,
+eICU-CRD,264,general,General digital data maturity,0.9253975048399,0.9253975048399,0.9142857142857143,ready,
+eICU-CRD,264,ai_risk_prediction,Clinical risk prediction models,0.9543675705040491,0.9487574949318941,1.0,ready,
+eICU-CRD,264,early_warning,Continuous deterioration monitoring,0.947318694195318,0.9578474140703769,1.0,ready,
+eICU-CRD,264,medication_safety,Medication safety and pharmacovigilance,0.831118177771943,0.7973418133263316,0.42857142857142855,insufficient evidence,
+eICU-CRD,264,interoperability_exchange,Data exchange and interoperability,0.7766404348661902,0.8712585022160491,1.0,not ready,STD02<0.3
+eICU-CRD,264,quality_registry,Quality reporting and research registries,0.8816176060928715,0.8652061946702658,1.0,ready,
+eICU-CRD,264,essential_foundations,Essential digital foundations,0.9554747689924158,0.9422975350511332,1.0,ready,
+eICU-CRD,265,general,General digital data maturity,0.744635938425915,0.744635938425915,0.8571428571428571,conditional,
+eICU-CRD,265,ai_risk_prediction,Clinical risk prediction models,0.6263647807196636,0.6916955030996372,0.9047619047619048,not ready,CMP04<0.8
+eICU-CRD,265,early_warning,Continuous deterioration monitoring,0.5845362333136779,0.6719712023197822,1.0,not ready,"CNT01<0.5, CMP01<0.6"
+eICU-CRD,265,medication_safety,Medication safety and pharmacovigilance,0.8315522182786598,0.7978626619343916,0.42857142857142855,insufficient evidence,
+eICU-CRD,265,interoperability_exchange,Data exchange and interoperability,0.7720467906194275,0.8651884529037053,1.0,not ready,STD02<0.3
+eICU-CRD,265,quality_registry,Quality reporting and research registries,0.5919640325680724,0.6256244444838214,1.0,not ready,"CMP04<0.6, CMP05<0.5"
+eICU-CRD,265,essential_foundations,Essential digital foundations,0.6139711867031729,0.5979244968215445,1.0,conditional,
+eICU-CRD,266,general,General digital data maturity,0.9064821846188664,0.9064821846188664,0.8857142857142857,ready,
+eICU-CRD,266,ai_risk_prediction,Clinical risk prediction models,0.9134254816109664,0.9074982850388262,0.9523809523809523,ready,
+eICU-CRD,266,early_warning,Continuous deterioration monitoring,0.9035905479717854,0.8984614775807456,1.0,ready,
+eICU-CRD,266,medication_safety,Medication safety and pharmacovigilance,0.8267685505710768,0.7921222606852922,0.42857142857142855,insufficient evidence,
+eICU-CRD,266,interoperability_exchange,Data exchange and interoperability,0.7656996328230619,0.8624873866940519,1.0,not ready,STD02<0.3
+eICU-CRD,266,quality_registry,Quality reporting and research registries,0.8510252638781466,0.8220234916354361,1.0,ready,
+eICU-CRD,266,essential_foundations,Essential digital foundations,0.909032852090224,0.8869024889324281,1.0,ready,
+eICU-CRD,267,general,General digital data maturity,0.7705808811346491,0.7705808811346491,0.8857142857142857,ready,
+eICU-CRD,267,ai_risk_prediction,Clinical risk prediction models,0.5923663808867332,0.7063202475878225,0.9523809523809523,not ready,"CMP04<0.8, AIR01<0.3, PLS01<0.5"
+eICU-CRD,267,early_warning,Continuous deterioration monitoring,0.7717005626345248,0.7741104997178306,1.0,ready,
+eICU-CRD,267,medication_safety,Medication safety and pharmacovigilance,0.668361050132367,0.63166288978847,0.42857142857142855,insufficient evidence,
+eICU-CRD,267,interoperability_exchange,Data exchange and interoperability,0.7738569570720203,0.8690803625987499,1.0,not ready,STD02<0.3
+eICU-CRD,267,quality_registry,Quality reporting and research registries,0.717756396864141,0.7598508947137276,1.0,conditional,
+eICU-CRD,267,essential_foundations,Essential digital foundations,0.7219803501750018,0.778630247484725,1.0,ready,
+eICU-CRD,268,general,General digital data maturity,0.9133052931574613,0.9133052931574613,0.9142857142857143,ready,
+eICU-CRD,268,ai_risk_prediction,Clinical risk prediction models,0.9534570428842012,0.9540312580737703,1.0,ready,
+eICU-CRD,268,early_warning,Continuous deterioration monitoring,0.9204407304479667,0.9351140275507636,1.0,ready,
+eICU-CRD,268,medication_safety,Medication safety and pharmacovigilance,0.7775817032972934,0.733098043956752,0.42857142857142855,insufficient evidence,
+eICU-CRD,268,interoperability_exchange,Data exchange and interoperability,0.7683094686794772,0.8645784531482775,1.0,not ready,STD02<0.3
+eICU-CRD,268,quality_registry,Quality reporting and research registries,0.901646406399631,0.881400215751525,1.0,ready,
+eICU-CRD,268,essential_foundations,Essential digital foundations,0.9754334691463806,0.971871509768984,1.0,ready,
+eICU-CRD,269,general,General digital data maturity,0.9163971051764379,0.9163971051764379,0.9142857142857143,ready,
+eICU-CRD,269,ai_risk_prediction,Clinical risk prediction models,0.957196629287134,0.9471994132912892,1.0,ready,
+eICU-CRD,269,early_warning,Continuous deterioration monitoring,0.9029901928577906,0.9234388226089996,1.0,ready,
+eICU-CRD,269,medication_safety,Medication safety and pharmacovigilance,0.7758380763676334,0.7310056916411601,0.42857142857142855,insufficient evidence,
+eICU-CRD,269,interoperability_exchange,Data exchange and interoperability,0.7648187014768991,0.8617410226493558,1.0,not ready,STD02<0.3
+eICU-CRD,269,quality_registry,Quality reporting and research registries,0.8815287382015727,0.8638187625246633,1.0,ready,
+eICU-CRD,269,essential_foundations,Essential digital foundations,0.9550380624492883,0.9444906639850608,1.0,ready,
+eICU-CRD,271,general,General digital data maturity,0.8967833045232245,0.8967833045232245,0.9142857142857143,ready,
+eICU-CRD,271,ai_risk_prediction,Clinical risk prediction models,0.9410617845363459,0.9389731196329619,1.0,ready,
+eICU-CRD,271,early_warning,Continuous deterioration monitoring,0.8950661919680162,0.8969315391039006,1.0,ready,
+eICU-CRD,271,medication_safety,Medication safety and pharmacovigilance,0.7757939779316416,0.7309527735179701,0.42857142857142855,insufficient evidence,
+eICU-CRD,271,interoperability_exchange,Data exchange and interoperability,0.7620948836518684,0.8596668024502112,1.0,not ready,STD02<0.3
+eICU-CRD,271,quality_registry,Quality reporting and research registries,0.8931287061626972,0.8741878041528832,1.0,ready,
+eICU-CRD,271,essential_foundations,Essential digital foundations,0.9371018423845627,0.9119863548972283,1.0,ready,
+eICU-CRD,272,general,General digital data maturity,0.8809255340998572,0.8809255340998572,0.9142857142857143,ready,
+eICU-CRD,272,ai_risk_prediction,Clinical risk prediction models,0.9103203919870979,0.9198527589385073,1.0,ready,
+eICU-CRD,272,early_warning,Continuous deterioration monitoring,0.8583635604877395,0.868030388791562,1.0,ready,
+eICU-CRD,272,medication_safety,Medication safety and pharmacovigilance,0.7585176070647214,0.7102211284776656,0.42857142857142855,insufficient evidence,
+eICU-CRD,272,interoperability_exchange,Data exchange and interoperability,0.7672018462161467,0.8637464782598808,1.0,not ready,STD02<0.3
+eICU-CRD,272,quality_registry,Quality reporting and research registries,0.8886368559727277,0.8724311462616633,1.0,ready,
+eICU-CRD,272,essential_foundations,Essential digital foundations,0.9268956920720712,0.8979145670810428,1.0,ready,
+eICU-CRD,273,general,General digital data maturity,0.8820339499764149,0.8820339499764149,0.8857142857142857,ready,
+eICU-CRD,273,ai_risk_prediction,Clinical risk prediction models,0.8891383908906254,0.9249282222177386,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,273,early_warning,Continuous deterioration monitoring,0.9120083581566008,0.9245730162875863,1.0,ready,
+eICU-CRD,273,medication_safety,Medication safety and pharmacovigilance,0.7639572582435951,0.7167487098923141,0.42857142857142855,insufficient evidence,
+eICU-CRD,273,interoperability_exchange,Data exchange and interoperability,0.7647869969003904,0.8618077287842265,1.0,not ready,STD02<0.3
+eICU-CRD,273,quality_registry,Quality reporting and research registries,0.8572321196544658,0.8507270368602708,1.0,ready,
+eICU-CRD,273,essential_foundations,Essential digital foundations,0.9157993258653984,0.9313693638236258,1.0,ready,
+eICU-CRD,275,general,General digital data maturity,0.8931961406680665,0.8931961406680665,0.9142857142857143,ready,
+eICU-CRD,275,ai_risk_prediction,Clinical risk prediction models,0.9331814840491856,0.9338446785509346,1.0,ready,
+eICU-CRD,275,early_warning,Continuous deterioration monitoring,0.8822648377587091,0.8805918054299754,1.0,ready,
+eICU-CRD,275,medication_safety,Medication safety and pharmacovigilance,0.7649288298500156,0.7179145958200188,0.42857142857142855,insufficient evidence,
+eICU-CRD,275,interoperability_exchange,Data exchange and interoperability,0.7646895599931783,0.8614524984756944,1.0,not ready,STD02<0.3
+eICU-CRD,275,quality_registry,Quality reporting and research registries,0.8793729824386145,0.8621048768847775,1.0,ready,
+eICU-CRD,275,essential_foundations,Essential digital foundations,0.9216803254610696,0.8915371758450955,1.0,ready,
+eICU-CRD,277,general,General digital data maturity,0.91888348698557,0.91888348698557,0.9142857142857143,ready,
+eICU-CRD,277,ai_risk_prediction,Clinical risk prediction models,0.9698040813923049,0.9604243349227649,1.0,ready,
+eICU-CRD,277,early_warning,Continuous deterioration monitoring,0.9162082092029583,0.9280612024588049,1.0,ready,
+eICU-CRD,277,medication_safety,Medication safety and pharmacovigilance,0.7800265468023868,0.7360318561628642,0.42857142857142855,insufficient evidence,
+eICU-CRD,277,interoperability_exchange,Data exchange and interoperability,0.7676636757697652,0.8640640482463958,1.0,not ready,STD02<0.3
+eICU-CRD,277,quality_registry,Quality reporting and research registries,0.8824704410821644,0.8655633446766813,1.0,ready,
+eICU-CRD,277,essential_foundations,Essential digital foundations,0.9604013397518103,0.9484266195179205,1.0,ready,
+eICU-CRD,279,general,General digital data maturity,0.8907491827069928,0.8907491827069928,0.9142857142857143,ready,
+eICU-CRD,279,ai_risk_prediction,Clinical risk prediction models,0.9180841171414708,0.9222246414231801,1.0,ready,
+eICU-CRD,279,early_warning,Continuous deterioration monitoring,0.8770346221303221,0.8791497144544543,1.0,ready,
+eICU-CRD,279,medication_safety,Medication safety and pharmacovigilance,0.7664178797935185,0.7197014557522221,0.42857142857142855,insufficient evidence,
+eICU-CRD,279,interoperability_exchange,Data exchange and interoperability,0.7601104435700019,0.8580875268984128,1.0,not ready,STD02<0.3
+eICU-CRD,279,quality_registry,Quality reporting and research registries,0.9059770091650027,0.8828526302026585,1.0,ready,
+eICU-CRD,279,essential_foundations,Essential digital foundations,0.9374575118002965,0.9147995238193006,1.0,ready,
+eICU-CRD,280,general,General digital data maturity,0.919185178640293,0.919185178640293,0.9142857142857143,ready,
+eICU-CRD,280,ai_risk_prediction,Clinical risk prediction models,0.9628904870808312,0.959658666946291,1.0,ready,
+eICU-CRD,280,early_warning,Continuous deterioration monitoring,0.9105067760721177,0.928330027560008,1.0,ready,
+eICU-CRD,280,medication_safety,Medication safety and pharmacovigilance,0.7713508277129519,0.7256209932555423,0.42857142857142855,insufficient evidence,
+eICU-CRD,280,interoperability_exchange,Data exchange and interoperability,0.768148217834304,0.8644767331364178,1.0,not ready,STD02<0.3
+eICU-CRD,280,quality_registry,Quality reporting and research registries,0.8733164939430286,0.8601645972129611,1.0,ready,
+eICU-CRD,280,essential_foundations,Essential digital foundations,0.9522529642557537,0.9413353098991524,1.0,ready,
+eICU-CRD,281,general,General digital data maturity,0.8927445060807777,0.8927445060807777,0.9142857142857143,ready,
+eICU-CRD,281,ai_risk_prediction,Clinical risk prediction models,0.9446342796955381,0.9470644002994171,1.0,ready,
+eICU-CRD,281,early_warning,Continuous deterioration monitoring,0.8764472014930049,0.8751228976392598,1.0,ready,
+eICU-CRD,281,medication_safety,Medication safety and pharmacovigilance,0.763507524324783,0.7162090291897397,0.42857142857142855,insufficient evidence,
+eICU-CRD,281,interoperability_exchange,Data exchange and interoperability,0.7700083292394647,0.8659794296208002,1.0,not ready,STD02<0.3
+eICU-CRD,281,quality_registry,Quality reporting and research registries,0.871862507143234,0.8594667570887728,1.0,ready,
+eICU-CRD,281,essential_foundations,Essential digital foundations,0.9095012695931798,0.8752402303117448,1.0,ready,
+eICU-CRD,282,general,General digital data maturity,0.8750824286287887,0.8750824286287887,0.9142857142857143,ready,
+eICU-CRD,282,ai_risk_prediction,Clinical risk prediction models,0.902150830827875,0.9050686436882568,1.0,ready,
+eICU-CRD,282,early_warning,Continuous deterioration monitoring,0.8665288661294854,0.8759884058118754,1.0,ready,
+eICU-CRD,282,medication_safety,Medication safety and pharmacovigilance,0.7670620778012371,0.7204744933614846,0.42857142857142855,insufficient evidence,
+eICU-CRD,282,interoperability_exchange,Data exchange and interoperability,0.7739636400496087,0.8691501334075309,1.0,not ready,STD02<0.3
+eICU-CRD,282,quality_registry,Quality reporting and research registries,0.8427772461627373,0.8401354320168669,1.0,ready,
+eICU-CRD,282,essential_foundations,Essential digital foundations,0.8975030488750696,0.8618631532628137,1.0,ready,
+eICU-CRD,283,general,General digital data maturity,0.9224418424946459,0.9224418424946459,0.9142857142857143,ready,
+eICU-CRD,283,ai_risk_prediction,Clinical risk prediction models,0.961924833035081,0.9567843400513467,1.0,ready,
+eICU-CRD,283,early_warning,Continuous deterioration monitoring,0.9141321352654709,0.9318649030167515,1.0,ready,
+eICU-CRD,283,medication_safety,Medication safety and pharmacovigilance,0.7797850342742568,0.7357420411291082,0.42857142857142855,insufficient evidence,
+eICU-CRD,283,interoperability_exchange,Data exchange and interoperability,0.7854468609785404,0.878317420175874,1.0,not ready,STD02<0.3
+eICU-CRD,283,quality_registry,Quality reporting and research registries,0.8738938478847585,0.8605659697726864,1.0,ready,
+eICU-CRD,283,essential_foundations,Essential digital foundations,0.9496188027487021,0.9399238671209436,1.0,ready,
+eICU-CRD,300,general,General digital data maturity,0.9276741108812215,0.9276741108812215,0.9142857142857143,ready,
+eICU-CRD,300,ai_risk_prediction,Clinical risk prediction models,0.9661858603667994,0.9663308311614228,1.0,ready,
+eICU-CRD,300,early_warning,Continuous deterioration monitoring,0.9626678466961358,0.9674999549946761,1.0,ready,
+eICU-CRD,300,medication_safety,Medication safety and pharmacovigilance,0.8050490066273338,0.7660588079528006,0.42857142857142855,insufficient evidence,
+eICU-CRD,300,interoperability_exchange,Data exchange and interoperability,0.7681350790675985,0.864390405133738,1.0,not ready,STD02<0.3
+eICU-CRD,300,quality_registry,Quality reporting and research registries,0.8565172647931979,0.8446056691880245,1.0,ready,
+eICU-CRD,300,essential_foundations,Essential digital foundations,0.9456755377870469,0.9328516869478625,1.0,ready,
+eICU-CRD,301,general,General digital data maturity,0.8487457917744681,0.8487457917744681,0.8857142857142857,ready,
+eICU-CRD,301,ai_risk_prediction,Clinical risk prediction models,0.8786742165479206,0.8877653256518557,0.9523809523809523,ready,
+eICU-CRD,301,early_warning,Continuous deterioration monitoring,0.8882815481936895,0.9086222634044523,1.0,ready,
+eICU-CRD,301,medication_safety,Medication safety and pharmacovigilance,0.7476430363680503,0.6971716436416604,0.42857142857142855,insufficient evidence,
+eICU-CRD,301,interoperability_exchange,Data exchange and interoperability,0.7575874537914462,0.8524864542918639,1.0,not ready,STD02<0.3
+eICU-CRD,301,quality_registry,Quality reporting and research registries,0.8339287172891692,0.8252445754471001,1.0,not ready,CMP05<0.5
+eICU-CRD,301,essential_foundations,Essential digital foundations,0.9284193169778324,0.9028296530146157,1.0,ready,
+eICU-CRD,303,general,General digital data maturity,0.8974647248916685,0.8974647248916685,0.8857142857142857,ready,
+eICU-CRD,303,ai_risk_prediction,Clinical risk prediction models,0.8967316726190532,0.8922505929092138,0.9523809523809523,ready,
+eICU-CRD,303,early_warning,Continuous deterioration monitoring,0.9256175893464847,0.9270412699830392,1.0,ready,
+eICU-CRD,303,medication_safety,Medication safety and pharmacovigilance,0.8253913154115103,0.7904695784938124,0.42857142857142855,insufficient evidence,
+eICU-CRD,303,interoperability_exchange,Data exchange and interoperability,0.7791445589934336,0.8730836737186024,1.0,not ready,STD02<0.3
+eICU-CRD,303,quality_registry,Quality reporting and research registries,0.870859892226458,0.848704582973068,1.0,ready,
+eICU-CRD,303,essential_foundations,Essential digital foundations,0.9444226985302597,0.9236212985851862,1.0,ready,
+eICU-CRD,307,general,General digital data maturity,0.9149938377457735,0.9149938377457735,0.9142857142857143,ready,
+eICU-CRD,307,ai_risk_prediction,Clinical risk prediction models,0.9477787542989538,0.9424264673027085,1.0,ready,
+eICU-CRD,307,early_warning,Continuous deterioration monitoring,0.9389785991520232,0.935655754200176,1.0,ready,
+eICU-CRD,307,medication_safety,Medication safety and pharmacovigilance,0.8089109400914759,0.7706931281097711,0.42857142857142855,insufficient evidence,
+eICU-CRD,307,interoperability_exchange,Data exchange and interoperability,0.7670493314487039,0.8635757708610106,1.0,not ready,STD02<0.3
+eICU-CRD,307,quality_registry,Quality reporting and research registries,0.853394921747972,0.8313998101673544,1.0,ready,
+eICU-CRD,307,essential_foundations,Essential digital foundations,0.9380352158566895,0.9118561847826839,1.0,ready,
+eICU-CRD,310,general,General digital data maturity,0.9196113275438245,0.9196113275438245,0.8857142857142857,ready,
+eICU-CRD,310,ai_risk_prediction,Clinical risk prediction models,0.9260150069299652,0.939475573926095,0.9523809523809523,ready,
+eICU-CRD,310,early_warning,Continuous deterioration monitoring,0.9557419696536061,0.9645807464347399,1.0,ready,
+eICU-CRD,310,medication_safety,Medication safety and pharmacovigilance,0.8108866741049604,0.7730640089259525,0.42857142857142855,insufficient evidence,
+eICU-CRD,310,interoperability_exchange,Data exchange and interoperability,0.7725322704217474,0.8680041645876642,1.0,not ready,STD02<0.3
+eICU-CRD,310,quality_registry,Quality reporting and research registries,0.8815533894667017,0.8623937804408875,1.0,ready,
+eICU-CRD,310,essential_foundations,Essential digital foundations,0.9621474664522044,0.9523498676114273,1.0,ready,
+eICU-CRD,312,general,General digital data maturity,0.8846277878565812,0.8846277878565812,0.9142857142857143,ready,
+eICU-CRD,312,ai_risk_prediction,Clinical risk prediction models,0.9004562720103658,0.8926792387959658,1.0,ready,
+eICU-CRD,312,early_warning,Continuous deterioration monitoring,0.9053661078827191,0.9017648746369963,1.0,ready,
+eICU-CRD,312,medication_safety,Medication safety and pharmacovigilance,0.8098851794772273,0.7718622153726729,0.42857142857142855,insufficient evidence,
+eICU-CRD,312,interoperability_exchange,Data exchange and interoperability,0.756635547895862,0.8552575641966774,1.0,not ready,STD02<0.3
+eICU-CRD,312,quality_registry,Quality reporting and research registries,0.8466665283917163,0.8185999675039326,1.0,ready,
+eICU-CRD,312,essential_foundations,Essential digital foundations,0.9268590234723972,0.8931812833490821,1.0,ready,
+eICU-CRD,318,general,General digital data maturity,0.8872597241935912,0.8872597241935912,0.9142857142857143,ready,
+eICU-CRD,318,ai_risk_prediction,Clinical risk prediction models,0.8498331296817431,0.8714763945307881,1.0,ready,
+eICU-CRD,318,early_warning,Continuous deterioration monitoring,0.9299632468073978,0.9427738151573649,1.0,ready,
+eICU-CRD,318,medication_safety,Medication safety and pharmacovigilance,0.8226976508789159,0.787237181054699,0.42857142857142855,insufficient evidence,
+eICU-CRD,318,interoperability_exchange,Data exchange and interoperability,0.7526909282468089,0.8452633278906342,1.0,not ready,STD02<0.3
+eICU-CRD,318,quality_registry,Quality reporting and research registries,0.8551331145779765,0.8368560982836377,1.0,ready,
+eICU-CRD,318,essential_foundations,Essential digital foundations,0.9301554534252542,0.9230793078196562,1.0,ready,
+eICU-CRD,323,general,General digital data maturity,0.9369024713445232,0.9369024713445232,0.8571428571428571,ready,
+eICU-CRD,323,ai_risk_prediction,Clinical risk prediction models,0.9817238585536772,0.9747907823789919,0.9047619047619048,ready,
+eICU-CRD,323,early_warning,Continuous deterioration monitoring,0.9584282402153763,0.9703536493917806,1.0,ready,
+eICU-CRD,323,medication_safety,Medication safety and pharmacovigilance,0.8300330209241263,0.7960396251089518,0.42857142857142855,insufficient evidence,
+eICU-CRD,323,interoperability_exchange,Data exchange and interoperability,0.7811723850172482,0.8749379080137984,1.0,not ready,STD02<0.3
+eICU-CRD,323,quality_registry,Quality reporting and research registries,0.9003164206572994,0.883286277504927,1.0,ready,
+eICU-CRD,323,essential_foundations,Essential digital foundations,0.9747718296959423,0.9677497540474183,1.0,ready,
+eICU-CRD,328,general,General digital data maturity,0.915260748234668,0.915260748234668,0.8857142857142857,ready,
+eICU-CRD,328,ai_risk_prediction,Clinical risk prediction models,0.923189688674143,0.9356182891295368,0.9523809523809523,ready,
+eICU-CRD,328,early_warning,Continuous deterioration monitoring,0.9479246522232962,0.9588103657345618,1.0,ready,
+eICU-CRD,328,medication_safety,Medication safety and pharmacovigilance,0.8308704861012597,0.7970445833215117,0.42857142857142855,insufficient evidence,
+eICU-CRD,328,interoperability_exchange,Data exchange and interoperability,0.778113167101309,0.8724586533330694,1.0,not ready,STD02<0.3
+eICU-CRD,328,quality_registry,Quality reporting and research registries,0.8903523618342308,0.872783714376573,1.0,ready,
+eICU-CRD,328,essential_foundations,Essential digital foundations,0.9654573566872919,0.9520738340660327,1.0,ready,
+eICU-CRD,331,general,General digital data maturity,0.9218042318735006,0.9218042318735006,0.9142857142857143,ready,
+eICU-CRD,331,ai_risk_prediction,Clinical risk prediction models,0.9541977872913906,0.9459228334374442,1.0,ready,
+eICU-CRD,331,early_warning,Continuous deterioration monitoring,0.9241570664929017,0.9380420060514835,1.0,ready,
+eICU-CRD,331,medication_safety,Medication safety and pharmacovigilance,0.8260138884986201,0.7912166661983442,0.42857142857142855,insufficient evidence,
+eICU-CRD,331,interoperability_exchange,Data exchange and interoperability,0.7837148302787422,0.8769350915007266,1.0,not ready,STD02<0.3
+eICU-CRD,331,quality_registry,Quality reporting and research registries,0.8657787633084648,0.8506748851141512,1.0,ready,
+eICU-CRD,331,essential_foundations,Essential digital foundations,0.944584696997384,0.924030232847681,1.0,ready,
+eICU-CRD,336,general,General digital data maturity,0.9240538193544416,0.9240538193544416,0.8857142857142857,ready,
+eICU-CRD,336,ai_risk_prediction,Clinical risk prediction models,0.9498922505524827,0.9518415968773113,0.9523809523809523,ready,
+eICU-CRD,336,early_warning,Continuous deterioration monitoring,0.9587203443535806,0.962567186466423,1.0,ready,
+eICU-CRD,336,medication_safety,Medication safety and pharmacovigilance,0.8246584861143966,0.7895901833372759,0.42857142857142855,insufficient evidence,
+eICU-CRD,336,interoperability_exchange,Data exchange and interoperability,0.7770396532951567,0.8715436064742818,1.0,not ready,STD02<0.3
+eICU-CRD,336,quality_registry,Quality reporting and research registries,0.8689664288025775,0.8544977782079353,1.0,ready,
+eICU-CRD,336,essential_foundations,Essential digital foundations,0.9492727055902952,0.9318213745297222,1.0,ready,
+eICU-CRD,337,general,General digital data maturity,0.8963571417808657,0.8963571417808657,0.9142857142857143,ready,
+eICU-CRD,337,ai_risk_prediction,Clinical risk prediction models,0.9044593805650142,0.9053615043639541,1.0,ready,
+eICU-CRD,337,early_warning,Continuous deterioration monitoring,0.9507364669252565,0.9530423439775957,1.0,ready,
+eICU-CRD,337,medication_safety,Medication safety and pharmacovigilance,0.8078294519782562,0.7693953423739074,0.42857142857142855,insufficient evidence,
+eICU-CRD,337,interoperability_exchange,Data exchange and interoperability,0.7670196407383941,0.8635609336970311,1.0,not ready,STD02<0.3
+eICU-CRD,337,quality_registry,Quality reporting and research registries,0.8524909089606449,0.8347328287149041,1.0,ready,
+eICU-CRD,337,essential_foundations,Essential digital foundations,0.9426727622172782,0.9172040598131515,1.0,ready,
+eICU-CRD,338,general,General digital data maturity,0.9225466795492151,0.9225466795492151,0.9142857142857143,ready,
+eICU-CRD,338,ai_risk_prediction,Clinical risk prediction models,0.9360062120790372,0.9475141307967065,1.0,ready,
+eICU-CRD,338,early_warning,Continuous deterioration monitoring,0.9613913657359642,0.9634052095768795,1.0,ready,
+eICU-CRD,338,medication_safety,Medication safety and pharmacovigilance,0.8102541955157226,0.7723050346188671,0.42857142857142855,insufficient evidence,
+eICU-CRD,338,interoperability_exchange,Data exchange and interoperability,0.7723698934246445,0.8678357395093744,1.0,not ready,STD02<0.3
+eICU-CRD,338,quality_registry,Quality reporting and research registries,0.8548304681207666,0.8402562030594876,1.0,ready,
+eICU-CRD,338,essential_foundations,Essential digital foundations,0.9389180030836274,0.9243460495385633,1.0,ready,
+eICU-CRD,342,general,General digital data maturity,0.887322307261157,0.887322307261157,0.8857142857142857,ready,
+eICU-CRD,342,ai_risk_prediction,Clinical risk prediction models,0.8895678190759477,0.8953071646558072,0.9523809523809523,ready,
+eICU-CRD,342,early_warning,Continuous deterioration monitoring,0.8805551909853416,0.9168453298262633,1.0,not ready,CNT01<0.5
+eICU-CRD,342,medication_safety,Medication safety and pharmacovigilance,0.8318944042328799,0.7982732850794559,0.42857142857142855,insufficient evidence,
+eICU-CRD,342,interoperability_exchange,Data exchange and interoperability,0.7642459111735973,0.861395257268532,1.0,not ready,STD02<0.3
+eICU-CRD,342,quality_registry,Quality reporting and research registries,0.8888065657806137,0.8697165347407356,1.0,ready,
+eICU-CRD,342,essential_foundations,Essential digital foundations,0.9624712251335262,0.9473371695375573,1.0,ready,
+eICU-CRD,345,general,General digital data maturity,0.9211903550726255,0.9211903550726255,0.9142857142857143,ready,
+eICU-CRD,345,ai_risk_prediction,Clinical risk prediction models,0.9548019610953146,0.9432742308874814,1.0,ready,
+eICU-CRD,345,early_warning,Continuous deterioration monitoring,0.9567720202245655,0.9602151414379982,1.0,ready,
+eICU-CRD,345,medication_safety,Medication safety and pharmacovigilance,0.8055247187543036,0.7666296625051643,0.42857142857142855,insufficient evidence,
+eICU-CRD,345,interoperability_exchange,Data exchange and interoperability,0.7616545138890679,0.8592507880516699,1.0,not ready,STD02<0.3
+eICU-CRD,345,quality_registry,Quality reporting and research registries,0.8707797011160755,0.8490453590170035,1.0,ready,
+eICU-CRD,345,essential_foundations,Essential digital foundations,0.9554196191882282,0.9387878288525733,1.0,ready,
+eICU-CRD,350,general,General digital data maturity,0.8591136670500821,0.8591136670500821,0.8571428571428571,ready,
+eICU-CRD,350,ai_risk_prediction,Clinical risk prediction models,0.8851443218412521,0.9004311107963648,0.9047619047619048,not ready,CMP04<0.8
+eICU-CRD,350,early_warning,Continuous deterioration monitoring,0.8900794347896587,0.9038641927332816,1.0,ready,
+eICU-CRD,350,medication_safety,Medication safety and pharmacovigilance,0.481670929785108,0.5780051157421295,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,350,interoperability_exchange,Data exchange and interoperability,0.7782922436626154,0.8726284718738064,1.0,not ready,STD02<0.3
+eICU-CRD,350,quality_registry,Quality reporting and research registries,0.8304967716942196,0.8055021076431411,1.0,ready,
+eICU-CRD,350,essential_foundations,Essential digital foundations,0.8733675161518555,0.8814481563449232,1.0,ready,
+eICU-CRD,351,general,General digital data maturity,0.6092376120205752,0.6092376120205752,0.8571428571428571,conditional,
+eICU-CRD,351,ai_risk_prediction,Clinical risk prediction models,0.6674207680478341,0.7239306004974552,0.9047619047619048,conditional,
+eICU-CRD,351,early_warning,Continuous deterioration monitoring,0.46683441537743414,0.6396556635008313,1.0,not ready,"CNT01<0.5, CMP01<0.6"
+eICU-CRD,351,medication_safety,Medication safety and pharmacovigilance,0.37417717751565704,0.4490126130187885,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,351,interoperability_exchange,Data exchange and interoperability,0.7266211611362295,0.8168401300064663,1.0,not ready,STD02<0.3
+eICU-CRD,351,quality_registry,Quality reporting and research registries,0.5853866403155507,0.6195425483185428,1.0,not ready,CMP05<0.5
+eICU-CRD,351,essential_foundations,Essential digital foundations,0.5842375600097672,0.6226145728481691,1.0,conditional,
+eICU-CRD,352,general,General digital data maturity,0.83897631291355,0.83897631291355,0.8571428571428571,ready,
+eICU-CRD,352,ai_risk_prediction,Clinical risk prediction models,0.9542280700525968,0.9626068245200227,0.9047619047619048,ready,
+eICU-CRD,352,early_warning,Continuous deterioration monitoring,0.8815784642647091,0.9026841714711645,1.0,ready,
+eICU-CRD,352,medication_safety,Medication safety and pharmacovigilance,0.47461679949024677,0.46031228744855957,0.42857142857142855,insufficient evidence,
+eICU-CRD,352,interoperability_exchange,Data exchange and interoperability,0.6959875124795181,0.805438484325648,1.0,not ready,STD02<0.3
+eICU-CRD,352,quality_registry,Quality reporting and research registries,0.7508266877979087,0.7591014940626352,1.0,not ready,CMP05<0.5
+eICU-CRD,352,essential_foundations,Essential digital foundations,0.8877143975860139,0.8623983992296587,1.0,ready,
+eICU-CRD,353,general,General digital data maturity,0.9013105993775292,0.9013105993775292,0.9142857142857143,ready,
+eICU-CRD,353,ai_risk_prediction,Clinical risk prediction models,0.8758577167222422,0.9107429724270941,1.0,not ready,CMP04<0.8
+eICU-CRD,353,early_warning,Continuous deterioration monitoring,0.9059917727752892,0.9250402526157053,1.0,ready,
+eICU-CRD,353,medication_safety,Medication safety and pharmacovigilance,0.7725232795266512,0.7270279354319815,0.42857142857142855,insufficient evidence,
+eICU-CRD,353,interoperability_exchange,Data exchange and interoperability,0.7717982068082441,0.8673737333924635,1.0,not ready,STD02<0.3
+eICU-CRD,353,quality_registry,Quality reporting and research registries,0.860548349869701,0.8508907119259568,1.0,not ready,CMP04<0.6
+eICU-CRD,353,essential_foundations,Essential digital foundations,0.9131558700264378,0.9266727462236399,1.0,ready,
+eICU-CRD,355,general,General digital data maturity,0.8691026670864578,0.8691026670864578,0.8857142857142857,ready,
+eICU-CRD,355,ai_risk_prediction,Clinical risk prediction models,0.7448158701253106,0.8425222076570709,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,355,early_warning,Continuous deterioration monitoring,0.8493499531802244,0.8825616256555747,1.0,ready,
+eICU-CRD,355,medication_safety,Medication safety and pharmacovigilance,0.7185839529319774,0.6623007435183729,0.42857142857142855,insufficient evidence,
+eICU-CRD,355,interoperability_exchange,Data exchange and interoperability,0.8027355505686021,0.8921555671337089,1.0,not ready,STD02<0.3
+eICU-CRD,355,quality_registry,Quality reporting and research registries,0.7791933586759865,0.7984743366718974,1.0,not ready,CMP04<0.6
+eICU-CRD,355,essential_foundations,Essential digital foundations,0.8090278209932024,0.8533781448636673,1.0,ready,
+eICU-CRD,356,general,General digital data maturity,0.8466672562280134,0.8466672562280134,0.8857142857142857,ready,
+eICU-CRD,356,ai_risk_prediction,Clinical risk prediction models,0.8845403939286971,0.9121173583213223,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,356,early_warning,Continuous deterioration monitoring,0.8464562294402121,0.8792584131728903,1.0,ready,
+eICU-CRD,356,medication_safety,Medication safety and pharmacovigilance,0.35506793356943356,0.42608152028332025,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,356,interoperability_exchange,Data exchange and interoperability,0.7717733502156622,0.8673874606150047,1.0,not ready,STD02<0.3
+eICU-CRD,356,quality_registry,Quality reporting and research registries,0.88884622101475,0.8737194211224949,1.0,ready,
+eICU-CRD,356,essential_foundations,Essential digital foundations,0.9502908010416918,0.9578162544308255,1.0,ready,
+eICU-CRD,357,general,General digital data maturity,0.8241693647990067,0.8241693647990067,0.8857142857142857,ready,
+eICU-CRD,357,ai_risk_prediction,Clinical risk prediction models,0.8870744257303261,0.906245929647128,0.9523809523809523,ready,
+eICU-CRD,357,early_warning,Continuous deterioration monitoring,0.8835705781180623,0.9100714301309216,1.0,ready,
+eICU-CRD,357,medication_safety,Medication safety and pharmacovigilance,0.4272167396133734,0.5126600875360481,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,357,interoperability_exchange,Data exchange and interoperability,0.7704428142689912,0.8661379515806236,1.0,not ready,STD02<0.3
+eICU-CRD,357,quality_registry,Quality reporting and research registries,0.8797422826555684,0.8581653805102243,1.0,ready,
+eICU-CRD,357,essential_foundations,Essential digital foundations,0.9549678723264191,0.9579938476670268,1.0,ready,
+eICU-CRD,358,general,General digital data maturity,0.8731681202684889,0.8731681202684889,0.8857142857142857,ready,
+eICU-CRD,358,ai_risk_prediction,Clinical risk prediction models,0.807424533120888,0.854969822694644,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,358,early_warning,Continuous deterioration monitoring,0.8851668713101551,0.9059586588762706,1.0,ready,
+eICU-CRD,358,medication_safety,Medication safety and pharmacovigilance,0.7647789874084947,0.7177347848901936,0.42857142857142855,insufficient evidence,
+eICU-CRD,358,interoperability_exchange,Data exchange and interoperability,0.76768502913353,0.8640915005840444,1.0,not ready,STD02<0.3
+eICU-CRD,358,quality_registry,Quality reporting and research registries,0.8269019173960999,0.8236315506287819,1.0,not ready,CMP04<0.6
+eICU-CRD,358,essential_foundations,Essential digital foundations,0.8713908563655154,0.8910433334499228,1.0,ready,
+eICU-CRD,360,general,General digital data maturity,0.8271139237760946,0.8271139237760946,0.8857142857142857,ready,
+eICU-CRD,360,ai_risk_prediction,Clinical risk prediction models,0.7708580470538745,0.8576800966445138,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,360,early_warning,Continuous deterioration monitoring,0.9049538743634873,0.9134673596389845,1.0,ready,
+eICU-CRD,360,medication_safety,Medication safety and pharmacovigilance,0.655705458365789,0.6630370262294228,0.42857142857142855,insufficient evidence,
+eICU-CRD,360,interoperability_exchange,Data exchange and interoperability,0.7567617601146461,0.8552192664282818,1.0,not ready,STD02<0.3
+eICU-CRD,360,quality_registry,Quality reporting and research registries,0.7638450613595631,0.7852533630647394,1.0,not ready,CMP04<0.6
+eICU-CRD,360,essential_foundations,Essential digital foundations,0.7945347603510942,0.8220169175486196,1.0,ready,
+eICU-CRD,361,general,General digital data maturity,0.662721124828973,0.662721124828973,0.7714285714285715,conditional,
+eICU-CRD,361,ai_risk_prediction,Clinical risk prediction models,0.5544870332304501,0.7053918644937726,0.9047619047619048,not ready,"CMP04<0.8, AIR01<0.3"
+eICU-CRD,361,early_warning,Continuous deterioration monitoring,0.7572778436453925,0.8248015716264046,1.0,not ready,CNT01<0.5
+eICU-CRD,361,medication_safety,Medication safety and pharmacovigilance,0.3751739587276031,0.38960268986706315,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,361,interoperability_exchange,Data exchange and interoperability,0.6891371699731751,0.8280828616716361,0.75,not ready,STD02<0.3
+eICU-CRD,361,quality_registry,Quality reporting and research registries,0.6307135953052859,0.6791407697097741,1.0,not ready,CMP04<0.6
+eICU-CRD,361,essential_foundations,Essential digital foundations,0.652867356272743,0.7381073591384004,1.0,conditional,
+eICU-CRD,363,general,General digital data maturity,0.8557475217001678,0.8557475217001678,0.8857142857142857,ready,
+eICU-CRD,363,ai_risk_prediction,Clinical risk prediction models,0.7958532566249463,0.8410675691594942,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,363,early_warning,Continuous deterioration monitoring,0.8862835022843951,0.9184532767712348,1.0,ready,
+eICU-CRD,363,medication_safety,Medication safety and pharmacovigilance,0.7580696803935479,0.7096836164722575,0.42857142857142855,insufficient evidence,
+eICU-CRD,363,interoperability_exchange,Data exchange and interoperability,0.7620629779483526,0.8595789006567767,1.0,not ready,STD02<0.3
+eICU-CRD,363,quality_registry,Quality reporting and research registries,0.8590799737518984,0.8332220768037968,1.0,ready,
+eICU-CRD,363,essential_foundations,Essential digital foundations,0.9549369800965076,0.9610302377102709,1.0,ready,
+eICU-CRD,364,general,General digital data maturity,0.8731920042874498,0.8731920042874498,0.8857142857142857,ready,
+eICU-CRD,364,ai_risk_prediction,Clinical risk prediction models,0.7959886255253245,0.8526184394627714,0.9523809523809523,not ready,CMP04<0.8
+eICU-CRD,364,early_warning,Continuous deterioration monitoring,0.8993720292107329,0.9202188019416898,1.0,ready,
+eICU-CRD,364,medication_safety,Medication safety and pharmacovigilance,0.7767615426090355,0.7321138511308426,0.42857142857142855,insufficient evidence,
+eICU-CRD,364,interoperability_exchange,Data exchange and interoperability,0.7687807496744197,0.8648367560216912,1.0,not ready,STD02<0.3
+eICU-CRD,364,quality_registry,Quality reporting and research registries,0.8193822835761935,0.8167674059631548,1.0,not ready,CMP04<0.6
+eICU-CRD,364,essential_foundations,Essential digital foundations,0.8702892764380071,0.8926237882855809,1.0,ready,
+eICU-CRD,365,general,General digital data maturity,0.8919093941620516,0.8919093941620516,0.9142857142857143,ready,
+eICU-CRD,365,ai_risk_prediction,Clinical risk prediction models,0.8536773111430339,0.8928931370173903,1.0,not ready,CMP04<0.8
+eICU-CRD,365,early_warning,Continuous deterioration monitoring,0.8900157629083659,0.9091866691984279,1.0,ready,
+eICU-CRD,365,medication_safety,Medication safety and pharmacovigilance,0.766625313178066,0.7199503758136793,0.42857142857142855,insufficient evidence,
+eICU-CRD,365,interoperability_exchange,Data exchange and interoperability,0.7699240253371958,0.8637587154326288,1.0,not ready,STD02<0.3
+eICU-CRD,365,quality_registry,Quality reporting and research registries,0.8337477945494328,0.8323200270209523,1.0,not ready,CMP04<0.6
+eICU-CRD,365,essential_foundations,Essential digital foundations,0.8789536448951725,0.8973555887024401,1.0,ready,
+eICU-CRD,381,general,General digital data maturity,0.8722294506241604,0.8722294506241604,0.9142857142857143,ready,
+eICU-CRD,381,ai_risk_prediction,Clinical risk prediction models,0.9318838016701622,0.9134198673845725,1.0,ready,
+eICU-CRD,381,early_warning,Continuous deterioration monitoring,0.8855384252896059,0.9106540279155686,1.0,ready,
+eICU-CRD,381,medication_safety,Medication safety and pharmacovigilance,0.4632943848646522,0.5559532618375826,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,381,interoperability_exchange,Data exchange and interoperability,0.7703966997119268,0.8662889264007262,1.0,not ready,STD02<0.3
+eICU-CRD,381,quality_registry,Quality reporting and research registries,0.9054631128768462,0.872628807482451,1.0,ready,
+eICU-CRD,381,essential_foundations,Essential digital foundations,0.961269880176998,0.9592467940619873,1.0,ready,
+eICU-CRD,382,general,General digital data maturity,0.8504795335902028,0.8504795335902028,0.9142857142857143,ready,
+eICU-CRD,382,ai_risk_prediction,Clinical risk prediction models,0.9483823489229822,0.9381581006500873,1.0,ready,
+eICU-CRD,382,early_warning,Continuous deterioration monitoring,0.8320528007865616,0.8587887844785229,1.0,ready,
+eICU-CRD,382,medication_safety,Medication safety and pharmacovigilance,0.353984550793274,0.4247814609519288,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,382,interoperability_exchange,Data exchange and interoperability,0.7803341209465144,0.8741866806700408,1.0,not ready,STD02<0.3
+eICU-CRD,382,quality_registry,Quality reporting and research registries,0.8606749548250766,0.837753376808731,1.0,ready,
+eICU-CRD,382,essential_foundations,Essential digital foundations,0.9312702670611989,0.9241784108066229,1.0,ready,
+eICU-CRD,383,general,General digital data maturity,0.888387907160685,0.888387907160685,0.9142857142857143,ready,
+eICU-CRD,383,ai_risk_prediction,Clinical risk prediction models,0.9436535683620587,0.9260948326277924,1.0,ready,
+eICU-CRD,383,early_warning,Continuous deterioration monitoring,0.9317934701821144,0.9228954837449936,1.0,ready,
+eICU-CRD,383,medication_safety,Medication safety and pharmacovigilance,0.4837372309529137,0.5804846771434964,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,383,interoperability_exchange,Data exchange and interoperability,0.7726301899215785,0.8665276902039502,1.0,not ready,STD02<0.3
+eICU-CRD,383,quality_registry,Quality reporting and research registries,0.8701662272753162,0.8348044243087277,1.0,ready,
+eICU-CRD,383,essential_foundations,Essential digital foundations,0.9398020126663349,0.9230090383046428,1.0,ready,
+eICU-CRD,384,general,General digital data maturity,0.8943189561389682,0.8943189561389682,0.9142857142857143,ready,
+eICU-CRD,384,ai_risk_prediction,Clinical risk prediction models,0.9502223414603199,0.9450708210298918,1.0,ready,
+eICU-CRD,384,early_warning,Continuous deterioration monitoring,0.952250689495524,0.9507522276880103,1.0,ready,
+eICU-CRD,384,medication_safety,Medication safety and pharmacovigilance,0.48031114915727113,0.5763733789887253,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,384,interoperability_exchange,Data exchange and interoperability,0.7729863071508504,0.8677701344112329,1.0,not ready,STD02<0.3
+eICU-CRD,384,quality_registry,Quality reporting and research registries,0.8867574635201455,0.856585317839405,1.0,ready,
+eICU-CRD,384,essential_foundations,Essential digital foundations,0.9639977136907393,0.9497991998318239,1.0,ready,
+eICU-CRD,386,general,General digital data maturity,0.8808528323264749,0.8808528323264749,0.9142857142857143,ready,
+eICU-CRD,386,ai_risk_prediction,Clinical risk prediction models,0.9238337974560664,0.9077983468895853,1.0,ready,
+eICU-CRD,386,early_warning,Continuous deterioration monitoring,0.9069944359097079,0.908479477010357,1.0,ready,
+eICU-CRD,386,medication_safety,Medication safety and pharmacovigilance,0.5074801075562404,0.5975122842703102,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,386,interoperability_exchange,Data exchange and interoperability,0.7690949669466485,0.8642013251789207,1.0,not ready,STD02<0.3
+eICU-CRD,386,quality_registry,Quality reporting and research registries,0.8881998297291649,0.8514625894650685,1.0,ready,
+eICU-CRD,386,essential_foundations,Essential digital foundations,0.9522657230072706,0.9351903875636141,1.0,ready,
+eICU-CRD,387,general,General digital data maturity,0.8956088584838984,0.8956088584838984,0.9142857142857143,ready,
+eICU-CRD,387,ai_risk_prediction,Clinical risk prediction models,0.9494483361762919,0.9440907579832502,1.0,ready,
+eICU-CRD,387,early_warning,Continuous deterioration monitoring,0.9433578025380466,0.9511979782740202,1.0,ready,
+eICU-CRD,387,medication_safety,Medication safety and pharmacovigilance,0.5539992169372915,0.6278255516531279,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,387,interoperability_exchange,Data exchange and interoperability,0.7729492495276364,0.8682740728481242,1.0,not ready,STD02<0.3
+eICU-CRD,387,quality_registry,Quality reporting and research registries,0.8785070750155038,0.861286064558426,1.0,ready,
+eICU-CRD,387,essential_foundations,Essential digital foundations,0.9471727186042275,0.9324818111115882,1.0,ready,
+eICU-CRD,388,general,General digital data maturity,0.900183665340688,0.900183665340688,0.9142857142857143,ready,
+eICU-CRD,388,ai_risk_prediction,Clinical risk prediction models,0.9557315963895479,0.9529380502691901,1.0,ready,
+eICU-CRD,388,early_warning,Continuous deterioration monitoring,0.9544312581370077,0.955568558712615,1.0,ready,
+eICU-CRD,388,medication_safety,Medication safety and pharmacovigilance,0.47980490245210466,0.5757658829425256,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,388,interoperability_exchange,Data exchange and interoperability,0.7736196548920525,0.868057184655345,1.0,not ready,STD02<0.3
+eICU-CRD,388,quality_registry,Quality reporting and research registries,0.8963220790570167,0.8656808493454785,1.0,ready,
+eICU-CRD,388,essential_foundations,Essential digital foundations,0.9708611189436366,0.9654107379035335,1.0,ready,
+eICU-CRD,389,general,General digital data maturity,0.8859693342789657,0.8859693342789657,0.9142857142857143,ready,
+eICU-CRD,389,ai_risk_prediction,Clinical risk prediction models,0.9451793684957669,0.9320246354584016,1.0,ready,
+eICU-CRD,389,early_warning,Continuous deterioration monitoring,0.9330158430063444,0.9321102677443409,1.0,ready,
+eICU-CRD,389,medication_safety,Medication safety and pharmacovigilance,0.4931524146417081,0.5917828975700498,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,389,interoperability_exchange,Data exchange and interoperability,0.7609752754991153,0.858194502095515,1.0,not ready,STD02<0.3
+eICU-CRD,389,quality_registry,Quality reporting and research registries,0.8925696994784424,0.8586985141197527,1.0,ready,
+eICU-CRD,389,essential_foundations,Essential digital foundations,0.9599591874229222,0.9451156427219324,1.0,ready,
+eICU-CRD,390,general,General digital data maturity,0.8961681311150926,0.8961681311150926,0.9142857142857143,ready,
+eICU-CRD,390,ai_risk_prediction,Clinical risk prediction models,0.9530909399626654,0.9457455596453872,1.0,ready,
+eICU-CRD,390,early_warning,Continuous deterioration monitoring,0.9500431883170876,0.943309904728357,1.0,ready,
+eICU-CRD,390,medication_safety,Medication safety and pharmacovigilance,0.5390094542837051,0.6071015322347568,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,390,interoperability_exchange,Data exchange and interoperability,0.7427963417006498,0.8361324188226401,1.0,not ready,STD02<0.3
+eICU-CRD,390,quality_registry,Quality reporting and research registries,0.8629893637759617,0.843419425835322,1.0,ready,
+eICU-CRD,390,essential_foundations,Essential digital foundations,0.9388476612112129,0.9332408543097145,1.0,ready,
+eICU-CRD,391,general,General digital data maturity,0.8543693089985995,0.8543693089985995,0.9142857142857143,ready,
+eICU-CRD,391,ai_risk_prediction,Clinical risk prediction models,0.9422601056702492,0.9333317490844253,1.0,ready,
+eICU-CRD,391,early_warning,Continuous deterioration monitoring,0.8166548507124247,0.8466149412490118,1.0,ready,
+eICU-CRD,391,medication_safety,Medication safety and pharmacovigilance,0.3639030274333601,0.43668363292003215,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,391,interoperability_exchange,Data exchange and interoperability,0.7795841797453971,0.8735802313968015,1.0,not ready,STD02<0.3
+eICU-CRD,391,quality_registry,Quality reporting and research registries,0.8798656371786365,0.8495089978272184,1.0,ready,
+eICU-CRD,391,essential_foundations,Essential digital foundations,0.9292791162225801,0.92881645784721,1.0,ready,
+eICU-CRD,392,general,General digital data maturity,0.8915506616638442,0.8915506616638442,0.9142857142857143,ready,
+eICU-CRD,392,ai_risk_prediction,Clinical risk prediction models,0.9503742707973734,0.9483500774391598,1.0,ready,
+eICU-CRD,392,early_warning,Continuous deterioration monitoring,0.9512184517582767,0.9561267185987177,1.0,ready,
+eICU-CRD,392,medication_safety,Medication safety and pharmacovigilance,0.4897809675529332,0.5877371610635198,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,392,interoperability_exchange,Data exchange and interoperability,0.7706574092092798,0.8659671458478868,1.0,not ready,STD02<0.3
+eICU-CRD,392,quality_registry,Quality reporting and research registries,0.8976317421220811,0.8672826802050122,1.0,ready,
+eICU-CRD,392,essential_foundations,Essential digital foundations,0.9688754499512927,0.9614763893139742,1.0,ready,
+eICU-CRD,393,general,General digital data maturity,0.8937445401503531,0.8937445401503531,0.8857142857142857,ready,
+eICU-CRD,393,ai_risk_prediction,Clinical risk prediction models,0.9681096312847274,0.9516140917298562,0.9523809523809523,ready,
+eICU-CRD,393,early_warning,Continuous deterioration monitoring,0.9470105345516787,0.951863406187119,1.0,ready,
+eICU-CRD,393,medication_safety,Medication safety and pharmacovigilance,0.49751257988292585,0.5970150958595111,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,393,interoperability_exchange,Data exchange and interoperability,0.7768338806885715,0.8696672725574196,1.0,not ready,STD02<0.3
+eICU-CRD,393,quality_registry,Quality reporting and research registries,0.8879872686887338,0.8592939524460014,1.0,ready,
+eICU-CRD,393,essential_foundations,Essential digital foundations,0.9673293005522905,0.952092771677634,1.0,ready,
+eICU-CRD,394,general,General digital data maturity,0.8775935135048307,0.8775935135048307,0.9142857142857143,ready,
+eICU-CRD,394,ai_risk_prediction,Clinical risk prediction models,0.9635394379121764,0.9493431116971676,1.0,ready,
+eICU-CRD,394,early_warning,Continuous deterioration monitoring,0.9172048407215401,0.9301071366819951,1.0,ready,
+eICU-CRD,394,medication_safety,Medication safety and pharmacovigilance,0.41096414834839634,0.4931569780180756,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,394,interoperability_exchange,Data exchange and interoperability,0.7528770700716594,0.8519080228814058,1.0,not ready,STD02<0.3
+eICU-CRD,394,quality_registry,Quality reporting and research registries,0.902353937095281,0.8768453784784441,1.0,ready,
+eICU-CRD,394,essential_foundations,Essential digital foundations,0.9778583403899676,0.9723352157381019,1.0,ready,
+eICU-CRD,396,general,General digital data maturity,0.870763743311263,0.870763743311263,0.9142857142857143,ready,
+eICU-CRD,396,ai_risk_prediction,Clinical risk prediction models,0.9464609530505645,0.935363893201207,1.0,ready,
+eICU-CRD,396,early_warning,Continuous deterioration monitoring,0.8937351155188259,0.9048355370346247,1.0,ready,
+eICU-CRD,396,medication_safety,Medication safety and pharmacovigilance,0.4278001758875514,0.5133602110650617,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,396,interoperability_exchange,Data exchange and interoperability,0.7588486200588862,0.853778064637234,1.0,not ready,STD02<0.3
+eICU-CRD,396,quality_registry,Quality reporting and research registries,0.8862134632974884,0.8586935030857957,1.0,ready,
+eICU-CRD,396,essential_foundations,Essential digital foundations,0.9473277916663446,0.9482295343692186,1.0,ready,
+eICU-CRD,397,general,General digital data maturity,0.8445168327127742,0.8445168327127742,0.9142857142857143,ready,
+eICU-CRD,397,ai_risk_prediction,Clinical risk prediction models,0.8724746486800173,0.8842167088217716,1.0,not ready,CMP04<0.8
+eICU-CRD,397,early_warning,Continuous deterioration monitoring,0.8648836309495752,0.8938181747828334,1.0,ready,
+eICU-CRD,397,medication_safety,Medication safety and pharmacovigilance,0.44988963124284864,0.5398675574914183,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,397,interoperability_exchange,Data exchange and interoperability,0.7755342024685906,0.870355688103966,1.0,not ready,STD02<0.3
+eICU-CRD,397,quality_registry,Quality reporting and research registries,0.8280619947046419,0.8087836548107316,1.0,ready,
+eICU-CRD,397,essential_foundations,Essential digital foundations,0.8917602752762394,0.8989081922019051,1.0,ready,
+eICU-CRD,398,general,General digital data maturity,0.8512050076927196,0.8512050076927196,0.8857142857142857,ready,
+eICU-CRD,398,ai_risk_prediction,Clinical risk prediction models,0.9299529805184624,0.9310011598110189,0.9523809523809523,ready,
+eICU-CRD,398,early_warning,Continuous deterioration monitoring,0.8197000182675693,0.8506759778293418,1.0,ready,
+eICU-CRD,398,medication_safety,Medication safety and pharmacovigilance,0.38726127130464755,0.4647135255655771,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,398,interoperability_exchange,Data exchange and interoperability,0.7639330945703163,0.8611001854510023,1.0,not ready,STD02<0.3
+eICU-CRD,398,quality_registry,Quality reporting and research registries,0.8899850177571448,0.8561325940802488,1.0,ready,
+eICU-CRD,398,essential_foundations,Essential digital foundations,0.9275732662835713,0.9358489108513379,1.0,ready,
+eICU-CRD,399,general,General digital data maturity,0.8879293636161485,0.8879293636161485,0.8857142857142857,ready,
+eICU-CRD,399,ai_risk_prediction,Clinical risk prediction models,0.9423199336194736,0.932915614729388,0.9523809523809523,ready,
+eICU-CRD,399,early_warning,Continuous deterioration monitoring,0.9357484194269982,0.9449779401283325,1.0,ready,
+eICU-CRD,399,medication_safety,Medication safety and pharmacovigilance,0.49257627997564973,0.5910915359707797,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,399,interoperability_exchange,Data exchange and interoperability,0.7724485064551355,0.8674947461386008,1.0,not ready,STD02<0.3
+eICU-CRD,399,quality_registry,Quality reporting and research registries,0.8990374329120797,0.8695859054864697,1.0,ready,
+eICU-CRD,399,essential_foundations,Essential digital foundations,0.9686417503760385,0.961651290190321,1.0,ready,
+eICU-CRD,400,general,General digital data maturity,0.9115985909833446,0.9115985909833446,0.9142857142857143,ready,
+eICU-CRD,400,ai_risk_prediction,Clinical risk prediction models,0.9652629624125175,0.9559033042017614,1.0,ready,
+eICU-CRD,400,early_warning,Continuous deterioration monitoring,0.9565522683725317,0.952431648606588,1.0,ready,
+eICU-CRD,400,medication_safety,Medication safety and pharmacovigilance,0.6115692203199959,0.6627001722051407,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,400,interoperability_exchange,Data exchange and interoperability,0.7739031450296255,0.8683648881757217,1.0,not ready,STD02<0.3
+eICU-CRD,400,quality_registry,Quality reporting and research registries,0.8999217118137113,0.8724190485798679,1.0,ready,
+eICU-CRD,400,essential_foundations,Essential digital foundations,0.9675974170361413,0.9569036523396729,1.0,ready,
+eICU-CRD,401,general,General digital data maturity,0.8926796890282235,0.8926796890282235,0.8571428571428571,ready,
+eICU-CRD,401,ai_risk_prediction,Clinical risk prediction models,0.9628080019744106,0.9482336935211704,0.9047619047619048,ready,
+eICU-CRD,401,early_warning,Continuous deterioration monitoring,0.9356579539936716,0.9349569577089885,1.0,ready,
+eICU-CRD,401,medication_safety,Medication safety and pharmacovigilance,0.5707235175711459,0.6221901584073123,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,401,interoperability_exchange,Data exchange and interoperability,0.7552998873044618,0.8541162630424062,1.0,not ready,STD02<0.3
+eICU-CRD,401,quality_registry,Quality reporting and research registries,0.8478098102812066,0.8257802131764769,1.0,ready,
+eICU-CRD,401,essential_foundations,Essential digital foundations,0.9293891818726762,0.9047653084015445,1.0,ready,
+eICU-CRD,402,general,General digital data maturity,0.8691092094098003,0.8691092094098003,0.8857142857142857,ready,
+eICU-CRD,402,ai_risk_prediction,Clinical risk prediction models,0.929196403862649,0.932645578119752,0.9523809523809523,ready,
+eICU-CRD,402,early_warning,Continuous deterioration monitoring,0.8942151567335617,0.9126756919461304,1.0,ready,
+eICU-CRD,402,medication_safety,Medication safety and pharmacovigilance,0.4403337790021859,0.5284005348026231,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,402,interoperability_exchange,Data exchange and interoperability,0.7735578603841956,0.8688196441791298,1.0,not ready,STD02<0.3
+eICU-CRD,402,quality_registry,Quality reporting and research registries,0.8988130794473934,0.8703956281401442,1.0,ready,
+eICU-CRD,402,essential_foundations,Essential digital foundations,0.9572790007405447,0.9521228485867208,1.0,ready,
+eICU-CRD,403,general,General digital data maturity,0.8562972909972706,0.8562972909972706,0.9142857142857143,ready,
+eICU-CRD,403,ai_risk_prediction,Clinical risk prediction models,0.9445324095449402,0.9340787340073028,1.0,ready,
+eICU-CRD,403,early_warning,Continuous deterioration monitoring,0.8769520017602349,0.8935757253877392,1.0,ready,
+eICU-CRD,403,medication_safety,Medication safety and pharmacovigilance,0.39668320973665017,0.4760198516839802,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,403,interoperability_exchange,Data exchange and interoperability,0.7809145735194517,0.8746393193659573,1.0,not ready,STD02<0.3
+eICU-CRD,403,quality_registry,Quality reporting and research registries,0.8642426114049724,0.8383418548617141,1.0,ready,
+eICU-CRD,403,essential_foundations,Essential digital foundations,0.9529185237488299,0.9402487089045485,1.0,ready,
+eICU-CRD,404,general,General digital data maturity,0.8700486549543484,0.8700486549543484,0.8857142857142857,ready,
+eICU-CRD,404,ai_risk_prediction,Clinical risk prediction models,0.9402635414358842,0.9407759809680178,0.9523809523809523,ready,
+eICU-CRD,404,early_warning,Continuous deterioration monitoring,0.8826272372094672,0.9027352472483198,1.0,ready,
+eICU-CRD,404,medication_safety,Medication safety and pharmacovigilance,0.4438858369111533,0.532663004293384,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,404,interoperability_exchange,Data exchange and interoperability,0.7629149919833333,0.8603193162932643,1.0,not ready,STD02<0.3
+eICU-CRD,404,quality_registry,Quality reporting and research registries,0.892074831399577,0.8624643876721033,1.0,ready,
+eICU-CRD,404,essential_foundations,Essential digital foundations,0.9455649644080055,0.9421286525900859,1.0,ready,
+eICU-CRD,405,general,General digital data maturity,0.8679072200794481,0.8679072200794481,0.9142857142857143,ready,
+eICU-CRD,405,ai_risk_prediction,Clinical risk prediction models,0.8956354306412246,0.881961718001197,1.0,ready,
+eICU-CRD,405,early_warning,Continuous deterioration monitoring,0.9342831227977063,0.933165292562323,1.0,ready,
+eICU-CRD,405,medication_safety,Medication safety and pharmacovigilance,0.4911769491267652,0.5894123389521182,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,405,interoperability_exchange,Data exchange and interoperability,0.7780472976736746,0.8717254904680687,1.0,not ready,STD02<0.3
+eICU-CRD,405,quality_registry,Quality reporting and research registries,0.8962628654602228,0.8620081633312985,1.0,ready,
+eICU-CRD,405,essential_foundations,Essential digital foundations,0.9614125238322978,0.9480674964201485,1.0,ready,
+eICU-CRD,407,general,General digital data maturity,0.8626898115503756,0.8626898115503756,0.9142857142857143,ready,
+eICU-CRD,407,ai_risk_prediction,Clinical risk prediction models,0.9296833962360919,0.9155242045810714,1.0,ready,
+eICU-CRD,407,early_warning,Continuous deterioration monitoring,0.871128125310732,0.8943678788136996,1.0,ready,
+eICU-CRD,407,medication_safety,Medication safety and pharmacovigilance,0.4602909710627823,0.5523491652753387,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,407,interoperability_exchange,Data exchange and interoperability,0.7704897038964722,0.8663660472438576,1.0,not ready,STD02<0.3
+eICU-CRD,407,quality_registry,Quality reporting and research registries,0.8600390058414131,0.8366905493540467,1.0,ready,
+eICU-CRD,407,essential_foundations,Essential digital foundations,0.9249871483401816,0.9085940039072975,1.0,ready,
+eICU-CRD,408,general,General digital data maturity,0.8951052207109662,0.8951052207109662,0.8857142857142857,ready,
+eICU-CRD,408,ai_risk_prediction,Clinical risk prediction models,0.9610893924331194,0.9460737098588224,0.9523809523809523,ready,
+eICU-CRD,408,early_warning,Continuous deterioration monitoring,0.932233163171639,0.9396031476686201,1.0,ready,
+eICU-CRD,408,medication_safety,Medication safety and pharmacovigilance,0.4983611501141427,0.5980333801369713,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,408,interoperability_exchange,Data exchange and interoperability,0.7839773077446176,0.8761055865396319,1.0,not ready,STD02<0.3
+eICU-CRD,408,quality_registry,Quality reporting and research registries,0.8949581246333007,0.8648928029029613,1.0,ready,
+eICU-CRD,408,essential_foundations,Essential digital foundations,0.9592140047048804,0.9484673044951089,1.0,ready,
+eICU-CRD,409,general,General digital data maturity,0.49208379807246466,0.49208379807246466,0.6,not ready,
+eICU-CRD,409,ai_risk_prediction,Clinical risk prediction models,0.5138400565058766,0.5932720753827607,0.8571428571428571,not ready,AIR01<0.3
+eICU-CRD,409,early_warning,Continuous deterioration monitoring,0.43904136331939164,0.5975496096456419,0.8235294117647058,not ready,"CNT01<0.5, CMP01<0.6"
+eICU-CRD,409,medication_safety,Medication safety and pharmacovigilance,0.3333333333333333,0.5,0.21428571428571427,insufficient evidence,CMP06<0.5
+eICU-CRD,409,interoperability_exchange,Data exchange and interoperability,0.9106725764713246,0.9106725764713246,0.3125,insufficient evidence,
+eICU-CRD,409,quality_registry,Quality reporting and research registries,0.5603569395518966,0.6269244563430365,0.8666666666666667,not ready,CMP05<0.5
+eICU-CRD,409,essential_foundations,Essential digital foundations,0.49511421598098343,0.5318754554136299,0.9166666666666666,not ready,
+eICU-CRD,411,general,General digital data maturity,0.8897237814640157,0.8897237814640157,0.9142857142857143,ready,
+eICU-CRD,411,ai_risk_prediction,Clinical risk prediction models,0.8976050709995232,0.8948360360261054,1.0,ready,
+eICU-CRD,411,early_warning,Continuous deterioration monitoring,0.9379636978284721,0.9398115212364291,1.0,ready,
+eICU-CRD,411,medication_safety,Medication safety and pharmacovigilance,0.8317351063432689,0.7980821276119225,0.42857142857142855,insufficient evidence,
+eICU-CRD,411,interoperability_exchange,Data exchange and interoperability,0.7735970831969999,0.8685016067002664,1.0,not ready,STD02<0.3
+eICU-CRD,411,quality_registry,Quality reporting and research registries,0.8447447384595584,0.8316250647966604,1.0,ready,
+eICU-CRD,411,essential_foundations,Essential digital foundations,0.9278248018777492,0.8964749075053255,1.0,ready,
+eICU-CRD,412,general,General digital data maturity,0.8729743372829356,0.8729743372829356,0.8857142857142857,ready,
+eICU-CRD,412,ai_risk_prediction,Clinical risk prediction models,0.8603778033771559,0.8550087713234518,0.9523809523809523,ready,
+eICU-CRD,412,early_warning,Continuous deterioration monitoring,0.8716092409426262,0.8699452394539445,1.0,ready,
+eICU-CRD,412,medication_safety,Medication safety and pharmacovigilance,0.8326645718856751,0.7991974862628102,0.42857142857142855,insufficient evidence,
+eICU-CRD,412,interoperability_exchange,Data exchange and interoperability,0.7636758715379046,0.8601558811671918,1.0,not ready,STD02<0.3
+eICU-CRD,412,quality_registry,Quality reporting and research registries,0.8480638741864204,0.8198892077338474,1.0,ready,
+eICU-CRD,412,essential_foundations,Essential digital foundations,0.9049649645820134,0.8754349367637646,1.0,ready,
+eICU-CRD,413,general,General digital data maturity,0.869014852431918,0.869014852431918,0.9142857142857143,ready,
+eICU-CRD,413,ai_risk_prediction,Clinical risk prediction models,0.8936602229645013,0.8909249154582441,1.0,ready,
+eICU-CRD,413,early_warning,Continuous deterioration monitoring,0.9296739971151438,0.9295223322535978,1.0,ready,
+eICU-CRD,413,medication_safety,Medication safety and pharmacovigilance,0.8322610456298616,0.7987132547558339,0.42857142857142855,insufficient evidence,
+eICU-CRD,413,interoperability_exchange,Data exchange and interoperability,0.7741468795976828,0.8690109331675074,1.0,not ready,STD02<0.3
+eICU-CRD,413,quality_registry,Quality reporting and research registries,0.7697073743263905,0.7778512216216457,1.0,not ready,CMP05<0.5
+eICU-CRD,413,essential_foundations,Essential digital foundations,0.8772232803118722,0.8207138887422328,1.0,ready,
+eICU-CRD,414,general,General digital data maturity,0.7377845732298075,0.7377845732298075,0.8571428571428571,conditional,
+eICU-CRD,414,ai_risk_prediction,Clinical risk prediction models,0.7147668938007549,0.7465719938233392,0.9047619047619048,conditional,
+eICU-CRD,414,early_warning,Continuous deterioration monitoring,0.6512199463887095,0.7443645384591278,1.0,not ready,"CNT01<0.5, CMP01<0.6"
+eICU-CRD,414,medication_safety,Medication safety and pharmacovigilance,0.4799382716049383,0.575925925925926,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,414,interoperability_exchange,Data exchange and interoperability,0.7828738111176047,0.8759525782303351,1.0,not ready,STD02<0.3
+eICU-CRD,414,quality_registry,Quality reporting and research registries,0.7188851988116056,0.7134448665277526,1.0,conditional,
+eICU-CRD,414,essential_foundations,Essential digital foundations,0.746049270421663,0.7840018108748552,1.0,ready,
+eICU-CRD,416,general,General digital data maturity,0.9140495001595601,0.9140495001595601,0.9142857142857143,ready,
+eICU-CRD,416,ai_risk_prediction,Clinical risk prediction models,0.9500454561765788,0.9330124367734072,1.0,ready,
+eICU-CRD,416,early_warning,Continuous deterioration monitoring,0.8813943524667727,0.894858251761306,1.0,ready,
+eICU-CRD,416,medication_safety,Medication safety and pharmacovigilance,0.7509528030771381,0.7011433636925657,0.42857142857142855,insufficient evidence,
+eICU-CRD,416,interoperability_exchange,Data exchange and interoperability,0.7635323648930976,0.8601169403202714,1.0,not ready,STD02<0.3
+eICU-CRD,416,quality_registry,Quality reporting and research registries,0.877087366750038,0.8439389760507495,1.0,ready,
+eICU-CRD,416,essential_foundations,Essential digital foundations,0.9499684664147972,0.9350070142673982,1.0,ready,
+eICU-CRD,417,general,General digital data maturity,0.90122865806736,0.90122865806736,0.9142857142857143,ready,
+eICU-CRD,417,ai_risk_prediction,Clinical risk prediction models,0.8875280916319723,0.9000052556088757,1.0,ready,
+eICU-CRD,417,early_warning,Continuous deterioration monitoring,0.9276749830092051,0.9453754715866827,1.0,ready,
+eICU-CRD,417,medication_safety,Medication safety and pharmacovigilance,0.7933655669606706,0.7520386803528047,0.42857142857142855,insufficient evidence,
+eICU-CRD,417,interoperability_exchange,Data exchange and interoperability,0.7726902867271436,0.8680906493888465,1.0,not ready,STD02<0.3
+eICU-CRD,417,quality_registry,Quality reporting and research registries,0.9114337358214362,0.8861799271295713,1.0,ready,
+eICU-CRD,417,essential_foundations,Essential digital foundations,0.9806669743770781,0.9772221421143501,1.0,ready,
+eICU-CRD,419,general,General digital data maturity,0.8899322027107237,0.8899322027107237,0.8857142857142857,ready,
+eICU-CRD,419,ai_risk_prediction,Clinical risk prediction models,0.9694259227345569,0.9631644694756136,0.9523809523809523,ready,
+eICU-CRD,419,early_warning,Continuous deterioration monitoring,0.8396238743309177,0.8675244852120976,1.0,ready,
+eICU-CRD,419,medication_safety,Medication safety and pharmacovigilance,0.6337214793697802,0.5604657752437362,0.42857142857142855,insufficient evidence,
+eICU-CRD,419,interoperability_exchange,Data exchange and interoperability,0.7436352115557585,0.8440397537908007,1.0,not ready,STD02<0.3
+eICU-CRD,419,quality_registry,Quality reporting and research registries,0.8859991134795533,0.8592934275780398,1.0,ready,
+eICU-CRD,419,essential_foundations,Essential digital foundations,0.9741554706306707,0.9669213889428883,1.0,ready,
+eICU-CRD,420,general,General digital data maturity,0.9070410431186922,0.9070410431186922,0.9142857142857143,ready,
+eICU-CRD,420,ai_risk_prediction,Clinical risk prediction models,0.9803413552939145,0.9751731165076548,1.0,ready,
+eICU-CRD,420,early_warning,Continuous deterioration monitoring,0.8921723158662372,0.9139436923106562,1.0,ready,
+eICU-CRD,420,medication_safety,Medication safety and pharmacovigilance,0.6846168791597217,0.6215402549916661,0.42857142857142855,insufficient evidence,
+eICU-CRD,420,interoperability_exchange,Data exchange and interoperability,0.7396205305392871,0.841186701278508,1.0,not ready,STD02<0.3
+eICU-CRD,420,quality_registry,Quality reporting and research registries,0.9064559902341246,0.8765251152958039,1.0,ready,
+eICU-CRD,420,essential_foundations,Essential digital foundations,0.9888565401340553,0.9897421823097106,1.0,ready,
+eICU-CRD,421,general,General digital data maturity,0.933983550422482,0.933983550422482,0.9142857142857143,ready,
+eICU-CRD,421,ai_risk_prediction,Clinical risk prediction models,0.9709443150568122,0.9574117093054193,1.0,ready,
+eICU-CRD,421,early_warning,Continuous deterioration monitoring,0.9555934901701956,0.9599642724199364,1.0,ready,
+eICU-CRD,421,medication_safety,Medication safety and pharmacovigilance,0.8330940805401035,0.7997128966481242,0.42857142857142855,insufficient evidence,
+eICU-CRD,421,interoperability_exchange,Data exchange and interoperability,0.7720317376658252,0.8674978563627084,1.0,not ready,STD02<0.3
+eICU-CRD,421,quality_registry,Quality reporting and research registries,0.9021334692077864,0.8679274996280557,1.0,ready,
+eICU-CRD,421,essential_foundations,Essential digital foundations,0.981390350785591,0.9738271904387382,1.0,ready,
+eICU-CRD,422,general,General digital data maturity,0.8563755494242529,0.8563755494242529,0.8857142857142857,ready,
+eICU-CRD,422,ai_risk_prediction,Clinical risk prediction models,0.8999984043576668,0.9084523980968443,0.9523809523809523,ready,
+eICU-CRD,422,early_warning,Continuous deterioration monitoring,0.8135284276126126,0.8585766507090995,1.0,ready,
+eICU-CRD,422,medication_safety,Medication safety and pharmacovigilance,0.6560112580802994,0.5872135096963593,0.42857142857142855,insufficient evidence,
+eICU-CRD,422,interoperability_exchange,Data exchange and interoperability,0.7713404219432004,0.866593052098289,1.0,not ready,STD02<0.3
+eICU-CRD,422,quality_registry,Quality reporting and research registries,0.8087034471100271,0.817192109226106,1.0,not ready,CMP05<0.5
+eICU-CRD,422,essential_foundations,Essential digital foundations,0.9072517698682745,0.8862351223587608,1.0,ready,
+eICU-CRD,423,general,General digital data maturity,0.8450993555594646,0.8450993555594646,0.8857142857142857,ready,
+eICU-CRD,423,ai_risk_prediction,Clinical risk prediction models,0.926165293009249,0.9380553652308381,0.9523809523809523,ready,
+eICU-CRD,423,early_warning,Continuous deterioration monitoring,0.8375716591302774,0.8695435372926271,1.0,ready,
+eICU-CRD,423,medication_safety,Medication safety and pharmacovigilance,0.6213484568643358,0.5456181482372029,0.42857142857142855,insufficient evidence,
+eICU-CRD,423,interoperability_exchange,Data exchange and interoperability,0.7372410104329044,0.8392202986256609,1.0,not ready,STD02<0.3
+eICU-CRD,423,quality_registry,Quality reporting and research registries,0.765915418720222,0.7806282850608697,1.0,not ready,CMP05<0.5
+eICU-CRD,423,essential_foundations,Essential digital foundations,0.8977588763347478,0.8593057410681426,1.0,ready,
+eICU-CRD,424,general,General digital data maturity,0.8873653826176519,0.8873653826176519,0.8857142857142857,ready,
+eICU-CRD,424,ai_risk_prediction,Clinical risk prediction models,0.9454710575187182,0.9500827497351747,0.9523809523809523,ready,
+eICU-CRD,424,early_warning,Continuous deterioration monitoring,0.8525453153266557,0.8811190165617528,1.0,ready,
+eICU-CRD,424,medication_safety,Medication safety and pharmacovigilance,0.6702552124914757,0.6043062549897709,0.42857142857142855,insufficient evidence,
+eICU-CRD,424,interoperability_exchange,Data exchange and interoperability,0.7509999568634824,0.8500307247519345,1.0,not ready,STD02<0.3
+eICU-CRD,424,quality_registry,Quality reporting and research registries,0.8847996211854211,0.8670007775805906,1.0,ready,
+eICU-CRD,424,essential_foundations,Essential digital foundations,0.9598081267509911,0.9587020648152289,1.0,ready,
+eICU-CRD,425,general,General digital data maturity,0.8489900441138619,0.8489900441138619,0.8857142857142857,ready,
+eICU-CRD,425,ai_risk_prediction,Clinical risk prediction models,0.9134014330465885,0.921594964811534,0.9523809523809523,ready,
+eICU-CRD,425,early_warning,Continuous deterioration monitoring,0.8511590930488654,0.8776638391610426,1.0,ready,
+eICU-CRD,425,medication_safety,Medication safety and pharmacovigilance,0.6751158051761829,0.6101389662114194,0.42857142857142855,insufficient evidence,
+eICU-CRD,425,interoperability_exchange,Data exchange and interoperability,0.7432911679442282,0.8413829296062485,1.0,not ready,STD02<0.3
+eICU-CRD,425,quality_registry,Quality reporting and research registries,0.7506398390444354,0.7700493929697655,1.0,not ready,CMP05<0.5
+eICU-CRD,425,essential_foundations,Essential digital foundations,0.8640610639854902,0.8293071324506656,1.0,ready,
+eICU-CRD,428,general,General digital data maturity,0.8318321039519012,0.8318321039519012,0.9142857142857143,ready,
+eICU-CRD,428,ai_risk_prediction,Clinical risk prediction models,0.9438508962397507,0.9302829959342501,1.0,ready,
+eICU-CRD,428,early_warning,Continuous deterioration monitoring,0.8340720101850568,0.8613640190947249,1.0,ready,
+eICU-CRD,428,medication_safety,Medication safety and pharmacovigilance,0.4099459426605681,0.4196677418521217,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,428,interoperability_exchange,Data exchange and interoperability,0.7376233228044536,0.8396798441984161,1.0,not ready,STD02<0.3
+eICU-CRD,428,quality_registry,Quality reporting and research registries,0.7637432405284923,0.7757653675612569,1.0,not ready,CMP05<0.5
+eICU-CRD,428,essential_foundations,Essential digital foundations,0.8899282995474781,0.8484469176836619,1.0,ready,
+eICU-CRD,429,general,General digital data maturity,0.854268929706924,0.854268929706924,0.8857142857142857,ready,
+eICU-CRD,429,ai_risk_prediction,Clinical risk prediction models,0.9597721726434008,0.9561096708066051,0.9523809523809523,ready,
+eICU-CRD,429,early_warning,Continuous deterioration monitoring,0.8265765802341769,0.8527486664083377,1.0,ready,
+eICU-CRD,429,medication_safety,Medication safety and pharmacovigilance,0.3578085521252515,0.4293702625503018,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,429,interoperability_exchange,Data exchange and interoperability,0.7752786125983807,0.8701421341109119,1.0,not ready,STD02<0.3
+eICU-CRD,429,quality_registry,Quality reporting and research registries,0.8622406887519884,0.8455073927911081,1.0,ready,
+eICU-CRD,429,essential_foundations,Essential digital foundations,0.9458536283477602,0.9255893161994354,1.0,ready,
+eICU-CRD,433,general,General digital data maturity,0.8528051452758494,0.8528051452758494,0.9142857142857143,ready,
+eICU-CRD,433,ai_risk_prediction,Clinical risk prediction models,0.9410338206958532,0.9467271289075789,1.0,ready,
+eICU-CRD,433,early_warning,Continuous deterioration monitoring,0.8585901000082083,0.8816065999152422,1.0,ready,
+eICU-CRD,433,medication_safety,Medication safety and pharmacovigilance,0.36317200025064805,0.43580640030077766,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,433,interoperability_exchange,Data exchange and interoperability,0.7733283549538847,0.8685611936620827,1.0,not ready,STD02<0.3
+eICU-CRD,433,quality_registry,Quality reporting and research registries,0.8511102889159645,0.8387975876051441,1.0,ready,
+eICU-CRD,433,essential_foundations,Essential digital foundations,0.9495269466727617,0.9336282279154491,1.0,ready,
+eICU-CRD,434,general,General digital data maturity,0.8679521622858828,0.8679521622858828,0.9142857142857143,ready,
+eICU-CRD,434,ai_risk_prediction,Clinical risk prediction models,0.9258809313067314,0.9302834529184069,1.0,ready,
+eICU-CRD,434,early_warning,Continuous deterioration monitoring,0.8718077731961403,0.8947641902983527,1.0,ready,
+eICU-CRD,434,medication_safety,Medication safety and pharmacovigilance,0.39858646001273285,0.4783037520152794,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,434,interoperability_exchange,Data exchange and interoperability,0.7806745883526067,0.8744398298329195,1.0,not ready,STD02<0.3
+eICU-CRD,434,quality_registry,Quality reporting and research registries,0.9092318902845358,0.8807670939793879,1.0,ready,
+eICU-CRD,434,essential_foundations,Essential digital foundations,0.9666168559970968,0.9683417398906723,1.0,ready,
+eICU-CRD,435,general,General digital data maturity,0.8947093751600798,0.8947093751600798,0.9142857142857143,ready,
+eICU-CRD,435,ai_risk_prediction,Clinical risk prediction models,0.9513021591584044,0.9526614898224572,1.0,ready,
+eICU-CRD,435,early_warning,Continuous deterioration monitoring,0.9736390427348155,0.9730948419131484,1.0,ready,
+eICU-CRD,435,medication_safety,Medication safety and pharmacovigilance,0.49940367120915435,0.5992844054509853,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,435,interoperability_exchange,Data exchange and interoperability,0.7920871974512325,0.8836520624099584,1.0,not ready,STD02<0.3
+eICU-CRD,435,quality_registry,Quality reporting and research registries,0.8888653551970133,0.8656270150813115,1.0,ready,
+eICU-CRD,435,essential_foundations,Essential digital foundations,0.9704548154414739,0.9599970593860963,1.0,ready,
+eICU-CRD,436,general,General digital data maturity,0.8767493905028152,0.8767493905028152,0.9142857142857143,ready,
+eICU-CRD,436,ai_risk_prediction,Clinical risk prediction models,0.9361108768076938,0.9474171100621225,1.0,ready,
+eICU-CRD,436,early_warning,Continuous deterioration monitoring,0.8512974504549364,0.8761988354020017,1.0,ready,
+eICU-CRD,436,medication_safety,Medication safety and pharmacovigilance,0.5111230815714946,0.4739879992040608,0.42857142857142855,insufficient evidence,
+eICU-CRD,436,interoperability_exchange,Data exchange and interoperability,0.7373469626450381,0.8398735902246248,1.0,not ready,STD02<0.3
+eICU-CRD,436,quality_registry,Quality reporting and research registries,0.8966483271480225,0.8675894587452105,1.0,ready,
+eICU-CRD,436,essential_foundations,Essential digital foundations,0.982659325236379,0.9820542192097418,1.0,ready,
+eICU-CRD,437,general,General digital data maturity,0.842674138116061,0.842674138116061,0.8571428571428571,ready,
+eICU-CRD,437,ai_risk_prediction,Clinical risk prediction models,0.9287643048806237,0.9321893394339488,0.9047619047619048,not ready,CMP04<0.8
+eICU-CRD,437,early_warning,Continuous deterioration monitoring,0.8231624575400055,0.8590446729368129,1.0,ready,
+eICU-CRD,437,medication_safety,Medication safety and pharmacovigilance,0.3685697074797578,0.4422836489757094,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,437,interoperability_exchange,Data exchange and interoperability,0.7496008534541134,0.8495680878663652,1.0,not ready,STD02<0.3
+eICU-CRD,437,quality_registry,Quality reporting and research registries,0.8306655440428136,0.8268811851888486,1.0,ready,
+eICU-CRD,437,essential_foundations,Essential digital foundations,0.9059244708640927,0.8979464004464898,1.0,ready,
+eICU-CRD,438,general,General digital data maturity,0.8182486040309747,0.8182486040309747,0.9142857142857143,ready,
+eICU-CRD,438,ai_risk_prediction,Clinical risk prediction models,0.8963645914448736,0.9039686895103622,1.0,ready,
+eICU-CRD,438,early_warning,Continuous deterioration monitoring,0.7965527969866477,0.8376384324599349,1.0,ready,
+eICU-CRD,438,medication_safety,Medication safety and pharmacovigilance,0.3675606624282755,0.44107279491393064,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,438,interoperability_exchange,Data exchange and interoperability,0.751614249995378,0.8511606134011063,1.0,not ready,STD02<0.3
+eICU-CRD,438,quality_registry,Quality reporting and research registries,0.8164268257092128,0.8146762723629032,1.0,not ready,CMP05<0.5
+eICU-CRD,438,essential_foundations,Essential digital foundations,0.8834243258810724,0.8647113776158266,1.0,ready,
+eICU-CRD,439,general,General digital data maturity,0.8435161739542226,0.8435161739542226,0.9142857142857143,ready,
+eICU-CRD,439,ai_risk_prediction,Clinical risk prediction models,0.9273592144247771,0.9270231616134726,1.0,ready,
+eICU-CRD,439,early_warning,Continuous deterioration monitoring,0.8249311924454182,0.8574624135916556,1.0,ready,
+eICU-CRD,439,medication_safety,Medication safety and pharmacovigilance,0.3759349091871214,0.4511218910245457,0.42857142857142855,insufficient evidence,CMP06<0.5
+eICU-CRD,439,interoperability_exchange,Data exchange and interoperability,0.7511592774826497,0.850775157791082,1.0,not ready,STD02<0.3
+eICU-CRD,439,quality_registry,Quality reporting and research registries,0.8396890662741221,0.8303225518333033,1.0,ready,
+eICU-CRD,439,essential_foundations,Essential digital foundations,0.9165516070140339,0.9018992416652905,1.0,ready,
+eICU-CRD,440,general,General digital data maturity,0.8109855112450197,0.8109855112450197,0.9142857142857143,ready,
+eICU-CRD,440,ai_risk_prediction,Clinical risk prediction models,0.8344685690441829,0.8715720041513967,1.0,ready,
+eICU-CRD,440,early_warning,Continuous deterioration monitoring,0.7996853741315637,0.8155360719016643,1.0,ready,
+eICU-CRD,440,medication_safety,Medication safety and pharmacovigilance,0.4613927207414048,0.437109420025954,0.42857142857142855,insufficient evidence,
+eICU-CRD,440,interoperability_exchange,Data exchange and interoperability,0.7365089487478442,0.8388234266081268,1.0,not ready,STD02<0.3
+eICU-CRD,440,quality_registry,Quality reporting and research registries,0.7216733925586571,0.7420108554593022,1.0,not ready,CMP05<0.5
+eICU-CRD,440,essential_foundations,Essential digital foundations,0.8325059616505818,0.818567636840367,1.0,ready,
+eICU-CRD,443,general,General digital data maturity,0.9267581006822379,0.9267581006822379,0.9142857142857143,ready,
+eICU-CRD,443,ai_risk_prediction,Clinical risk prediction models,0.9693277838635107,0.9581870954838118,1.0,ready,
+eICU-CRD,443,early_warning,Continuous deterioration monitoring,0.9233825387784346,0.9251860037188078,1.0,ready,
+eICU-CRD,443,medication_safety,Medication safety and pharmacovigilance,0.8289481548806622,0.7947377858567947,0.42857142857142855,insufficient evidence,
+eICU-CRD,443,interoperability_exchange,Data exchange and interoperability,0.7863100824696041,0.8788176873094018,1.0,not ready,STD02<0.3
+eICU-CRD,443,quality_registry,Quality reporting and research registries,0.8733254454654669,0.8540084614102198,1.0,ready,
+eICU-CRD,443,essential_foundations,Essential digital foundations,0.9477875391343518,0.9281405247949007,1.0,ready,
+eICU-CRD,444,general,General digital data maturity,0.9065304246468366,0.9065304246468366,0.9142857142857143,ready,
+eICU-CRD,444,ai_risk_prediction,Clinical risk prediction models,0.9073927999004197,0.9086360316398482,1.0,ready,
+eICU-CRD,444,early_warning,Continuous deterioration monitoring,0.933835511302956,0.9311972021690336,1.0,ready,
+eICU-CRD,444,medication_safety,Medication safety and pharmacovigilance,0.8226614719314013,0.7871937663176816,0.42857142857142855,insufficient evidence,
+eICU-CRD,444,interoperability_exchange,Data exchange and interoperability,0.7601270602467814,0.8580204215227989,1.0,not ready,STD02<0.3
+eICU-CRD,444,quality_registry,Quality reporting and research registries,0.8650433136892655,0.8383311246083952,1.0,ready,
+eICU-CRD,444,essential_foundations,Essential digital foundations,0.933429784519732,0.9123027930276489,1.0,ready,
+eICU-CRD,445,general,General digital data maturity,0.8965434413819477,0.8965434413819477,0.9142857142857143,ready,
+eICU-CRD,445,ai_risk_prediction,Clinical risk prediction models,0.8655252720364534,0.890270574539332,1.0,ready,
+eICU-CRD,445,early_warning,Continuous deterioration monitoring,0.9434916392073537,0.9531467451892333,1.0,ready,
+eICU-CRD,445,medication_safety,Medication safety and pharmacovigilance,0.7986321757228932,0.7583586108674718,0.42857142857142855,insufficient evidence,
+eICU-CRD,445,interoperability_exchange,Data exchange and interoperability,0.7480408952760701,0.8458363958819873,1.0,not ready,STD02<0.3
+eICU-CRD,445,quality_registry,Quality reporting and research registries,0.8697010496672435,0.8457225322020459,1.0,ready,
+eICU-CRD,445,essential_foundations,Essential digital foundations,0.9491450839780499,0.9464493472949363,1.0,ready,
+eICU-CRD,447,general,General digital data maturity,0.8813320970864964,0.8813320970864964,0.8571428571428571,ready,
+eICU-CRD,447,ai_risk_prediction,Clinical risk prediction models,0.8481370471417089,0.8759793710430661,0.9047619047619048,ready,
+eICU-CRD,447,early_warning,Continuous deterioration monitoring,0.931751040424226,0.9346707042522961,1.0,ready,
+eICU-CRD,447,medication_safety,Medication safety and pharmacovigilance,0.8233141718022775,0.7879770061627329,0.42857142857142855,insufficient evidence,
+eICU-CRD,447,interoperability_exchange,Data exchange and interoperability,0.7640199283815847,0.8611824232826455,1.0,not ready,STD02<0.3
+eICU-CRD,447,quality_registry,Quality reporting and research registries,0.8440775362554865,0.8275636917174086,1.0,ready,
+eICU-CRD,447,essential_foundations,Essential digital foundations,0.9177835260845053,0.8971163882679293,1.0,ready,
+eICU-CRD,449,general,General digital data maturity,0.9241562895552549,0.9241562895552549,0.9142857142857143,ready,
+eICU-CRD,449,ai_risk_prediction,Clinical risk prediction models,0.9654896877663317,0.9535524316038041,1.0,ready,
+eICU-CRD,449,early_warning,Continuous deterioration monitoring,0.9509584263338509,0.9536120547571993,1.0,ready,
+eICU-CRD,449,medication_safety,Medication safety and pharmacovigilance,0.8241590314613388,0.7889908377536066,0.42857142857142855,insufficient evidence,
+eICU-CRD,449,interoperability_exchange,Data exchange and interoperability,0.7746589038160178,0.8696544301142936,1.0,not ready,STD02<0.3
+eICU-CRD,449,quality_registry,Quality reporting and research registries,0.8611950364300405,0.8465237680007913,1.0,ready,
+eICU-CRD,449,essential_foundations,Essential digital foundations,0.9434524220994112,0.9219952602669556,1.0,ready,
+eICU-CRD,452,general,General digital data maturity,0.9438407706036369,0.9438407706036369,0.8857142857142857,ready,
+eICU-CRD,452,ai_risk_prediction,Clinical risk prediction models,0.9822675997118246,0.9756610390891475,0.9523809523809523,ready,
+eICU-CRD,452,early_warning,Continuous deterioration monitoring,0.9665116025775362,0.9711896303035603,1.0,ready,
+eICU-CRD,452,medication_safety,Medication safety and pharmacovigilance,0.8150132826700401,0.7780159392040481,0.42857142857142855,insufficient evidence,
+eICU-CRD,452,interoperability_exchange,Data exchange and interoperability,0.7722411541837902,0.8677418848038675,1.0,not ready,STD02<0.3
+eICU-CRD,452,quality_registry,Quality reporting and research registries,0.9138494655290986,0.8856832132033798,1.0,ready,
+eICU-CRD,452,essential_foundations,Essential digital foundations,0.9851321666139806,0.9824784391612742,1.0,ready,
+eICU-CRD,458,general,General digital data maturity,0.9212548424747266,0.9212548424747266,0.9142857142857143,ready,
+eICU-CRD,458,ai_risk_prediction,Clinical risk prediction models,0.9514345480610712,0.9423752382083028,1.0,ready,
+eICU-CRD,458,early_warning,Continuous deterioration monitoring,0.9540486152630531,0.9607811084893539,1.0,ready,
+eICU-CRD,458,medication_safety,Medication safety and pharmacovigilance,0.8257866862447697,0.7909440234937236,0.42857142857142855,insufficient evidence,
+eICU-CRD,458,interoperability_exchange,Data exchange and interoperability,0.7698849207287405,0.8658277487538599,1.0,not ready,STD02<0.3
+eICU-CRD,458,quality_registry,Quality reporting and research registries,0.8877511946369855,0.8683267418255607,1.0,ready,
+eICU-CRD,458,essential_foundations,Essential digital foundations,0.9635693820690746,0.9503265414930668,1.0,ready,
+eICU-CRD,459,general,General digital data maturity,0.904240726319582,0.904240726319582,0.9142857142857143,ready,
+eICU-CRD,459,ai_risk_prediction,Clinical risk prediction models,0.8969627447021025,0.8947914931998551,1.0,ready,
+eICU-CRD,459,early_warning,Continuous deterioration monitoring,0.9363905740120559,0.9362835292555765,1.0,ready,
+eICU-CRD,459,medication_safety,Medication safety and pharmacovigilance,0.8287239817338795,0.7944687780806554,0.42857142857142855,insufficient evidence,
+eICU-CRD,459,interoperability_exchange,Data exchange and interoperability,0.7650922386940097,0.8620123578561565,1.0,not ready,STD02<0.3
+eICU-CRD,459,quality_registry,Quality reporting and research registries,0.8935111809902188,0.8637250160385519,1.0,ready,
+eICU-CRD,459,essential_foundations,Essential digital foundations,0.9557267670566261,0.9413849440588751,1.0,ready,
+eICU-CRD,56,general,General digital data maturity,0.881586282277476,0.881586282277476,0.8857142857142857,ready,
+eICU-CRD,56,ai_risk_prediction,Clinical risk prediction models,0.9212751924203155,0.9261590394567721,0.9523809523809523,ready,
+eICU-CRD,56,early_warning,Continuous deterioration monitoring,0.9100479131392537,0.9313106160128288,1.0,ready,
+eICU-CRD,56,medication_safety,Medication safety and pharmacovigilance,0.8111323799404996,0.7733588559285993,0.42857142857142855,insufficient evidence,
+eICU-CRD,56,interoperability_exchange,Data exchange and interoperability,0.7689170756266781,0.8651165183853685,1.0,not ready,STD02<0.3
+eICU-CRD,56,quality_registry,Quality reporting and research registries,0.777811051176638,0.7886315066411125,1.0,not ready,CMP05<0.5
+eICU-CRD,56,essential_foundations,Essential digital foundations,0.8986104871047842,0.8501048763446754,1.0,ready,
+eICU-CRD,58,general,General digital data maturity,0.8639641616176138,0.8639641616176138,0.8857142857142857,ready,
+eICU-CRD,58,ai_risk_prediction,Clinical risk prediction models,0.8899447341483796,0.8953383182592585,0.9523809523809523,ready,
+eICU-CRD,58,early_warning,Continuous deterioration monitoring,0.8919309106048621,0.908469894961156,1.0,ready,
+eICU-CRD,58,medication_safety,Medication safety and pharmacovigilance,0.8093655544606291,0.7712386653527549,0.42857142857142855,insufficient evidence,
+eICU-CRD,58,interoperability_exchange,Data exchange and interoperability,0.7665317516632674,0.8631750450471731,1.0,not ready,STD02<0.3
+eICU-CRD,58,quality_registry,Quality reporting and research registries,0.7622429361157171,0.7698341189151369,1.0,not ready,CMP05<0.5
+eICU-CRD,58,essential_foundations,Essential digital foundations,0.878009031752197,0.8241746681017009,1.0,ready,
+eICU-CRD,59,general,General digital data maturity,0.8689466510252736,0.8689466510252736,0.8857142857142857,ready,
+eICU-CRD,59,ai_risk_prediction,Clinical risk prediction models,0.9100234185827502,0.8975225359754558,0.9523809523809523,ready,
+eICU-CRD,59,early_warning,Continuous deterioration monitoring,0.8702937823997166,0.8857974624181157,1.0,ready,
+eICU-CRD,59,medication_safety,Medication safety and pharmacovigilance,0.8054845849147106,0.7665815018976527,0.42857142857142855,insufficient evidence,
+eICU-CRD,59,interoperability_exchange,Data exchange and interoperability,0.7688000526011806,0.8650265257389025,1.0,not ready,STD02<0.3
+eICU-CRD,59,quality_registry,Quality reporting and research registries,0.7522254892979984,0.7545214141775538,1.0,not ready,CMP05<0.5
+eICU-CRD,59,essential_foundations,Essential digital foundations,0.8682382066958662,0.8066537143564412,1.0,ready,
+eICU-CRD,60,general,General digital data maturity,0.8705799116482107,0.8705799116482107,0.8857142857142857,ready,
+eICU-CRD,60,ai_risk_prediction,Clinical risk prediction models,0.8919626610062524,0.8961988104409314,0.9523809523809523,ready,
+eICU-CRD,60,early_warning,Continuous deterioration monitoring,0.898202590136422,0.9145542532758876,1.0,ready,
+eICU-CRD,60,medication_safety,Medication safety and pharmacovigilance,0.8119713620151984,0.774365634418238,0.42857142857142855,insufficient evidence,
+eICU-CRD,60,interoperability_exchange,Data exchange and interoperability,0.7644726023641188,0.8615530754331312,1.0,not ready,STD02<0.3
+eICU-CRD,60,quality_registry,Quality reporting and research registries,0.7619547384029247,0.7700833073214192,1.0,not ready,CMP05<0.5
+eICU-CRD,60,essential_foundations,Essential digital foundations,0.877688222978131,0.8235000941245965,1.0,ready,
+eICU-CRD,61,general,General digital data maturity,0.8695957961801023,0.8695957961801023,0.8857142857142857,ready,
+eICU-CRD,61,ai_risk_prediction,Clinical risk prediction models,0.8961519128562656,0.890871333405366,0.9523809523809523,ready,
+eICU-CRD,61,early_warning,Continuous deterioration monitoring,0.9088364103961232,0.9193435807979616,1.0,ready,
+eICU-CRD,61,medication_safety,Medication safety and pharmacovigilance,0.8095402700352233,0.7714483240422682,0.42857142857142855,insufficient evidence,
+eICU-CRD,61,interoperability_exchange,Data exchange and interoperability,0.7631840363624267,0.8605174513300208,1.0,not ready,STD02<0.3
+eICU-CRD,61,quality_registry,Quality reporting and research registries,0.7636405914214123,0.7699513289863295,1.0,not ready,CMP05<0.5
+eICU-CRD,61,essential_foundations,Essential digital foundations,0.8827291463514366,0.8264060613744029,1.0,ready,
+eICU-CRD,63,general,General digital data maturity,0.8611490153797746,0.8611490153797746,0.9142857142857143,ready,
+eICU-CRD,63,ai_risk_prediction,Clinical risk prediction models,0.8682309993804458,0.8695956377112697,1.0,ready,
+eICU-CRD,63,early_warning,Continuous deterioration monitoring,0.9025819938903461,0.9123431723576176,1.0,ready,
+eICU-CRD,63,medication_safety,Medication safety and pharmacovigilance,0.8061508627252093,0.7673810352702513,0.42857142857142855,insufficient evidence,
+eICU-CRD,63,interoperability_exchange,Data exchange and interoperability,0.7736194795101751,0.868688775843442,1.0,not ready,STD02<0.3
+eICU-CRD,63,quality_registry,Quality reporting and research registries,0.7545555152020256,0.7610623517840456,1.0,not ready,CMP05<0.5
+eICU-CRD,63,essential_foundations,Essential digital foundations,0.8721084663091857,0.8160294803092109,1.0,ready,
+eICU-CRD,66,general,General digital data maturity,0.864734271750305,0.864734271750305,0.9142857142857143,ready,
+eICU-CRD,66,ai_risk_prediction,Clinical risk prediction models,0.8882912718720807,0.8779941797871924,1.0,ready,
+eICU-CRD,66,early_warning,Continuous deterioration monitoring,0.9003573920714251,0.8981980103315783,1.0,ready,
+eICU-CRD,66,medication_safety,Medication safety and pharmacovigilance,0.8041150350616372,0.7649380420739645,0.42857142857142855,insufficient evidence,
+eICU-CRD,66,interoperability_exchange,Data exchange and interoperability,0.767295528150205,0.8638081689169121,1.0,not ready,STD02<0.3
+eICU-CRD,66,quality_registry,Quality reporting and research registries,0.7413865998632159,0.7448739771714206,1.0,not ready,CMP05<0.5
+eICU-CRD,66,essential_foundations,Essential digital foundations,0.8562095020750166,0.7951675719059521,1.0,ready,
+eICU-CRD,67,general,General digital data maturity,0.8556077647205025,0.8556077647205025,0.9142857142857143,ready,
+eICU-CRD,67,ai_risk_prediction,Clinical risk prediction models,0.8835204743127857,0.8681253038294419,1.0,ready,
+eICU-CRD,67,early_warning,Continuous deterioration monitoring,0.8694917794612972,0.8798194426345874,1.0,ready,
+eICU-CRD,67,medication_safety,Medication safety and pharmacovigilance,0.8103929961368799,0.7724715953642558,0.42857142857142855,insufficient evidence,
+eICU-CRD,67,interoperability_exchange,Data exchange and interoperability,0.7667385573580346,0.8633691867084667,1.0,not ready,STD02<0.3
+eICU-CRD,67,quality_registry,Quality reporting and research registries,0.7483400477500594,0.7503884944220911,1.0,not ready,CMP05<0.5
+eICU-CRD,67,essential_foundations,Essential digital foundations,0.8625110662087009,0.7984815656804415,1.0,ready,
+eICU-CRD,68,general,General digital data maturity,0.8640441318166406,0.8640441318166406,0.8857142857142857,ready,
+eICU-CRD,68,ai_risk_prediction,Clinical risk prediction models,0.8739042829328367,0.8780403375781269,0.9523809523809523,ready,
+eICU-CRD,68,early_warning,Continuous deterioration monitoring,0.8959744587866404,0.9068487321697243,1.0,ready,
+eICU-CRD,68,medication_safety,Medication safety and pharmacovigilance,0.8013953129623044,0.7616743755547654,0.42857142857142855,insufficient evidence,
+eICU-CRD,68,interoperability_exchange,Data exchange and interoperability,0.7718199338123125,0.8674274542692819,1.0,not ready,STD02<0.3
+eICU-CRD,68,quality_registry,Quality reporting and research registries,0.7473964934040672,0.7546548375734939,1.0,not ready,CMP05<0.5
+eICU-CRD,68,essential_foundations,Essential digital foundations,0.865086069925237,0.8105538532228458,1.0,ready,
+eICU-CRD,69,general,General digital data maturity,0.8756372662996871,0.8756372662996871,0.8857142857142857,ready,
+eICU-CRD,69,ai_risk_prediction,Clinical risk prediction models,0.897128359673455,0.9083857609938575,0.9523809523809523,ready,
+eICU-CRD,69,early_warning,Continuous deterioration monitoring,0.9083274505159186,0.9277435918886878,1.0,ready,
+eICU-CRD,69,medication_safety,Medication safety and pharmacovigilance,0.8088069749524823,0.7710136239401453,0.42857142857142855,insufficient evidence,
+eICU-CRD,69,interoperability_exchange,Data exchange and interoperability,0.7691282455297564,0.865291612813855,1.0,not ready,STD02<0.3
+eICU-CRD,69,quality_registry,Quality reporting and research registries,0.7711064694842447,0.7810366515501883,1.0,not ready,CMP05<0.5
+eICU-CRD,69,essential_foundations,Essential digital foundations,0.8881529464816241,0.8387454858674345,1.0,ready,
+eICU-CRD,71,general,General digital data maturity,0.8709259423632961,0.8709259423632961,0.9142857142857143,ready,
+eICU-CRD,71,ai_risk_prediction,Clinical risk prediction models,0.8969638230759094,0.8986257038986283,1.0,ready,
+eICU-CRD,71,early_warning,Continuous deterioration monitoring,0.890527740457908,0.9022763678090376,1.0,ready,
+eICU-CRD,71,medication_safety,Medication safety and pharmacovigilance,0.8045426990547463,0.7654512388656955,0.42857142857142855,insufficient evidence,
+eICU-CRD,71,interoperability_exchange,Data exchange and interoperability,0.773686612674272,0.8689037742380681,1.0,not ready,STD02<0.3
+eICU-CRD,71,quality_registry,Quality reporting and research registries,0.7551443620879434,0.7607734897254012,1.0,not ready,CMP05<0.5
+eICU-CRD,71,essential_foundations,Essential digital foundations,0.8725742225883901,0.8159693363778117,1.0,ready,
+eICU-CRD,73,general,General digital data maturity,0.8916101301442413,0.8916101301442413,0.9142857142857143,ready,
+eICU-CRD,73,ai_risk_prediction,Clinical risk prediction models,0.9395672099762752,0.928152060191039,1.0,ready,
+eICU-CRD,73,early_warning,Continuous deterioration monitoring,0.9204158954734187,0.9235238015911124,1.0,ready,
+eICU-CRD,73,medication_safety,Medication safety and pharmacovigilance,0.804657405456378,0.7655888865476536,0.42857142857142855,insufficient evidence,
+eICU-CRD,73,interoperability_exchange,Data exchange and interoperability,0.7728591701819845,0.8682538069697664,1.0,not ready,STD02<0.3
+eICU-CRD,73,quality_registry,Quality reporting and research registries,0.7619381441573332,0.7667408369421183,1.0,not ready,CMP05<0.5
+eICU-CRD,73,essential_foundations,Essential digital foundations,0.879570123987206,0.8258113538289353,1.0,ready,
+eICU-CRD,79,general,General digital data maturity,0.9197889545205695,0.9197889545205695,0.9142857142857143,ready,
+eICU-CRD,79,ai_risk_prediction,Clinical risk prediction models,0.9541910564890071,0.953284610093396,1.0,ready,
+eICU-CRD,79,early_warning,Continuous deterioration monitoring,0.9065925138765304,0.9173188139126355,1.0,ready,
+eICU-CRD,79,medication_safety,Medication safety and pharmacovigilance,0.7530845854914673,0.7037015025897608,0.42857142857142855,insufficient evidence,
+eICU-CRD,79,interoperability_exchange,Data exchange and interoperability,0.766658788135544,0.8631454997781312,1.0,not ready,STD02<0.3
+eICU-CRD,79,quality_registry,Quality reporting and research registries,0.9014426769872912,0.8750660546269379,1.0,ready,
+eICU-CRD,79,essential_foundations,Essential digital foundations,0.9681732553373941,0.9652382885595983,1.0,ready,
+eICU-CRD,83,general,General digital data maturity,0.9070575127175442,0.9070575127175442,0.8571428571428571,ready,
+eICU-CRD,83,ai_risk_prediction,Clinical risk prediction models,0.9534357961881345,0.9561914513096328,0.9047619047619048,ready,
+eICU-CRD,83,early_warning,Continuous deterioration monitoring,0.8712555051627602,0.8986408493043367,1.0,ready,
+eICU-CRD,83,medication_safety,Medication safety and pharmacovigilance,0.7034729068259419,0.6441674881911302,0.42857142857142855,insufficient evidence,
+eICU-CRD,83,interoperability_exchange,Data exchange and interoperability,0.7675342950022618,0.863773158554595,1.0,not ready,STD02<0.3
+eICU-CRD,83,quality_registry,Quality reporting and research registries,0.9205833366715941,0.8933872932981156,1.0,ready,
+eICU-CRD,83,essential_foundations,Essential digital foundations,0.9904305796918327,0.9894747930785703,1.0,ready,
+eICU-CRD,84,general,General digital data maturity,0.8302412410464102,0.8302412410464102,0.8571428571428571,ready,
+eICU-CRD,84,ai_risk_prediction,Clinical risk prediction models,0.8984380766412317,0.9180980075097417,0.9047619047619048,ready,
+eICU-CRD,84,early_warning,Continuous deterioration monitoring,0.8247253851656178,0.8560472873637941,1.0,ready,
+eICU-CRD,84,medication_safety,Medication safety and pharmacovigilance,0.6644596852794079,0.5973516223352895,0.42857142857142855,insufficient evidence,
+eICU-CRD,84,interoperability_exchange,Data exchange and interoperability,0.7613323485472098,0.8564290501675146,1.0,not ready,STD02<0.3
+eICU-CRD,84,quality_registry,Quality reporting and research registries,0.8890882176179857,0.8779696085565137,1.0,ready,
+eICU-CRD,84,essential_foundations,Essential digital foundations,0.9570167588914412,0.9569429420686453,1.0,ready,
+eICU-CRD,85,general,General digital data maturity,0.8954727303684096,0.8954727303684096,0.8571428571428571,ready,
+eICU-CRD,85,ai_risk_prediction,Clinical risk prediction models,0.9583774718966906,0.9616328991909292,0.9047619047619048,ready,
+eICU-CRD,85,early_warning,Continuous deterioration monitoring,0.8487535312280363,0.8708085729996613,1.0,ready,
+eICU-CRD,85,medication_safety,Medication safety and pharmacovigilance,0.6682254603363177,0.6018705524035812,0.42857142857142855,insufficient evidence,
+eICU-CRD,85,interoperability_exchange,Data exchange and interoperability,0.7815897545786861,0.8752718036629489,1.0,not ready,STD02<0.3
+eICU-CRD,85,quality_registry,Quality reporting and research registries,0.8707880442553021,0.8601746690210926,1.0,ready,
+eICU-CRD,85,essential_foundations,Essential digital foundations,0.9408085838207906,0.9339583057937519,1.0,ready,
+eICU-CRD,86,general,General digital data maturity,0.8271519627082677,0.8271519627082677,0.8571428571428571,ready,
+eICU-CRD,86,ai_risk_prediction,Clinical risk prediction models,0.8439706063304623,0.8846273416971137,0.9047619047619048,ready,
+eICU-CRD,86,early_warning,Continuous deterioration monitoring,0.8733923190660701,0.9074499005033582,1.0,ready,
+eICU-CRD,86,medication_safety,Medication safety and pharmacovigilance,0.7395192470100715,0.6874230964120858,0.42857142857142855,insufficient evidence,
+eICU-CRD,86,interoperability_exchange,Data exchange and interoperability,0.7568287470973788,0.8553667160129315,1.0,not ready,STD02<0.3
+eICU-CRD,86,quality_registry,Quality reporting and research registries,0.9324091056922813,0.9078305986712927,1.0,ready,
+eICU-CRD,86,essential_foundations,Essential digital foundations,0.9894827394827396,0.9917998667998669,1.0,ready,
+eICU-CRD,90,general,General digital data maturity,0.9061620608795561,0.9061620608795561,0.8571428571428571,ready,
+eICU-CRD,90,ai_risk_prediction,Clinical risk prediction models,0.9221725778391495,0.94880272670337,0.9047619047619048,not ready,CMP04<0.8
+eICU-CRD,90,early_warning,Continuous deterioration monitoring,0.9218020695980477,0.9352731322334723,1.0,ready,
+eICU-CRD,90,medication_safety,Medication safety and pharmacovigilance,0.7325782064592038,0.6790938477510446,0.42857142857142855,insufficient evidence,
+eICU-CRD,90,interoperability_exchange,Data exchange and interoperability,0.7531014958374581,0.8524811966699666,1.0,not ready,STD02<0.3
+eICU-CRD,90,quality_registry,Quality reporting and research registries,0.8565240109103927,0.8469050365228299,1.0,ready,
+eICU-CRD,90,essential_foundations,Essential digital foundations,0.9217204991149991,0.9306759867677364,1.0,ready,
+eICU-CRD,91,general,General digital data maturity,0.8234488644245488,0.8234488644245488,0.8571428571428571,ready,
+eICU-CRD,91,ai_risk_prediction,Clinical risk prediction models,0.8463894792954014,0.8705721670003878,0.9047619047619048,ready,
+eICU-CRD,91,early_warning,Continuous deterioration monitoring,0.8117258921308789,0.8680835861296086,1.0,not ready,CNT01<0.5
+eICU-CRD,91,medication_safety,Medication safety and pharmacovigilance,0.7205243124628132,0.6720365823627832,0.42857142857142855,insufficient evidence,
+eICU-CRD,91,interoperability_exchange,Data exchange and interoperability,0.775107737747637,0.8697791018098879,1.0,not ready,STD02<0.3
+eICU-CRD,91,quality_registry,Quality reporting and research registries,0.9267266416876752,0.9029616976940539,1.0,ready,
+eICU-CRD,91,essential_foundations,Essential digital foundations,0.978628768780465,0.9830141454467421,1.0,ready,
+eICU-CRD,92,general,General digital data maturity,0.8709207738517086,0.8709207738517086,0.9142857142857143,ready,
+eICU-CRD,92,ai_risk_prediction,Clinical risk prediction models,0.887199261844593,0.8962990982590296,1.0,ready,
+eICU-CRD,92,early_warning,Continuous deterioration monitoring,0.8334516892574959,0.8639954053222765,1.0,ready,
+eICU-CRD,92,medication_safety,Medication safety and pharmacovigilance,0.6664905027248808,0.599788603269857,0.42857142857142855,insufficient evidence,
+eICU-CRD,92,interoperability_exchange,Data exchange and interoperability,0.7778879955025633,0.8707640543177264,1.0,not ready,STD02<0.3
+eICU-CRD,92,quality_registry,Quality reporting and research registries,0.9035171305070868,0.8800453576733358,1.0,ready,
+eICU-CRD,92,essential_foundations,Essential digital foundations,0.9739563838740007,0.9706004249276574,1.0,ready,
+eICU-CRD,93,general,General digital data maturity,0.8480709251379683,0.8480709251379683,0.8571428571428571,ready,
+eICU-CRD,93,ai_risk_prediction,Clinical risk prediction models,0.9389675096580944,0.9485156339144117,0.9047619047619048,ready,
+eICU-CRD,93,early_warning,Continuous deterioration monitoring,0.8521029101106936,0.8841102371328835,1.0,ready,
+eICU-CRD,93,medication_safety,Medication safety and pharmacovigilance,0.6866611915960005,0.6239934299152006,0.42857142857142855,insufficient evidence,
+eICU-CRD,93,interoperability_exchange,Data exchange and interoperability,0.7748358710256211,0.8697471691585955,1.0,not ready,STD02<0.3
+eICU-CRD,93,quality_registry,Quality reporting and research registries,0.9079380603439835,0.8897125888945028,1.0,ready,
+eICU-CRD,93,essential_foundations,Essential digital foundations,0.9702700541987417,0.9749019712793114,1.0,ready,
+eICU-CRD,95,general,General digital data maturity,0.8547207934603622,0.8547207934603622,0.8857142857142857,ready,
+eICU-CRD,95,ai_risk_prediction,Clinical risk prediction models,0.8472944420373478,0.8739349447362291,0.9523809523809523,ready,
+eICU-CRD,95,early_warning,Continuous deterioration monitoring,0.8056518288270595,0.8512566543805609,1.0,ready,
+eICU-CRD,95,medication_safety,Medication safety and pharmacovigilance,0.6594206826361829,0.5913048191634195,0.42857142857142855,insufficient evidence,
+eICU-CRD,95,interoperability_exchange,Data exchange and interoperability,0.7772349092479193,0.8717830239880197,1.0,not ready,STD02<0.3
+eICU-CRD,95,quality_registry,Quality reporting and research registries,0.9102586187629629,0.8882742630664718,1.0,ready,
+eICU-CRD,95,essential_foundations,Essential digital foundations,0.9799782169998629,0.9780064935628343,1.0,ready,
+eICU-CRD,96,general,General digital data maturity,0.8599379008553623,0.8599379008553623,0.8571428571428571,ready,
+eICU-CRD,96,ai_risk_prediction,Clinical risk prediction models,0.8787254542339525,0.8956040844312247,0.9047619047619048,ready,
+eICU-CRD,96,early_warning,Continuous deterioration monitoring,0.8284521139081638,0.8674121285051198,1.0,ready,
+eICU-CRD,96,medication_safety,Medication safety and pharmacovigilance,0.6935936302588891,0.6323123563106672,0.42857142857142855,insufficient evidence,
+eICU-CRD,96,interoperability_exchange,Data exchange and interoperability,0.7164455409512185,0.8231107808483188,1.0,not ready,STD02<0.3
+eICU-CRD,96,quality_registry,Quality reporting and research registries,0.9098956036934248,0.8780984646909418,1.0,ready,
+eICU-CRD,96,essential_foundations,Essential digital foundations,0.9708762415368882,0.9708033890670477,1.0,ready,
+Zigong,zigong,general,General digital data maturity,0.8153530381817653,0.8153530381817653,0.6857142857142857,ready,
+Zigong,zigong,ai_risk_prediction,Clinical risk prediction models,0.8730421499855616,0.8603019129286688,0.9047619047619048,ready,
+Zigong,zigong,early_warning,Continuous deterioration monitoring,0.7031099823513908,0.7011980984287807,0.35294117647058826,insufficient evidence,
+Zigong,zigong,medication_safety,Medication safety and pharmacovigilance,0.6699700999003675,0.5874626248754594,0.35714285714285715,insufficient evidence,
+Zigong,zigong,interoperability_exchange,Data exchange and interoperability,0.5587589090263101,0.6438001864525769,1.0,not ready,STD02<0.3
+Zigong,zigong,quality_registry,Quality reporting and research registries,0.8754249943420889,0.8353388837820863,1.0,ready,
+Zigong,zigong,essential_foundations,Essential digital foundations,0.9372535012375365,0.9506388454457253,0.9166666666666666,ready,

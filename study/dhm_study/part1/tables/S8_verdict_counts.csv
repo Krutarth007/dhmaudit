@@ -1,0 +1,22 @@
+node,profile,ready,conditional,not ready,insufficient evidence
+MIMIC-IV,ai_risk_prediction,1,0,0,0
+MIMIC-IV,early_warning,1,0,0,0
+MIMIC-IV,essential_foundations,1,0,0,0
+MIMIC-IV,general,1,0,0,0
+MIMIC-IV,interoperability_exchange,0,0,1,0
+MIMIC-IV,medication_safety,1,0,0,0
+MIMIC-IV,quality_registry,1,0,0,0
+Zigong,ai_risk_prediction,1,0,0,0
+Zigong,early_warning,0,0,0,1
+Zigong,essential_foundations,1,0,0,0
+Zigong,general,1,0,0,0
+Zigong,interoperability_exchange,0,0,1,0
+Zigong,medication_safety,0,0,0,1
+Zigong,quality_registry,1,0,0,0
+eICU-CRD,ai_risk_prediction,161,1,26,0
+eICU-CRD,early_warning,176,0,12,0
+eICU-CRD,essential_foundations,188,0,0,0
+eICU-CRD,general,186,2,0,0
+eICU-CRD,interoperability_exchange,0,0,188,0
+eICU-CRD,medication_safety,0,0,0,188
+eICU-CRD,quality_registry,133,2,53,0

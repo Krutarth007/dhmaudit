@@ -1,0 +1,8 @@
+{
+  "time_origin": {
+    "transfer to an ICU": 1415,
+    "admitted to an ICU": 1373,
+    "hospital admission (no ICU entry recorded)": 2
+  },
+  "outcome": "death at hospital discharge (Status_Discharge)"
+}

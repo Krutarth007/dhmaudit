@@ -1,0 +1,36 @@
+{
+  "RUN_MODE": "full",
+  "WINDOW_H": 24,
+  "EVENT_WINDOW_H": 72,
+  "AGE_MIN": 18,
+  "MIN_LOS_H": 4.0,
+  "MIN_HOSPITAL_N": 50,
+  "MIN_UNIT_N": 30,
+  "MIN_CELL": 10,
+  "BOOTSTRAP": 500,
+  "SEED": 2026,
+  "CHUNKSIZE": 500000,
+  "USE_PARQUET": true,
+  "GROUPINGS": {
+    "hospital": [
+      "site_id"
+    ],
+    "unit": [
+      "site_id",
+      "unit_id"
+    ]
+  },
+  "PANEL": {
+    "MIMIC-IV": {
+      "encounters": 3000
+    },
+    "eICU-CRD": {
+      "hospitals": 40,
+      "per_hospital": 75,
+      "min_hospital_n": 100
+    },
+    "Zigong": {
+      "encounters": 1200
+    }
+  }
+}

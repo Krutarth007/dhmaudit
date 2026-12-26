@@ -1,0 +1,5 @@
+measure,MIMIC-IV,eICU-CRD,Zigong
+Scored indicators assessable in every hospital,34.0,30.0,24.0
+Scored indicators assessable in some hospitals,0.0,2.0,0.0
+Scored indicators never assessable,1.0,3.0,11.0
+"Evidence coverage index (mean coverage, scored)",0.971,0.902,0.686

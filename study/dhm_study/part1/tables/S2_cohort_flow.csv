@@ -1,0 +1,13 @@
+database,step,n
+MIMIC-IV,Encounters in the source,73181
+MIMIC-IV,Length of stay >= 4 h (or not recorded),72582
+MIMIC-IV,Age >= 18 years (or not recorded),72582
+MIMIC-IV,Hospital identifier recorded,72582
+eICU-CRD,Encounters in the source,200859
+eICU-CRD,Length of stay >= 4 h (or not recorded),188789
+eICU-CRD,Age >= 18 years (or not recorded),188305
+eICU-CRD,Hospital identifier recorded,188305
+Zigong,Encounters in the source,2790
+Zigong,Length of stay >= 4 h (or not recorded),2725
+Zigong,Age >= 18 years (or not recorded),2681
+Zigong,Hospital identifier recorded,2681

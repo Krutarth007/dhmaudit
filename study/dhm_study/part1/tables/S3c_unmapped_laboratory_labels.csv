@@ -1,0 +1,41 @@
+database,category,label,rows
+Zigong,Blood analysis (five categories),Number of neutrophils (neu#),15429
+Zigong,Blood analysis (five categories),Neutrophil ratio (neu%),15075
+Zigong,Blood analysis (five categories),Platelet hematocrit (PCT),14864
+Zigong,Blood analysis (five categories),Lymphocyte ratio (lym%),14817
+Zigong,Blood analysis (five categories),Red blood cell (RBC),14770
+Zigong,Blood analysis (five categories),Hematocrit (HCT),14730
+Zigong,Blood analysis (five categories),Number of lymphocytes (lym#),14614
+Zigong,Blood analysis (five categories),Standard deviation of red blood cell distribution width (rdwsd),14307
+Zigong,Blood analysis (five categories),Number of monocytes (mon#),14209
+Zigong,Renal function (hospitalized),Glomerular filtration rate (EGFR),14175
+Zigong,Blood analysis (five categories),Monocyte ratio (Mon%),14047
+Zigong,Renal function (hospitalized),Uric acid (UA),14008
+Zigong,Blood analysis (five categories),Mean corpuscular volume (MCV),14008
+Zigong,Blood gas analysis combination,Standard residual base (be (ECF)),13954
+Zigong,Blood gas analysis combination,Total carbon dioxide (ctco2),13851
+Zigong,Blood gas analysis combination,Measured residual alkali (be (b)),13829
+Zigong,Blood gas analysis combination,Anion gap (angap),13766
+Zigong,Blood gas analysis combination,Standard bicarbonate (hco3std),13633
+Zigong,Renal function (hospitalized),Cystatin C (CysC),13509
+Zigong,Blood gas analysis combination,Oxygenated hemoglobin (fo2hb),13276
+Zigong,Coagulation routine,Activated partial thromboplastin time (APTT),13208
+Zigong,Blood gas analysis combination,Reduced hemoglobin (fhhb),12902
+Zigong,Blood analysis (five categories),Mean platelet volume (MPV),12748
+Zigong,Coagulation routine,Fibrinogen (FIB),12594
+Zigong,Coagulation routine,Prothrombin activity (PT%),12401
+Zigong,Blood analysis (five categories),Mean hemoglobin concentration (MCHC),12372
+Zigong,Coagulation routine,Prothrombin time (PT),12353
+Zigong,Coagulation routine,Thrombin time (TT),12298
+Zigong,Coagulation routine,International normalized ratio (INR),12186
+Zigong,Coagulation routine,Prothrombin time ratio (PTR),12021
+Zigong,Blood analysis (five categories),Mean hemoglobin (MCH),11764
+Zigong,Electrolyte 2,Chlorine (CL),11342
+Zigong,Blood analysis (five categories),Coefficient of variation of erythrocyte distribution width (rdwcv),11310
+Zigong,Electrolyte 2,Carbon dioxide (CO2),11306
+Zigong,Blood analysis (five categories),Eosinophil ratio (EOS%),11293
+Zigong,Electrolyte 2,Inorganic phosphorus (P),11180
+Zigong,Electrolyte 2,Anion gap,11162
+Zigong,Blood analysis (five categories),Eosinophil count (eos#),11083
+Zigong,Electrolyte 2,Calcium (CA),10913
+Zigong,Electrolyte 2,Serum magnesium (mg),10596

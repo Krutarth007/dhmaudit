@@ -1,0 +1,29 @@
+Digital maturity was measured with dhmaudit 0.1.6 (indicator catalogue 2026.3),
+which translates each database into a canonical event model and computes 47 indicators in 10 dimensions
+(35 scored, 12 descriptive). The encounter was the ICU stay (MIMIC-IV), the ICU unit stay (eICU-CRD) or
+the ICU episode (Zigong, starting at the admitting ICU or the first transfer to an ICU, because Zigong
+times are recorded from hospital admission); hospital-wide rows were kept from 24 h before ICU entry.
+Events known only to the day were placed at the midpoint of their day and excluded from hour-level
+continuity and duplicate checks. Zigong laboratory tests, named in free text, were matched to concepts by label with exclusions for other
+analytes that share a name (red cell and platelet indices, oximetry fractions, bilirubin fractions,
+glycated haemoglobin, lactate dehydrogenase) and without temperature-corrected blood gas values; the full
+mapping is reported in Table S3b. An entry counted as coded when it carried an identifier or a term chosen
+from a list kept by the source system (MIMIC-IV item identifiers, eICU-CRD standardised laboratory names
+and pick-list paths, Zigong laboratory catalogue names); medication names without an identifier counted
+as uncoded.
+Events were read up to 72 h after the start of each encounter; completeness, continuity and
+AI-readiness indicators used the first 24 h. Short text labels of documentation fields (at most 60 characters, as chosen from pick lists) were
+counted as structured, units fixed by a data dictionary
+were used only to interpret values, and indicators whose underlying field is absent from a source were
+reported as not assessable rather than zero. Encounter-level values were summarised per hospital and
+per care unit as encounter-weighted means with 500 Poisson bootstrap replicates for 95% confidence
+intervals (bias-adjusted for largest-minus-smallest equity gaps). Scores were linear between predefined
+floors and targets; stages were cumulative with a threshold of 0.6 and at least 50% of a stage's
+indicators assessable; fitness-for-purpose verdicts used seven predefined profiles with minimum
+requirements. Hospital-level summaries were restricted to hospitals with at least 50 encounters
+and unit-level summaries to units with at least 30. Results were combined across databases from
+aggregate-only summaries with small-cell suppression below 10 encounters. Funnel plots used the
+pooled within-hospital standard deviation, over-dispersion estimated from z-scores winsorised at the
+10th and 90th percentiles and additive random-effects control limits. All input files were
+fingerprinted with SHA-256 and the full configuration, software versions and results are archived
+with the code.

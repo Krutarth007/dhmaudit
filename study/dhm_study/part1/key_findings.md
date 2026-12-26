@@ -1,0 +1,20 @@
+- Cohorts: MIMIC-IV 72,582 ICU stays; eICU-CRD 188,305 unit stays in 208 hospitals (188 with >= 50 stays); Zigong 2,681 ICU episodes.
+- Evidence coverage, MIMIC-IV: 34 of 35 scored indicators assessable in every hospital, 1 never assessable (coverage index 0.97).
+- Evidence coverage, eICU-CRD: 30 of 35 scored indicators assessable in every hospital, 3 never assessable (coverage index 0.90).
+- Evidence coverage, Zigong: 24 of 35 scored indicators assessable in every hospital, 11 never assessable (coverage index 0.69).
+- Hospital stages, eICU-CRD: stage 3 1, stage 4 2, stage 5 185.
+- MIMIC-IV reached stage 5 (AI-ready and equitable); All stages assessed.
+- Zigong reached stage 3 (Standardised and interoperable); Stage 4 could not be assessed with the available data (assessable share 17%).
+- General maturity score across eICU-CRD hospitals: median 0.88 (IQR 0.85 to 0.90, range 0.62 to 0.94).
+- Clinical risk prediction models: eICU-CRD hospitals ready 86%, conditional 1%, not ready 14%, insufficient evidence 0%.
+- Continuous deterioration monitoring: eICU-CRD hospitals ready 94%, conditional 0%, not ready 6%, insufficient evidence 0%.
+- Medication safety and pharmacovigilance: eICU-CRD hospitals ready 0%, conditional 0%, not ready 0%, insufficient evidence 100%.
+- CMP02 (Core laboratory tests present): over-dispersion 42.9; 65% of hospitals outside 99.8% limits (8% with random-effects limits; between-hospital SD 0.066).
+- CNT01 (Hourly vital sign coverage): over-dispersion 100.6; 75% of hospitals outside 99.8% limits (9% with random-effects limits; between-hospital SD 0.044).
+- TML02 (Documentation entered late): over-dispersion 1167.3; 96% of hospitals outside 99.8% limits (1% with random-effects limits; between-hospital SD 0.139).
+- AIR01 (Model-ready encounters): over-dispersion 42.4; 64% of hospitals outside 99.8% limits (8% with random-effects limits; between-hospital SD 0.084).
+- AUT02 (Terminal digit preference): over-dispersion 23.3; 56% of hospitals outside 99.8% limits (3% with random-effects limits; between-hospital SD 0.010).
+- CNF04 (Laboratory units recorded): over-dispersion 255.6; 90% of hospitals outside 99.8% limits (0% with random-effects limits; between-hospital SD 0.011).
+- STD01 (Entries coded): over-dispersion 114.5; 80% of hospitals outside 99.8% limits (4% with random-effects limits; between-hospital SD 0.032).
+- CNT04 (Daily laboratory coverage): over-dispersion 28.3; 58% of hospitals outside 99.8% limits (13% with random-effects limits; between-hospital SD 0.041).
+- Within-hospital spread between care units: median 0.01 across 42 multi-unit eICU-CRD hospitals.

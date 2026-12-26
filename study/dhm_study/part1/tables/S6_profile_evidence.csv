@@ -1,0 +1,22 @@
+database,profile,title,evidence_median,evidence_min,evidence_max,share_insufficient
+MIMIC-IV,ai_risk_prediction,Clinical risk prediction models,1.0,1.0,1.0,0.0
+MIMIC-IV,early_warning,Continuous deterioration monitoring,0.8823529411764706,0.8823529411764706,0.8823529411764706,0.0
+MIMIC-IV,essential_foundations,Essential digital foundations,1.0,1.0,1.0,0.0
+MIMIC-IV,general,General digital data maturity,0.9714285714285714,0.9714285714285714,0.9714285714285714,0.0
+MIMIC-IV,interoperability_exchange,Data exchange and interoperability,1.0,1.0,1.0,0.0
+MIMIC-IV,medication_safety,Medication safety and pharmacovigilance,1.0,1.0,1.0,0.0
+MIMIC-IV,quality_registry,Quality reporting and research registries,1.0,1.0,1.0,0.0
+eICU-CRD,ai_risk_prediction,Clinical risk prediction models,1.0,0.9047619047619048,1.0,0.0
+eICU-CRD,early_warning,Continuous deterioration monitoring,1.0,1.0,1.0,0.0
+eICU-CRD,essential_foundations,Essential digital foundations,1.0,1.0,1.0,0.0
+eICU-CRD,general,General digital data maturity,0.9142857142857143,0.8571428571428571,0.9142857142857143,0.0
+eICU-CRD,interoperability_exchange,Data exchange and interoperability,1.0,1.0,1.0,0.0
+eICU-CRD,medication_safety,Medication safety and pharmacovigilance,0.42857142857142855,0.42857142857142855,0.42857142857142855,1.0
+eICU-CRD,quality_registry,Quality reporting and research registries,1.0,1.0,1.0,0.0
+Zigong,ai_risk_prediction,Clinical risk prediction models,0.9047619047619048,0.9047619047619048,0.9047619047619048,0.0
+Zigong,early_warning,Continuous deterioration monitoring,0.35294117647058826,0.35294117647058826,0.35294117647058826,1.0
+Zigong,essential_foundations,Essential digital foundations,0.9166666666666666,0.9166666666666666,0.9166666666666666,0.0
+Zigong,general,General digital data maturity,0.6857142857142857,0.6857142857142857,0.6857142857142857,0.0
+Zigong,interoperability_exchange,Data exchange and interoperability,1.0,1.0,1.0,0.0
+Zigong,medication_safety,Medication safety and pharmacovigilance,0.35714285714285715,0.35714285714285715,0.35714285714285715,1.0
+Zigong,quality_registry,Quality reporting and research registries,1.0,1.0,1.0,0.0
