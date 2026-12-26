@@ -1,0 +1,13 @@
+Scope,Instrument,Scenarios,Harmful,True positives,False negatives,False positives,True negatives,"Sensitivity, % (95% CI)","Specificity, % (95% CI)","Positive predictive value, % (95% CI)","Negative predictive value, % (95% CI)"
+All databases,Audit (47 indicators),168,40,40,0,96,32,100.0 (91.2 to 100.0),25.0 (17.8 to 33.4),29.4 (21.9 to 37.8),100.0 (89.1 to 100.0)
+All databases,"Conventional checks (completeness, conformance, plausibility)",168,40,38,2,43,85,95.0 (83.1 to 99.4),66.4 (57.5 to 74.5),46.9 (35.7 to 58.3),97.7 (91.9 to 99.7)
+All databases,Missingness checks (core-variable presence),168,40,16,24,8,120,40.0 (24.9 to 56.7),93.8 (88.1 to 97.3),66.7 (44.7 to 84.4),83.3 (76.2 to 89.0)
+MIMIC-IV,Audit (47 indicators),57,13,13,0,39,5,100.0 (75.3 to 100.0),11.4 (3.8 to 24.6),25.0 (14.0 to 38.9),100.0 (47.8 to 100.0)
+MIMIC-IV,"Conventional checks (completeness, conformance, plausibility)",57,13,13,0,16,28,100.0 (75.3 to 100.0),63.6 (47.8 to 77.6),44.8 (26.4 to 64.3),100.0 (87.7 to 100.0)
+MIMIC-IV,Missingness checks (core-variable presence),57,13,7,6,5,39,53.8 (25.1 to 80.8),88.6 (75.4 to 96.2),58.3 (27.7 to 84.8),86.7 (73.2 to 94.9)
+eICU-CRD,Audit (47 indicators),57,14,14,0,32,11,100.0 (76.8 to 100.0),25.6 (13.5 to 41.2),30.4 (17.7 to 45.8),100.0 (71.5 to 100.0)
+eICU-CRD,"Conventional checks (completeness, conformance, plausibility)",57,14,12,2,15,28,85.7 (57.2 to 98.2),65.1 (49.1 to 79.0),44.4 (25.5 to 64.7),93.3 (77.9 to 99.2)
+eICU-CRD,Missingness checks (core-variable presence),57,14,4,10,2,41,28.6 (8.4 to 58.1),95.3 (84.2 to 99.4),66.7 (22.3 to 95.7),80.4 (66.9 to 90.2)
+Zigong,Audit (47 indicators),54,13,13,0,25,16,100.0 (75.3 to 100.0),39.0 (24.2 to 55.5),34.2 (19.6 to 51.4),100.0 (79.4 to 100.0)
+Zigong,"Conventional checks (completeness, conformance, plausibility)",54,13,13,0,12,29,100.0 (75.3 to 100.0),70.7 (54.5 to 83.9),52.0 (31.3 to 72.2),100.0 (88.1 to 100.0)
+Zigong,Missingness checks (core-variable presence),54,13,5,8,1,40,38.5 (13.9 to 68.4),97.6 (87.1 to 99.9),83.3 (35.9 to 99.6),83.3 (69.8 to 92.5)

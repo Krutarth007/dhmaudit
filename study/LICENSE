@@ -1,0 +1,16 @@
+Licence for the study outputs
+
+The aggregate results in study/dhm_study/ and study/posthoc/ (tables, figures, reports and JSON
+summaries) are released under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt them for any purpose, provided you give appropriate credit by citing the
+software and the accompanying paper (see CITATION.cff in the repository root) and indicate if
+changes were made.
+
+The code in this repository, including the notebooks and scripts in study/, is released under the
+MIT licence in the repository root (LICENSE).
+
+The outputs are aggregate results derived from MIMIC-IV, eICU-CRD and the Zigong Fourth People's
+Hospital ICU database. They contain no encounter-level records. The source databases are not
+included and remain subject to their PhysioNet licences and data use agreements.

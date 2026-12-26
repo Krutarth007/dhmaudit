@@ -1,0 +1,5 @@
+Scenario,eICU-CRD ready,eICU-CRD conditional,eICU-CRD not ready,eICU-CRD insufficient evidence,eICU-CRD verdicts changed (of 188),Failures among not ready (n/N),Failures among others (n/N),Conditional odds ratio (exact 95% CI),Fisher exact p,MIMIC-IV verdict,Zigong verdict
+As published (no added gate),161,1,26,0,0,6/11,19/97,4.8 (1.1 to 22.4),0.018,ready,ready
+Add time-resolution gate (AIR02 score at least 0.5),161,1,26,0,0,6/11,19/97,4.8 (1.1 to 22.4),0.018,ready,not ready
+Add late-documentation gate (TML02 score at least 0.5),105,1,82,0,56,13/38,12/70,2.5 (0.9 to 6.9),0.057,ready,ready
+Add late-documentation gate (TML02 score at least 0.3),123,1,64,0,38,9/27,16/81,2.0 (0.7 to 5.9),0.188,ready,ready

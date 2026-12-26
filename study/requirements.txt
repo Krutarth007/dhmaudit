@@ -1,0 +1,13 @@
+# Exact versions used for the published run (study/dhm_study/part*/provenance/environment.json).
+# Python 3.11. Newer versions are expected to work but have not been checked against the shipped outputs.
+dhmaudit==0.1.6
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+pyarrow==26.0.1
+duckdb==2.0.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pyyaml>=6
+notebook>=7
+ipykernel>=6
