@@ -335,13 +335,13 @@ paper, use the version DOI above.
 
 **Paper**
 
-> Patel K. Reliable measurement is not AI readiness: an open-source audit of data-derived digital
+> Reliable measurement is not AI readiness: an open-source audit of data-derived digital
 > health maturity in intensive care units of 189 US hospitals and one Chinese hospital. 2026.
 > (Manuscript; the full reference will be added on publication.)
 
 ```bibtex
 @unpublished{patel_reliable_2026,
-  author = {Patel, Krutarth},
+  author = {},
   title  = {Reliable measurement is not {AI} readiness: an open-source audit of data-derived digital
             health maturity in intensive care units of 189 {US} hospitals and one {Chinese} hospital},
   year   = {2026},
